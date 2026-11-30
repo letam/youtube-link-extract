@@ -63,11 +63,14 @@ def write_json(path: Path, obj) -> None:
 
 # ---------- input ----------
 
+def run_key(p: Path):
+    """Sort key for data files and report folders: date, then run number."""
+    m = re.search(r"(\d{4}-\d{2}-\d{2})(?:_(\d+))?", p.name)
+    return (m.group(1), int(m.group(2) or 0), p.name) if m else ("", 0, p.name)
+
+
 def latest_data_file() -> Path:
-    def key(p: Path):
-        m = re.search(r"(\d{4}-\d{2}-\d{2})(?:_(\d+))?", p.name)
-        return (m.group(1), int(m.group(2) or 0), p.name) if m else ("", 0, p.name)
-    return max(DATA.glob("*.json"), key=key)
+    return max(DATA.glob("*.json"), key=run_key)
 
 
 def load_videos(path: Path) -> list[dict]:
@@ -594,6 +597,25 @@ def write_index(src: Path, entries: list[dict], force: bool, out_root: Path) -> 
                 for e, m, _ in groups["none"]]
     (out_dir / "index.md").write_text("\n".join(out) + "\n")
     log(f"index: {out_dir / 'index.md'}")
+    update_readme_runs(out_root)
+
+
+RUNS_START, RUNS_END = "<!-- runs:start -->", "<!-- runs:end -->"
+
+
+def update_readme_runs(out_root: Path) -> None:
+    """List every run's index, newest first, between the markers in <out>/README.md,
+    so the repo's front page (e.g. in the GitHub app) links straight to the latest run."""
+    readme = out_root / "README.md"
+    if not readme.exists() or RUNS_START not in (text := readme.read_text()):
+        return
+    lines = [RUNS_START]
+    for d in sorted((p.parent for p in out_root.glob("*/index.md")), key=run_key, reverse=True):
+        summary = (d / "index.md").read_text().split("\n")[2]  # the counts line
+        lines.append(f"- [{d.name}]({d.name}/index.md): {summary}")
+    lines.append(RUNS_END)
+    head, rest = text.split(RUNS_START, 1)
+    readme.write_text(head + "\n".join(lines) + rest.split(RUNS_END, 1)[1])
 
 
 # ---------- main ----------
