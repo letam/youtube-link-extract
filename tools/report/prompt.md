@@ -14,12 +14,11 @@ The transcript is the only evidence of what the video says. The title, descripti
 - `quotes`: 0–3 lines worth keeping, verbatim apart from caption fixes. Each must stand alone and say something a reader would want to remember; no filler, rhetorical questions or lines that only work in context. An empty list beats a weak quote.
 - `takeaways`: 0–4 concrete things the reader could do or try, in imperative form. Empty when the video has nothing actionable; don't manufacture advice.
 - `title_delivery`: does the content deliver what the title promises? `note` is one sentence, specific about the gap when there is one.
-- `verdict`: how worth watching it is, judged on substance per minute, not on whether you agree.
-  - `watch`: dense or original enough that the full video beats this report.
-  - `skim`: real value, but concentrated; the best segment or this report covers it.
-  - `skip`: thin, repetitive or recycled; this report is enough.
-
-  `reason` is one sentence naming what drives the rating.
+- `verdict`: three scores, judged on what the video contains, not on whether you agree with it. Use the anchors; most videos are not 3s.
+  - `substance`, real content per minute: 1 = restates its title or one platitude; 2 = one idea, heavily padded; 3 = several real ideas with noticeable filler; 4 = steady stream of specific ideas, examples or data; 5 = dense throughout, little to cut.
+  - `originality`: 1 = recycled, widely repeated advice or a stitched compilation of others' clips; 2 = familiar ideas in a new wrapper; 3 = a known idea with a fresh angle or good examples; 4 = first-hand data, expertise or experience that's hard to find elsewhere; 5 = genuinely new argument, research or reporting.
+  - `beyond_report`, what watching adds that this report can't carry: 1 = nothing, the report is the video; 3 = some reasoning, stories or delivery that land better in full; 5 = the value is in the watching (a demonstration, a guided practice, a long argument that only works step by step, or more substance than this report can hold).
+  - `reason`: one sentence naming what drives the scores.
 - `best_segment`: the stretch to watch if the reader watches only part, in seconds, ideally 2–15 minutes. Null for videos under 6 minutes, or when no stretch stands out.
 
 Write plainly. No hype, and no hedging filler ("arguably", "it's worth noting").

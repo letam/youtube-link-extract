@@ -9,6 +9,8 @@ Stages (each cached per video under cache/<videoId>/, skipped when present):
   transcript  captions if YouTube serves them, else audio + mlx-whisper -> transcript.json
   report      Codex (gpt-6.1-sol) summary in report.schema.json's shape -> report.json,
               rendered to reports/<data-file>/<videoId>.md
+  index       verdict-grouped index plus a cross-video overview from Claude (opus)
+              -> reports/<data-file>/index.md (skipped with --only)
 
 Usage:
   uv run tools/report/report.py --latest
@@ -18,6 +20,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import re
 import shutil
@@ -370,6 +373,18 @@ def make_report(vid: str, force: bool) -> str:
     return "ok"
 
 
+def verdict_rating(v: dict) -> str:
+    """Watch/skim/skip from the model's scores; thresholds live here, not in the prompt."""
+    total = v["substance"] + v["originality"] + v["beyond_report"]
+    if v["substance"] <= 2 or total <= 6:
+        return "skip"
+    # Calibrated on 2026-11-29_01 (39 videos): beyond_report rarely exceeds 2, so >= 11
+    # left a single watch; >= 10 picks the six with strong substance or first-hand material.
+    if total >= 10 or (v["substance"] >= 4 and v["beyond_report"] >= 4):
+        return "watch"
+    return "skim"
+
+
 def link(vid: str, t: int | None, label: str | None = None) -> str:
     """Markdown link to the video, at time t in seconds when given."""
     at = f"&t={int(t)}s" if t is not None else ""
@@ -400,7 +415,9 @@ def render_md(entry: dict, meta: dict, r: dict | None) -> str:
     if r["excerpt_of"]:
         out += ["", f"Excerpt of: {r['excerpt_of']}"]
     v = r["verdict"]
-    out += ["", f"**Verdict: {v['rating'].capitalize()}.** {v['reason']}"]
+    out += ["", f"**Verdict: {verdict_rating(v).capitalize()}.** {v['reason']} "
+                f"<sub>(substance {v['substance']} · originality {v['originality']} · "
+                f"beyond this report {v['beyond_report']}, out of 5)</sub>"]
     if b := r["best_segment"]:
         out += ["", f"**Best segment:** {link(vid, b['start'], f'{ts(b['start'])}–{ts(b['end'])}')}."
                     f" {b['why']}"]
@@ -437,18 +454,144 @@ def run_reports(src: Path, entries: list[dict], force: bool, workers: int) -> di
             counts[r] = counts.get(r, 0) + 1
             if r != "cached":
                 log(f"[report {i}/{len(entries)}] {e['videoId']}: {r}")
+    log(f"report: {counts}")
+    return counts
+
+
+def render_all(src: Path, entries: list[dict]) -> None:
     out_dir = REPORTS / src.stem
     out_dir.mkdir(parents=True, exist_ok=True)
+    for e, meta, r in load_reports(entries):
+        (out_dir / f"{e['videoId']}.md").write_text(render_md(e, meta, r))
+
+
+# ---------- stage: index ----------
+
+OVERVIEW_MODEL = "opus"
+
+
+def load_reports(entries: list[dict]) -> list[tuple[dict, dict, dict | None]]:
+    out = []
     for e in entries:
         d = CACHE / e["videoId"]
         if not (d / "meta.json").exists():
             continue
-        meta = json.loads((d / "meta.json").read_text())
         rp = d / "report.json"
-        r = json.loads(rp.read_text()) if rp.exists() else None
-        (out_dir / f"{e['videoId']}.md").write_text(render_md(e, meta, r))
-    log(f"report: {counts} -> {out_dir.relative_to(ROOT)}/")
-    return counts
+        out.append((e, json.loads((d / "meta.json").read_text()),
+                    json.loads(rp.read_text()) if rp.exists() else None))
+    return out
+
+
+def batch_counts(compact: list[dict]) -> dict:
+    """Numbers the overview may cite; models miscount over dozens of reports."""
+    c = collections.Counter
+    verdict = c(x["verdict"] for x in compact)
+    return {
+        "videos": len(compact),
+        "verdict": dict(verdict),
+        "format": dict(c(x["format"] for x in compact).most_common()),
+        "excerpts_or_compilations": sum(bool(x["excerpt_of"]) or x["format"] == "compilation"
+                                        for x in compact),
+        "compilations_rated_skip": sum(x["format"] == "compilation" and x["verdict"] == "skip"
+                                       for x in compact),
+        "title_delivery": dict(c(x["title_delivery"]["rating"] for x in compact)),
+        "videos_per_topic": dict(c(t for x in compact for t in x["topics"]).most_common()),
+        "videos_tagged_ai_or_coding": sum(bool({"ai", "coding"} & set(x["topics"]))
+                                          for x in compact),
+        "channels_with_several_videos": {k: v for k, v in
+                                         c(x["channel"] for x in compact).most_common() if v > 1},
+        "minutes_by_verdict": {k: sum(x["minutes"] for x in compact if x["verdict"] == k)
+                               for k in verdict},
+        "skips_under_15_min": sum(x["verdict"] == "skip" and x["minutes"] < 15 for x in compact),
+    }
+
+
+def write_overview(src: Path, rows: list, force: bool) -> str | None:
+    """Cross-video overview from Claude; cached next to the per-video caches."""
+    path = CACHE / f"{src.stem}.overview.md"
+    if path.exists() and not force:
+        return path.read_text()
+    compact = [{"id": e["videoId"], "title": m["title"], "channel": m["channel"],
+                "minutes": round((m.get("duration") or 0) / 60), "format": r["format"],
+                "topics": r["topics"], "verdict": verdict_rating(r["verdict"]),
+                "verdict_reason": r["verdict"]["reason"], "title_delivery": r["title_delivery"],
+                "excerpt_of": r["excerpt_of"], "tldr": r["tldr"],
+                "best_segment": r["best_segment"] and {**r["best_segment"],
+                                                       "start": ts(r["best_segment"]["start"]),
+                                                       "end": ts(r["best_segment"]["end"])},
+                "key_points": [k["point"] for k in r["key_points"]]}
+               for e, m, r in rows if r]
+    prompt = ((HERE / "overview-prompt.md").read_text()
+              .replace("{count}", str(len(compact)))
+              .replace("{counts}", json.dumps(batch_counts(compact), ensure_ascii=False, indent=1))
+              .replace("{reports}", json.dumps(compact, ensure_ascii=False, indent=1)))
+    try:
+        p = subprocess.run(["claude", "-p", "--model", OVERVIEW_MODEL, "--tools", "",
+                            "--no-session-persistence", "--disable-slash-commands"],
+                           input=prompt, capture_output=True, text=True, timeout=900, cwd=CACHE)
+    except subprocess.TimeoutExpired:
+        log("  overview: claude timed out after 900s")
+        return None
+    if p.returncode != 0 or not p.stdout.strip():
+        (CACHE / f"{src.stem}.overview.log").write_text(p.stdout + "\n" + p.stderr)
+        log(f"  overview: claude exited {p.returncode}")
+        return None
+    text = p.stdout.strip()
+    ids = {e["videoId"] for e, _, _ in rows}
+    if bad := set(re.findall(r"\]\(([\w-]+)\.md\)", text)) - ids:
+        log(f"  overview: links to unknown videos {sorted(bad)}; not saved")
+        return None
+    path.write_text(text + "\n")
+    return text
+
+
+def write_index(src: Path, entries: list[dict], force: bool) -> None:
+    rows = load_reports(entries)
+    out_dir = REPORTS / src.stem
+    out_dir.mkdir(parents=True, exist_ok=True)
+    groups: dict[str, list] = {"watch": [], "skim": [], "skip": [], "none": []}
+    for row in rows:
+        groups[verdict_rating(row[2]["verdict"]) if row[2] else "none"].append(row)
+    for g in groups.values():
+        g.sort(key=lambda row: -sum(row[2]["verdict"][k] for k in
+                                    ("substance", "originality", "beyond_report"))
+               if row[2] else 0)
+    hours = sum(m.get("duration") or 0 for _, m, _ in rows) / 3600
+    watch_min = sum(m.get("duration") or 0 for _, m, _ in groups["watch"]) / 60
+
+    def item(e, m, r, short=False) -> list[str]:
+        vid = e["videoId"]
+        head = (f"- **[{m['title']}]({vid}.md)** · {m['channel']} · {ts(m.get('duration') or 0)}"
+                f" · {', '.join(r['topics'])}")
+        if short:
+            return [head, f"  {r['verdict']['reason']}"]
+        lines = [head, f"  {r['tldr']}"]
+        if b := r["best_segment"]:
+            seg = link(vid, b["start"], f"{ts(b['start'])}–{ts(b['end'])}")
+            lines.append(f"  Best segment: {seg}")
+        return lines
+
+    out = [f"# Video reports: {src.stem}", "",
+           f"{len(rows)} videos, {hours:.1f} hours · {len(groups['watch'])} watch "
+           f"({watch_min:.0f} min) · {len(groups['skim'])} skim · {len(groups['skip'])} skip"
+           + (f" · {len(groups['none'])} without a transcript" if groups["none"] else ""), "",
+           "Verdicts come from three 1–5 scores per video (substance, originality, and what "
+           "watching adds beyond the report). Each title links to its full report."]
+    if overview := write_overview(src, rows, force):
+        out += ["", overview]
+    for name, title, short in (("watch", "Watch", False), ("skim", "Skim", False),
+                               ("skip", "Skip: the report is enough", True)):
+        if groups[name]:
+            out += ["", f"## {title}", ""]
+            for row in groups[name]:
+                out += item(*row, short=short)
+    if groups["none"]:
+        out += ["", "## No transcript", ""]
+        out += [f"- **[{m.get('title') or e['title']}]({e['videoId']}.md)** · "
+                f"{(e.get('channel') or {}).get('name')} · {e.get('duration')}"
+                for e, m, _ in groups["none"]]
+    (out_dir / "index.md").write_text("\n".join(out) + "\n")
+    log(f"index: {out_dir.relative_to(ROOT)}/index.md")
 
 
 # ---------- main ----------
@@ -459,7 +602,8 @@ def main() -> int:
     ap.add_argument("--latest", action="store_true", help="use the newest data file")
     ap.add_argument("--only", metavar="ID,ID", type=lambda s: s.split(","),
                     help="restrict to these video IDs (use --only=ID when an ID starts with -)")
-    ap.add_argument("--stage", choices=["meta", "transcript", "report"], help="run only this stage")
+    ap.add_argument("--stage", choices=["meta", "transcript", "report", "index"],
+                    help="run only this stage")
     ap.add_argument("--force", action="store_true", help="redo stages even if cached")
     ap.add_argument("--no-captions", action="store_true", help="skip captions, always whisper")
     ap.add_argument("--workers", type=int, default=3, help="parallel audio downloads")
@@ -502,6 +646,13 @@ def main() -> int:
         counts = run_reports(src, entries, a.force, a.report_workers)
         if counts.get("failed"):
             return 1
+
+    if a.stage in (None, "report", "index"):
+        render_all(src, entries)
+        if not a.only:  # an index of a subset would be misleading
+            if not shutil.which("claude"):
+                sys.exit("claude not found on PATH")
+            write_index(src, entries, a.force and a.stage == "index")
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
     return 1 if meta_counts["retry"] else 0
 
