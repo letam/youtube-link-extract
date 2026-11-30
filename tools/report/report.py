@@ -8,9 +8,11 @@ Stages (each cached per video under cache/<videoId>/, skipped when present):
   meta        yt-dlp metadata, trimmed to the fields reports need -> meta.json
   transcript  captions if YouTube serves them, else audio + mlx-whisper -> transcript.json
   report      Codex (gpt-6.1-sol) summary in report.schema.json's shape -> report.json,
-              rendered to reports/<data-file>/<videoId>.md
+              rendered to <out>/<data-file>/<videoId>.md
   index       verdict-grouped index plus a cross-video overview from Claude (opus)
-              -> reports/<data-file>/index.md (skipped with --only)
+              -> <out>/<data-file>/index.md (skipped with --only)
+
+Reports go to <out>, by default the sibling repo ../youtube-video-reports.
 
 Usage:
   uv run tools/report/report.py --latest
@@ -262,7 +264,7 @@ def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int) 
 # ---------- stage: report ----------
 
 HERE = Path(__file__).resolve().parent
-REPORTS = ROOT / "reports"
+REPORTS = ROOT.parent / "youtube-video-reports"  # separate repo; override with --out
 CODEX_MODEL, CODEX_EFFORT = "gpt-6.1-sol", "medium"
 
 
@@ -458,8 +460,8 @@ def run_reports(src: Path, entries: list[dict], force: bool, workers: int) -> di
     return counts
 
 
-def render_all(src: Path, entries: list[dict]) -> None:
-    out_dir = REPORTS / src.stem
+def render_all(src: Path, entries: list[dict], out_root: Path) -> None:
+    out_dir = out_root / src.stem
     out_dir.mkdir(parents=True, exist_ok=True)
     for e, meta, r in load_reports(entries):
         (out_dir / f"{e['videoId']}.md").write_text(render_md(e, meta, r))
@@ -510,7 +512,7 @@ def write_overview(src: Path, rows: list, force: bool) -> str | None:
     """Cross-video overview from Claude; cached next to the per-video caches."""
     path = CACHE / f"{src.stem}.overview.md"
     if path.exists() and not force:
-        return path.read_text()
+        return path.read_text().strip()
     compact = [{"id": e["videoId"], "title": m["title"], "channel": m["channel"],
                 "minutes": round((m.get("duration") or 0) / 60), "format": r["format"],
                 "topics": r["topics"], "verdict": verdict_rating(r["verdict"]),
@@ -545,9 +547,9 @@ def write_overview(src: Path, rows: list, force: bool) -> str | None:
     return text
 
 
-def write_index(src: Path, entries: list[dict], force: bool) -> None:
+def write_index(src: Path, entries: list[dict], force: bool, out_root: Path) -> None:
     rows = load_reports(entries)
-    out_dir = REPORTS / src.stem
+    out_dir = out_root / src.stem
     out_dir.mkdir(parents=True, exist_ok=True)
     groups: dict[str, list] = {"watch": [], "skim": [], "skip": [], "none": []}
     for row in rows:
@@ -591,7 +593,7 @@ def write_index(src: Path, entries: list[dict], force: bool) -> None:
                 f"{(e.get('channel') or {}).get('name')} · {e.get('duration')}"
                 for e, m, _ in groups["none"]]
     (out_dir / "index.md").write_text("\n".join(out) + "\n")
-    log(f"index: {out_dir.relative_to(ROOT)}/index.md")
+    log(f"index: {out_dir / 'index.md'}")
 
 
 # ---------- main ----------
@@ -607,9 +609,12 @@ def main() -> int:
     ap.add_argument("--force", action="store_true", help="redo stages even if cached")
     ap.add_argument("--no-captions", action="store_true", help="skip captions, always whisper")
     ap.add_argument("--workers", type=int, default=3, help="parallel audio downloads")
+    ap.add_argument("--out", type=Path, default=REPORTS,
+                    help=f"directory for rendered reports (default: {REPORTS})")
     ap.add_argument("--report-workers", type=int, default=4, help="parallel Codex runs")
     a = ap.parse_args()
 
+    out_dir = a.out.expanduser().resolve()
     if not shutil.which("yt-dlp"):
         sys.exit("yt-dlp not found on PATH")
     src = a.file or latest_data_file()
@@ -648,11 +653,11 @@ def main() -> int:
             return 1
 
     if a.stage in (None, "report", "index"):
-        render_all(src, entries)
+        render_all(src, entries, out_dir)
         if not a.only:  # an index of a subset would be misleading
             if not shutil.which("claude"):
                 sys.exit("claude not found on PATH")
-            write_index(src, entries, a.force and a.stage == "index")
+            write_index(src, entries, a.force and a.stage == "index", out_dir)
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
     return 1 if meta_counts["retry"] else 0
 
