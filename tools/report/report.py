@@ -7,6 +7,8 @@
 Stages (each cached per video under cache/<videoId>/, skipped when present):
   meta        yt-dlp metadata, trimmed to the fields reports need -> meta.json
   transcript  captions if YouTube serves them, else audio + mlx-whisper -> transcript.json
+  report      Codex (gpt-6.1-sol) summary in report.schema.json's shape -> report.json,
+              rendered to reports/<data-file>/<videoId>.md
 
 Usage:
   uv run tools/report/report.py --latest
@@ -254,6 +256,201 @@ def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int) 
     return stats
 
 
+# ---------- stage: report ----------
+
+HERE = Path(__file__).resolve().parent
+REPORTS = ROOT / "reports"
+CODEX_MODEL, CODEX_EFFORT = "gpt-6.1-sol", "medium"
+
+
+def ts(s: float) -> str:
+    s = int(s)
+    h, m, sec = s // 3600, s // 60 % 60, s % 60
+    return f"{h}:{m:02}:{sec:02}" if h else f"{m}:{sec:02}"
+
+
+def chunk_transcript(segments: list[dict], every: float = 30) -> str:
+    """One line per ~30s of speech, prefixed with its start time; keeps the prompt compact."""
+    lines, start, buf = [], None, []
+    for s in segments:
+        if start is None:
+            start = s["start"]
+        buf.append(s["text"])
+        if s["start"] - start >= every:
+            lines.append(f"[{ts(start)}] {' '.join(buf)}")
+            start, buf = None, []
+    if buf:
+        lines.append(f"[{ts(start)}] {' '.join(buf)}")
+    return "\n".join(lines)
+
+
+def metadata_block(meta: dict) -> str:
+    d = meta.get("upload_date") or ""
+    rows = [
+        f"- Title: {meta.get('title')}",
+        f"- Channel: {meta.get('channel')}",
+        f"- Uploaded: {d[:4]}-{d[4:6]}-{d[6:]}" if d else "- Uploaded: unknown",
+        f"- Duration: {ts(meta.get('duration') or 0)}",
+        f"- Views / likes / comments: {meta.get('view_count')} / {meta.get('like_count')} / "
+        f"{meta.get('comment_count')}",
+        f"- Tags: {', '.join(meta.get('tags') or []) or 'none'}",
+    ]
+    if meta.get("chapters"):
+        rows.append("- Chapters: " + "; ".join(f"{ts(c['start_time'])} {c['title']}"
+                                               for c in meta["chapters"]))
+    desc = (meta.get("description") or "").strip()
+    if len(desc) > 3000:
+        desc = desc[:3000] + " […]"
+    return "\n".join(rows) + f"\n\nDescription:\n\n{desc or '(none)'}"
+
+
+def run_codex(prompt: str, d: Path) -> dict | str:
+    """Returns the parsed report, or an error string."""
+    out = d / "report.raw.json"
+    out.unlink(missing_ok=True)
+    try:
+        p = subprocess.run(
+            ["codex", "exec", "--ephemeral", "--skip-git-repo-check", "-s", "read-only",
+             "-C", str(d), "-m", CODEX_MODEL, "-c", f"model_reasoning_effort={CODEX_EFFORT}",
+             "--output-schema", str(HERE / "report.schema.json"), "-o", str(out), "-"],
+            input=prompt, capture_output=True, text=True, timeout=900)
+    except subprocess.TimeoutExpired:
+        return "codex timed out after 900s"
+    if p.returncode != 0 or not out.exists():
+        (d / "report.log").write_text(p.stdout + "\n" + p.stderr)
+        return f"codex exited {p.returncode}"
+    try:
+        return json.loads(out.read_text())
+    except json.JSONDecodeError as e:
+        return f"invalid JSON: {e}"
+    finally:
+        out.unlink(missing_ok=True)
+
+
+def check_report(r: dict, duration: int) -> list[str]:
+    """Problems the schema can't catch; any problem triggers one retry."""
+    limit = duration + 5
+    times = [x["t"] for k in ("key_points", "claims", "quotes") for x in r[k]]
+    if b := r.get("best_segment"):
+        times += [b["start"], b["end"]]
+    problems = [f"timestamp {t}s outside 0–{duration}s" for t in times if not 0 <= t <= limit]
+    if not r["key_points"]:
+        problems.append("no key points")
+    return problems
+
+
+def make_report(vid: str, force: bool) -> str:
+    d = CACHE / vid
+    rp = d / "report.json"
+    if rp.exists() and not force:
+        return "cached"
+    tp, mp = d / "transcript.json", d / "meta.json"
+    if not tp.exists():
+        return "no transcript yet"
+    tr, meta = json.loads(tp.read_text()), json.loads(mp.read_text())
+    if tr["source"] == "none":
+        return "skipped (no transcript)"
+    prompt = ((HERE / "prompt.md").read_text()
+              .replace("{metadata}", metadata_block(meta))
+              .replace("{source}", tr["source"])
+              .replace("{transcript}", chunk_transcript(tr["segments"])))
+    t = time.monotonic()
+    for attempt in (1, 2):
+        r = run_codex(prompt, d)
+        problems = [r] if isinstance(r, str) else check_report(r, meta.get("duration") or 0)
+        if not problems:
+            break
+        log(f"  {vid}: attempt {attempt} rejected: {'; '.join(problems[:3])}")
+    else:
+        return "failed"
+    write_json(rp, {"id": vid, "model": CODEX_MODEL, "effort": CODEX_EFFORT,
+                    "transcript_source": tr["source"], "seconds": round(time.monotonic() - t),
+                    "created": now(), **r})
+    (d / "report.log").unlink(missing_ok=True)
+    return "ok"
+
+
+def link(vid: str, t: int | None, label: str | None = None) -> str:
+    """Markdown link to the video, at time t in seconds when given."""
+    at = f"&t={int(t)}s" if t is not None else ""
+    return f"[{label or ts(t or 0)}](https://www.youtube.com/watch?v={vid}{at})"
+
+
+def render_md(entry: dict, meta: dict, r: dict | None) -> str:
+    vid = entry["videoId"]
+    title = meta.get("title") or entry.get("title")
+    channel = meta.get("channel") or (entry.get("channel") or {}).get("name")
+    if meta.get("unavailable") or r is None:
+        reason = meta.get("unavailable") or "no report generated"
+        reason = re.sub(r"^ERROR: \[\w+\] [\w-]+: ", "", reason)  # yt-dlp's prefix
+        return (f"# {title}\n\n**{channel}** · {entry.get('duration')} · {link(vid, None, 'YouTube')}"
+                f"\n\nNo report: {reason}\n")
+
+    up = meta.get("upload_date") or ""
+    stats = " · ".join(x for x in [
+        f"**{channel}**", ts(meta.get("duration") or 0),
+        f"uploaded {up[:4]}-{up[4:6]}-{up[6:]}" if up else "",
+        f"{meta['view_count']:,} views" if meta.get("view_count") is not None else "",
+        f"{meta['like_count']:,} likes" if meta.get("like_count") is not None else "",
+        link(vid, None, "YouTube")] if x)
+    who = ", ".join(f"{s['name']} ({s['role']})" for s in r["speakers"])
+    tags = " · ".join(x for x in [r["format"].capitalize(), ", ".join(r["topics"]), who] if x)
+
+    out = [f"# {title}", "", stats, "", tags]
+    if r["excerpt_of"]:
+        out += ["", f"Excerpt of: {r['excerpt_of']}"]
+    v = r["verdict"]
+    out += ["", f"**Verdict: {v['rating'].capitalize()}.** {v['reason']}"]
+    if b := r["best_segment"]:
+        out += ["", f"**Best segment:** {link(vid, b['start'], f'{ts(b['start'])}–{ts(b['end'])}')}."
+                    f" {b['why']}"]
+    td = r["title_delivery"]
+    label = {"delivers": "Title delivers", "partly": "Title partly delivers",
+             "misleading": "Title misleads"}[td["rating"]]
+    out += ["", f"**{label}.** {td['note']}"]
+    out += ["", "## TL;DR", "", r["tldr"], "", "## Key points", ""]
+    out += [f"- {link(vid, k['t'])} {k['point']}" for k in r["key_points"]]
+    if r["claims"]:
+        out += ["", "## Claims", ""]
+        out += [f"- {link(vid, c['t'])} {c['claim']} *({c['basis']})*" for c in r["claims"]]
+    if r["quotes"]:
+        out += ["", "## Quotes", ""]
+        for q in r["quotes"]:
+            out += [f"> {q['quote']}", ">", f"> — {q['speaker']}, {link(vid, q['t'])}", ""]
+        out.pop()
+    if r["takeaways"]:
+        out += ["", "## Takeaways", ""] + [f"- {t}" for t in r["takeaways"]]
+    if meta.get("chapters"):
+        out += ["", "## Chapters (from the uploader)", ""]
+        out += [f"- {link(vid, c['start_time'])} {c['title']}" for c in meta["chapters"]]
+    out += ["", "---", "", f"<sub>Transcript: {r['transcript_source']} · report: {r['model']} "
+                          f"({r['effort']}) · {r['created'][:10]}</sub>", ""]
+    return "\n".join(out)
+
+
+def run_reports(src: Path, entries: list[dict], force: bool, workers: int) -> dict:
+    counts: dict[str, int] = {}
+    with ThreadPoolExecutor(workers) as pool:
+        futs = {pool.submit(make_report, e["videoId"], force): e for e in entries}
+        for i, (fut, e) in enumerate(futs.items(), 1):
+            r = fut.result()
+            counts[r] = counts.get(r, 0) + 1
+            if r != "cached":
+                log(f"[report {i}/{len(entries)}] {e['videoId']}: {r}")
+    out_dir = REPORTS / src.stem
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for e in entries:
+        d = CACHE / e["videoId"]
+        if not (d / "meta.json").exists():
+            continue
+        meta = json.loads((d / "meta.json").read_text())
+        rp = d / "report.json"
+        r = json.loads(rp.read_text()) if rp.exists() else None
+        (out_dir / f"{e['videoId']}.md").write_text(render_md(e, meta, r))
+    log(f"report: {counts} -> {out_dir.relative_to(ROOT)}/")
+    return counts
+
+
 # ---------- main ----------
 
 def main() -> int:
@@ -262,17 +459,19 @@ def main() -> int:
     ap.add_argument("--latest", action="store_true", help="use the newest data file")
     ap.add_argument("--only", metavar="ID,ID", type=lambda s: s.split(","),
                     help="restrict to these video IDs (use --only=ID when an ID starts with -)")
-    ap.add_argument("--stage", choices=["meta", "transcript"], help="run only this stage")
+    ap.add_argument("--stage", choices=["meta", "transcript", "report"], help="run only this stage")
     ap.add_argument("--force", action="store_true", help="redo stages even if cached")
     ap.add_argument("--no-captions", action="store_true", help="skip captions, always whisper")
     ap.add_argument("--workers", type=int, default=3, help="parallel audio downloads")
+    ap.add_argument("--report-workers", type=int, default=4, help="parallel Codex runs")
     a = ap.parse_args()
 
     if not shutil.which("yt-dlp"):
         sys.exit("yt-dlp not found on PATH")
     src = a.file or latest_data_file()
     videos = load_videos(src)
-    vids = [v["videoId"] for v in videos if not a.only or v["videoId"] in a.only]
+    entries = [v for v in videos if not a.only or v["videoId"] in a.only]
+    vids = [v["videoId"] for v in entries]
     log(f"{src.name}: {len(vids)} videos")
 
     t0 = time.monotonic()
@@ -296,6 +495,13 @@ def main() -> int:
             stats["whisper_realtime_x"] = round(stats["whisper_audio_s"] / stats["whisper_wall_s"], 1)
         stats = {k: round(v, 1) if isinstance(v, float) else v for k, v in stats.items()}
         log(f"transcript: {stats}")
+
+    if a.stage in (None, "report"):
+        if not shutil.which("codex"):
+            sys.exit("codex not found on PATH")
+        counts = run_reports(src, entries, a.force, a.report_workers)
+        if counts.get("failed"):
+            return 1
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
     return 1 if meta_counts["retry"] else 0
 
