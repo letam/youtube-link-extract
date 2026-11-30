@@ -12,7 +12,8 @@ Stages (each cached per video under cache/<videoId>/, skipped when present):
   index       verdict-grouped index plus a cross-video overview from Claude (opus)
               -> <out>/<data-file>/index.md (skipped with --only)
 
-Reports go to <out>, by default the sibling repo ../youtube-video-reports.
+Reports go to <out>, by default the sibling repo ../youtube-video-reports. When <out> is
+a git repo, the run's folder and README are committed and pushed (--no-push to skip).
 
 Usage:
   uv run tools/report/report.py --latest
@@ -618,6 +619,29 @@ def update_readme_runs(out_root: Path) -> None:
     readme.write_text(head + "\n".join(lines) + rest.split(RUNS_END, 1)[1])
 
 
+def publish(src: Path, out_root: Path) -> None:
+    """Commit this run's folder and the README in <out> and push, so the reports show up
+    on GitHub (and the phone) without a manual step. Warns rather than fails: the
+    reports are already written locally."""
+    def git(*args: str) -> subprocess.CompletedProcess:
+        return subprocess.run(["git", "-C", str(out_root), *args], capture_output=True, text=True)
+
+    if git("rev-parse", "--is-inside-work-tree").returncode:
+        return
+    paths = [p for p in (src.stem, "README.md") if (out_root / p).exists()]
+    git("add", "-A", "--", *paths)
+    if not git("diff", "--cached", "--quiet", "--", *paths).returncode:
+        log("publish: no changes")
+        return
+    if (r := git("commit", "-q", "-m", f"data: add reports ({src.stem})", "--", *paths)).returncode:
+        log(f"publish: commit failed: {r.stderr.strip()}")
+        return
+    if (r := git("push", "-q")).returncode:
+        log(f"publish: committed but push failed: {r.stderr.strip()}")
+        return
+    log("publish: committed and pushed")
+
+
 # ---------- main ----------
 
 def main() -> int:
@@ -634,6 +658,8 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=REPORTS,
                     help=f"directory for rendered reports (default: {REPORTS})")
     ap.add_argument("--report-workers", type=int, default=4, help="parallel Codex runs")
+    ap.add_argument("--no-push", action="store_true",
+                    help="don't commit and push <out> when it is a git repo")
     a = ap.parse_args()
 
     out_dir = a.out.expanduser().resolve()
@@ -680,6 +706,8 @@ def main() -> int:
             if not shutil.which("claude"):
                 sys.exit("claude not found on PATH")
             write_index(src, entries, a.force and a.stage == "index", out_dir)
+        if not a.no_push:
+            publish(src, out_dir)
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
     return 1 if meta_counts["retry"] else 0
 
