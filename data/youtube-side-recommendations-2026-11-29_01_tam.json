@@ -1,0 +1,622 @@
+{
+    "videos": [
+        {
+            "title": "Why You Know What Keeps You Stuck and Still Don’t Change",
+            "videoId": "fA0LY_YRmas",
+            "videoUrl": "https://www.youtube.com/watch?v=fA0LY_YRmas&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/fA0LY_YRmas/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDVQBDKYbOQT8KrBV8ATwee55a9Cw&usqp=CCc",
+            "duration": "5:42",
+            "channel": {
+                "name": "Tim Ferriss"
+            },
+            "views": "35k views",
+            "published": "3 days ago",
+            "publishedDateEstimate": "2026-11-27",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Coding is solved: Now what do we do? | Simon Willison",
+            "videoId": "izuAcwXLDso",
+            "videoUrl": "https://www.youtube.com/watch?v=izuAcwXLDso&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/izuAcwXLDso/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLCS2n-DzlUgVXX2j7ZDQDWvZ-KkQA&usqp=CCc",
+            "duration": "1:13:54",
+            "channel": {
+                "name": "Lenny's Podcast"
+            },
+            "views": "47k views",
+            "published": "11 hr ago",
+            "publishedDateEstimate": "2026-11-29T15:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "W&W Dr Emma Offord: The Complexities of Neurodivergence & The Impact on Hormonal Health & Wellbeing",
+            "videoId": "LO6Ql5w9hE4",
+            "videoUrl": "https://www.youtube.com/watch?v=LO6Ql5w9hE4",
+            "thumbnail": "https://i.ytimg.com/vi/LO6Ql5w9hE4/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDgu56RzW8W0_V5gWWa8Is2LhwGkg&usqp=CCc",
+            "duration": "43:32",
+            "channel": {
+                "name": "The Capsule"
+            },
+            "views": "21 views",
+            "published": "5 hr ago",
+            "publishedDateEstimate": "2026-11-29T21:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "The True Cost of AI Coding — Scott Tolinski, Syntax",
+            "videoId": "6zJIyE-Wy_8",
+            "videoUrl": "https://www.youtube.com/watch?v=6zJIyE-Wy_8&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/6zJIyE-Wy_8/hq720_custom_1.jpg?sqp=CMCes9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLArhwhNcPxBEGlDwoJYgST2fNcTaQ&usqp=CCc",
+            "duration": "26:53",
+            "channel": {
+                "name": "AI Engineer"
+            },
+            "views": "11k views",
+            "published": "5 hr ago",
+            "publishedDateEstimate": "2026-11-29T21:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "A New Way To Think About Death | Stephen Sowell",
+            "videoId": "blS4L-e_l4U",
+            "videoUrl": "https://www.youtube.com/watch?v=blS4L-e_l4U&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/blS4L-e_l4U/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDvK5kUvz4tTM28ZQ70kLpUTGJ-Ag&usqp=CCc",
+            "duration": "35:51",
+            "channel": {
+                "name": "Athens Church"
+            },
+            "views": "58 views",
+            "published": "7 hr ago",
+            "publishedDateEstimate": "2026-11-29T19:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Why You Choose The Lie: The Cypher Syndrome",
+            "videoId": "YmQwjopzsAs",
+            "videoUrl": "https://www.youtube.com/watch?v=YmQwjopzsAs&pp=ugUHEgVlbi1VUw%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/YmQwjopzsAs/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA5Xw4XfTXP_p472xwCnUETz0kBFA&usqp=CCc",
+            "duration": "10:42",
+            "channel": {
+                "name": "Morpheus Protocol"
+            },
+            "views": "1.3k views",
+            "published": "12 days ago",
+            "publishedDateEstimate": "2026-11-18",
+            "badges": []
+        },
+        {
+            "title": "Self-doubt is Your Heart Asking for Attention | Live Coaching with Joe",
+            "videoId": "RDfyN-ONSds",
+            "videoUrl": "https://www.youtube.com/watch?v=RDfyN-ONSds&pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/RDfyN-ONSds/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBfTj-YlegWgHEG1VyFCS8v-psuUw&usqp=CCc",
+            "duration": "14:52",
+            "channel": {
+                "name": "Joe Hudson | Art of Accomplishment"
+            },
+            "views": "47k views",
+            "published": "12 days ago",
+            "publishedDateEstimate": "2026-11-18",
+            "badges": []
+        },
+        {
+            "title": "Boredom Is the Last Veil",
+            "videoId": "-2rQKD0vCMU",
+            "videoUrl": "https://www.youtube.com/watch?v=-2rQKD0vCMU&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/-2rQKD0vCMU/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLClhnubBn2ZMtSHUBjTdoSSfwfNIg&usqp=CCc",
+            "duration": "7:54",
+            "channel": {
+                "name": "Rupert Spira"
+            },
+            "views": "21k views",
+            "published": "1 day ago",
+            "publishedDateEstimate": "2026-11-29",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "I Asked Osho About His Rolls Royces in 1985: The Answer Nobody Expected",
+            "videoId": "RK82k4sYpNo",
+            "videoUrl": "https://www.youtube.com/watch?v=RK82k4sYpNo",
+            "thumbnail": "https://i.ytimg.com/vi/RK82k4sYpNo/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL[118;1:3u3GA==&rs=AOn4CLBNqXBugbKxdjOFTJJFde_xilmO-A&usqp=CCc",
+            "duration": "2:43",
+            "channel": {
+                "name": "Vishrant"
+            },
+            "views": "191k views",
+            "published": "2 wk ago",
+            "publishedDateEstimate": "2026-11-16",
+            "badges": []
+        },
+        {
+            "title": "The Moral Double Standards Of GTA VI",
+            "videoId": "cPlWAcSJNgY",
+            "videoUrl": "https://www.youtube.com/watch?v=cPlWAcSJNgY&pp=ugUHEgVlbi1HQg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/cPlWAcSJNgY/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAKop6_TqydvNQ77-O9tcPesl4qHw&usqp=CCc",
+            "duration": "11:34",
+            "channel": {
+                "name": "Chris Williamson"
+            },
+            "views": "180k views",
+            "published": "2 days ago",
+            "publishedDateEstimate": "2026-11-28",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "What Tolstoy Found Above the Abyss",
+            "videoId": "2lhHaBiozsE",
+            "videoUrl": "https://www.youtube.com/watch?v=2lhHaBiozsE&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/2lhHaBiozsE/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA3GCs3jIkw_cdEAjGYmcpG3ShO6w&usqp=CCc",
+            "duration": "10:58",
+            "channel": {
+                "name": "Jordan B Peterson Clips"
+            },
+            "views": "16k views",
+            "published": "2 days ago",
+            "publishedDateEstimate": "2026-11-28",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "The Joy of coding is Gone | Prime Reacts",
+            "videoId": "z8Up6gLL3k8",
+            "videoUrl": "https://www.youtube.com/watch?v=z8Up6gLL3k8&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/z8Up6gLL3k8/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLC1-9LEnIx8fPjopN0W85B6T-rU1A&usqp=CCc",
+            "duration": "31:27",
+            "channel": {
+                "name": "ThePrimeagenHighlights"
+            },
+            "views": "131k views",
+            "published": "5 days ago",
+            "publishedDateEstimate": "2026-11-25",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Which Way Is Up? Jacob, Esau, and the Meaning of Aim",
+            "videoId": "scFIw9SyBag",
+            "videoUrl": "https://www.youtube.com/watch?v=scFIw9SyBag&pp=ugUEEgJlbtIHCQk3CAGHKiGM7w%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/scFIw9SyBag/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDqmpCkDXsZC8VxBwb2JzlieAYHEQ&usqp=CCc",
+            "duration": "13:39",
+            "channel": {
+                "name": "Jordan B Peterson Clips"
+            },
+            "views": "6.1k views",
+            "published": "8 hr ago",
+            "publishedDateEstimate": "2026-11-29T18:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "The biggest show of my life.",
+            "videoId": "N048w1prhFs",
+            "videoUrl": "https://www.youtube.com/watch?v=N048w1prhFs",
+            "thumbnail": "https://i.ytimg.com/vi/N048w1prhFs/hq720_custom_2.jpg?sqp=CMCes9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAD_GzXJcuI6fVjuLXNSralGIby_A&usqp=CCc",
+            "duration": "33:52",
+            "channel": {
+                "name": "Chris Williamson"
+            },
+            "views": "36k views",
+            "published": "9 hr ago",
+            "publishedDateEstimate": "2026-11-29T17:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Inside the intelligence explosion — Will DePue",
+            "videoId": "gnc7UgWWugE",
+            "videoUrl": "https://www.youtube.com/watch?v=gnc7UgWWugE&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/gnc7UgWWugE/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA88-m0eWj2wiFsramaVhM8aZt2WQ&usqp=CCc",
+            "duration": "1:10:35",
+            "channel": {
+                "name": "Sabrina Halper Show"
+            },
+            "views": "13k views",
+            "published": "9 hr ago",
+            "publishedDateEstimate": "2026-11-29T17:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "How Do You Start Over After Wasting Years?",
+            "videoId": "BSfHwiR7I24",
+            "videoUrl": "https://www.youtube.com/watch?v=BSfHwiR7I24&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/BSfHwiR7I24/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLClnt2rkSUcB4mEei3osbadIkRotw&usqp=CCc",
+            "duration": "1:30:16",
+            "channel": {
+                "name": "Jordan B Peterson"
+            },
+            "views": "352k views",
+            "published": "3 mo ago",
+            "publishedDateEstimate": "2026-09-01",
+            "badges": []
+        },
+        {
+            "title": "Stop Taking Life So Seriously | The Art of Living Like Krishna",
+            "videoId": "SJrEEhzi784",
+            "videoUrl": "https://www.youtube.com/watch?v=SJrEEhzi784",
+            "thumbnail": "https://i.ytimg.com/vi/SJrEEhzi784/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDUFV5IrGARF36qpU0CVk94AWTjNQ&usqp=CCc",
+            "duration": "27:04",
+            "channel": {
+                "name": "Satya Speaks"
+            },
+            "views": "16k views",
+            "published": "7 days ago",
+            "publishedDateEstimate": "2026-11-23",
+            "badges": []
+        },
+        {
+            "title": "The Claude sabotage drama is getting weird",
+            "videoId": "ZzGKnMD-rTs",
+            "videoUrl": "https://www.youtube.com/watch?v=ZzGKnMD-rTs&pp=0gcJCTcIAYcqIYzv",
+            "thumbnail": "https://i.ytimg.com/vi/ZzGKnMD-rTs/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDTuyU42r8TgOjzxGr8-H62B8yo-w&usqp=CCc",
+            "duration": "10:01",
+            "channel": {
+                "name": "Better Stack"
+            },
+            "views": "4.5k views",
+            "published": "1 hr ago",
+            "publishedDateEstimate": "2026-11-30T01:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Sung Kang: I Couldn't Get Work After Tokyo Drift",
+            "videoId": "PegT7P4CTuM",
+            "videoUrl": "https://www.youtube.com/watch?v=PegT7P4CTuM&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/PegT7P4CTuM/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA_Ly1qoo5rCYFyaH7o5dONOAOucQ&usqp=CCc",
+            "duration": "11:13",
+            "channel": {
+                "name": "Estherini"
+            },
+            "views": "340k views",
+            "published": "7 days ago",
+            "publishedDateEstimate": "2026-11-23",
+            "badges": []
+        },
+        {
+            "title": "Developers Might Be in a Better Position Than You Think",
+            "videoId": "spj35F6l_WQ",
+            "videoUrl": "https://www.youtube.com/watch?v=spj35F6l_WQ&pp=ugUHEgVlbi1VU9IHCQk3CAGHKiGM7w%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/spj35F6l_WQ/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAc-fm3rLZnrUSoSVX9htTjCiIV6w&usqp=CCc",
+            "duration": "6:40",
+            "channel": {
+                "name": "NovaLabs"
+            },
+            "views": "99k views",
+            "published": "4 days ago",
+            "publishedDateEstimate": "2026-11-26",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "How Your Ego Creates Conflict, Anxiety & Never Feeling Enough | Eckhart Tolle & Dr. Andrew Huberman",
+            "videoId": "_SfpVPTSTuA",
+            "videoUrl": "https://www.youtube.com/watch?v=_SfpVPTSTuA&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/_SfpVPTSTuA/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLABVih4zACoVE_OzFjypOI33TFNjg&usqp=CCc",
+            "duration": "12:25",
+            "channel": {
+                "name": "Huberman Lab Clips"
+            },
+            "views": "28k views",
+            "published": "1 day ago",
+            "publishedDateEstimate": "2026-11-29",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Anthropic Says You Don't Need Agents Anymore (Do This Now)",
+            "videoId": "c23zV72oegc",
+            "videoUrl": "https://www.youtube.com/watch?v=c23zV72oegc&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/c23zV72oegc/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAishXSfYQmxD8gJJPSCmDU62hJzQ&usqp=CCc",
+            "duration": "14:49",
+            "channel": {
+                "name": "AI LABS"
+            },
+            "views": "24k views",
+            "published": "10 hr ago",
+            "publishedDateEstimate": "2026-11-29T16:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "What Anxiety Really Looks Like in Men",
+            "videoId": "vW4vDpr9S6E",
+            "videoUrl": "https://www.youtube.com/watch?v=vW4vDpr9S6E&pp=ugUHEgVlbi1VUw%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/vW4vDpr9S6E/hq720_custom_1.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDda2hb2o-946ZunMqm0q4jcEcxZQ&usqp=CCc",
+            "duration": "19:03",
+            "channel": {
+                "name": "My People Patterns"
+            },
+            "views": "76 views",
+            "published": "7 hr ago",
+            "publishedDateEstimate": "2026-11-29T19:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Dr. K Tries To Guess The Diagnoses",
+            "videoId": "NEU3UW7KSUk",
+            "videoUrl": "https://www.youtube.com/watch?v=NEU3UW7KSUk&pp=ugUHEgVlbi1VUw%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/NEU3UW7KSUk/hq720_custom_2.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDAi7V8EIYHbLRBe62c2ir92Yb0nA&usqp=CCc",
+            "duration": "19:20",
+            "channel": {
+                "name": "HealthyGamerGG"
+            },
+            "views": "255k views",
+            "published": "4 days ago",
+            "publishedDateEstimate": "2026-11-26",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Anthropic's biggest engineering move this year",
+            "videoId": "l70fi64ZYuY",
+            "videoUrl": "https://www.youtube.com/watch?v=l70fi64ZYuY&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/l70fi64ZYuY/hq720_custom_2.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAFdnTBVbSmd-cap43AOuoZJZLhaQ&usqp=CCc",
+            "duration": "8:58",
+            "channel": {
+                "name": "Harkirat Singh"
+            },
+            "views": "42k views",
+            "published": "12 hr ago",
+            "publishedDateEstimate": "2026-11-29T14:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Eudaimonia: The Highest Stage of Existence",
+            "videoId": "WW4v9qnOzNI",
+            "videoUrl": "https://www.youtube.com/watch?v=WW4v9qnOzNI&pp=0gcJCTcIAYcqIYzv",
+            "thumbnail": "https://i.ytimg.com/vi/WW4v9qnOzNI/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBJzxrR6z7ycuHX1hxnaRDvhjpJHA&usqp=CCc",
+            "duration": "19:12",
+            "channel": {
+                "name": "Aether Mind"
+            },
+            "views": "12k views",
+            "published": "3 wk ago",
+            "publishedDateEstimate": "2026-11-09",
+            "badges": []
+        },
+        {
+            "title": "The Inevitable End of Social Media Is Here...",
+            "videoId": "-lMZ1CHH6-4",
+            "videoUrl": "https://www.youtube.com/watch?v=-lMZ1CHH6-4",
+            "thumbnail": "https://i.ytimg.com/vi/-lMZ1CHH6-4/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDe2POaH83W-VFKNKam7SxnlNBSDw&usqp=CCc",
+            "duration": "1:02:22",
+            "channel": {
+                "name": "GaryVee"
+            },
+            "views": "387k views",
+            "published": "2 days ago",
+            "publishedDateEstimate": "2026-11-28",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Nassim Taleb - The TRUTH About Employment [w/ Russ Roberts]",
+            "videoId": "OF0t-1T02ro",
+            "videoUrl": "https://www.youtube.com/watch?v=OF0t-1T02ro",
+            "thumbnail": "https://i.ytimg.com/vi/OF0t-1T02ro/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLD7-1ZTtiFMaSwIUY19zLSUFxsmcA&usqp=CCc",
+            "duration": "9:46",
+            "channel": {
+                "name": "Picking Nuggets"
+            },
+            "views": "202k views",
+            "published": "1 yr ago",
+            "publishedDateEstimate": "2025-11-30",
+            "badges": []
+        },
+        {
+            "title": "The Faustian Bargain of AI | Malcolm Guite:",
+            "videoId": "2unms176JzE",
+            "videoUrl": "https://www.youtube.com/watch?v=2unms176JzE",
+            "thumbnail": "https://i.ytimg.com/vi/2unms176JzE/hq720_custom_2.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDto2JXxmwbRh1RXbSdFCq2m0hD4Q&usqp=CCc",
+            "duration": "9:14",
+            "channel": {
+                "name": "Distant Moon"
+            },
+            "views": "54k views",
+            "published": "4 days ago",
+            "publishedDateEstimate": "2026-11-26",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Burn the boats.",
+            "videoId": "7K1QN2Ydt-M",
+            "videoUrl": "https://www.youtube.com/watch?v=7K1QN2Ydt-M&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/7K1QN2Ydt-M/hq720_custom_1.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLAvCYNLR7BQG9FZAOyASO5NQxIlkg&usqp=CCc",
+            "duration": "5:07",
+            "channel": {
+                "name": "Chispa Motivation"
+            },
+            "views": "23k views",
+            "published": "6 days ago",
+            "publishedDateEstimate": "2026-11-24",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Start With Being a King | Nassim Taleb & Naval Ravikant",
+            "videoId": "keNojJqYbFI",
+            "videoUrl": "https://www.youtube.com/watch?v=keNojJqYbFI",
+            "thumbnail": "https://i.ytimg.com/vi/keNojJqYbFI/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBPrEXz-efPJY6-uC0i2Y4CpIfRpA&usqp=CCc",
+            "duration": "8:06",
+            "channel": {
+                "name": "Freeport"
+            },
+            "views": "105k views",
+            "published": "1 mo ago",
+            "publishedDateEstimate": "2026-10-31",
+            "badges": []
+        },
+        {
+            "title": "The Earliest Sign Someone Lacks Empathy | Chase Hughes",
+            "videoId": "4dyr9KGDoZQ",
+            "videoUrl": "https://www.youtube.com/watch?v=4dyr9KGDoZQ&pp=ugUHEgVlbi1VUw%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/4dyr9KGDoZQ/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBkgVCYRhx9UmQ-0fsKeDJEV6CR8g&usqp=CCc",
+            "duration": "10:43",
+            "channel": {
+                "name": "Marc The Beginning"
+            },
+            "views": "15k views",
+            "published": "8 hr ago",
+            "publishedDateEstimate": "2026-11-29T18:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "[EXTENDED CONVERSATION] Why People Are INVISIBLE To Leaders And How To Fix It | Ethan Evans",
+            "videoId": "Rc80SoYMeDE",
+            "videoUrl": "https://www.youtube.com/watch?v=Rc80SoYMeDE&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/Rc80SoYMeDE/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLA_O1dGvusMdomuMlUa32U9m8M6Cw&usqp=CCc",
+            "duration": "1:16:59",
+            "channel": {
+                "name": "A Life Engineered"
+            },
+            "published": "1 yr ago",
+            "publishedDateEstimate": "2025-11-30",
+            "badges": [
+                "Members only"
+            ]
+        },
+        {
+            "title": "When Master Oogway Said What No One Else Dared To",
+            "videoId": "dK0wzQgYIdk",
+            "videoUrl": "https://www.youtube.com/watch?v=dK0wzQgYIdk",
+            "thumbnail": "https://i.ytimg.com/vi/dK0wzQgYIdk/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLD06HAaHOg2ixSeGk7p8WqCpLWHiQ&usqp=CCc",
+            "duration": "12:29",
+            "channel": {
+                "name": "Growth Ascent"
+            },
+            "views": "707k views",
+            "published": "2 wk ago",
+            "publishedDateEstimate": "2026-11-16",
+            "badges": []
+        },
+        {
+            "title": "A Practical Way To Let Life Do All The Work (I've done this for 5 years)",
+            "videoId": "lYw_b1jJ5gQ",
+            "videoUrl": "https://www.youtube.com/watch?v=lYw_b1jJ5gQ",
+            "thumbnail": "https://i.ytimg.com/vi/lYw_b1jJ5gQ/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBPqSgZQK7mJ6QB4jQO43jzbUTPog&usqp=CCc",
+            "duration": "9:50",
+            "channel": {
+                "name": "Saja Fendél"
+            },
+            "views": "26k views",
+            "published": "3 days ago",
+            "publishedDateEstimate": "2026-11-27",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "the T3 Code situation is insane",
+            "videoId": "MWNCTBwhY4w",
+            "videoUrl": "https://www.youtube.com/watch?v=MWNCTBwhY4w",
+            "thumbnail": "https://i.ytimg.com/vi/MWNCTBwhY4w/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLBZBHAL04KFvoGO1oPm-RAwVHeWQw&usqp=CCc",
+            "duration": "7:38",
+            "channel": {
+                "name": "OwenFromWork"
+            },
+            "views": "34k views",
+            "published": "2 days ago",
+            "publishedDateEstimate": "2026-11-28",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7",
+            "videoId": "1rponSUD1L8",
+            "videoUrl": "https://www.youtube.com/watch?v=1rponSUD1L8&pp=ugUHEgVlbi1HQg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/1rponSUD1L8/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLCuf41OhKPpprCpXHDJveovX06AjQ&usqp=CCc",
+            "duration": "1:52:13",
+            "channel": {
+                "name": "Chris Williamson"
+            },
+            "views": "87k views",
+            "published": "1 day ago",
+            "publishedDateEstimate": "2026-11-29",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "The Only 32 Minutes You Need To Simplify Everything | Rick Rubin Motivation",
+            "videoId": "FPMh0no06QU",
+            "videoUrl": "https://www.youtube.com/watch?v=FPMh0no06QU",
+            "thumbnail": "https://i.ytimg.com/vi/FPMh0no06QU/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLCjFTQ-EGHuIp6Z4YxFocb2ESyAcQ&usqp=CCc",
+            "duration": "31:39",
+            "channel": {
+                "name": "انسانی سفر"
+            },
+            "views": "516 views",
+            "published": "3 days ago",
+            "publishedDateEstimate": "2026-11-27",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "Ten Open Source Skills That Solve Claude's #1 Problem",
+            "videoId": "N-vO8lhdxS4",
+            "videoUrl": "https://www.youtube.com/watch?v=N-vO8lhdxS4&pp=ugUEEgJlbg%3D%3D",
+            "thumbnail": "https://i.ytimg.com/vi/N-vO8lhdxS4/hq720_custom_2.jpg?sqp=CJijs9gG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLDpGiR5GrFQbI9-tfwjBcPld9mVnA&usqp=CCc",
+            "duration": "10:27",
+            "channel": {
+                "name": "Chase AI"
+            },
+            "views": "5.2k views",
+            "published": "3 hr ago",
+            "publishedDateEstimate": "2026-11-29T23:00:00Z",
+            "badges": [
+                "New"
+            ]
+        },
+        {
+            "title": "AI's Strange Obsession with Enlightenment",
+            "videoId": "ZgpMtombn9A",
+            "videoUrl": "https://www.youtube.com/watch?v=ZgpMtombn9A",
+            "thumbnail": "https://i.ytimg.com/vi/ZgpMtombn9A/hq720.jpg?sqp=-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuAL3GA==&rs=AOn4CLB4nFNlsGGU-9vfX4NMDxM4VmCG9Q&usqp=CCc",
+            "duration": "24:30",
+            "channel": {
+                "name": "hands"
+            },
+            "views": "1.5m views",
+            "published": "2 wk ago",
+            "publishedDateEstimate": "2026-11-16",
+            "badges": []
+        }
+    ],
+    "shorts": []
+}
