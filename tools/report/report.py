@@ -49,7 +49,8 @@ META_FIELDS = [
 ]
 # yt-dlp errors that will not go away on retry; anything else (429, network) is retried next run.
 PERMANENT = re.compile(r"members-only|join this channel|private video|video unavailable|"
-                       r"has been removed|age-restricted|sign in to confirm your age", re.I)
+                       r"has been removed|age-restricted|sign in to confirm your age|"
+                       r"recording is not available", re.I)
 RATE_LIMITED = re.compile(r"\b429\b|too many requests|rate.?limit", re.I)
 PACE_S = 1.5  # pause between yt-dlp calls; 429s come from bursts
 BACKOFF_S = [60, 120, 300, 600, 1200]  # waits on consecutive 429s before giving up for the run
@@ -218,20 +219,40 @@ def download_audio(vid: str, d: Path) -> tuple[Path | None, float]:
     return files[0], time.monotonic() - t
 
 
+# mlx-whisper builds the spectrogram of its whole input at once, so peak memory grows with
+# length (4 GB at 1 h, 8 GB at 2.3 h); transcribing in pieces of this size caps it.
+WHISPER_CHUNK_S = 3600
+
+
 def whisper(audio: Path) -> tuple[dict, float]:
     import mlx.core as mx
     import mlx_whisper  # imported lazily: model load is slow and only needed on fallback
+    from mlx_whisper.audio import SAMPLE_RATE, load_audio
     t = time.monotonic()
     mx.reset_peak_memory()
-    try:
-        r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER_MODEL, verbose=None)
-    finally:
-        # MLX keeps freed GPU buffers cached; across long videos that grew past 12 GB and
-        # the run was killed for memory pressure (2026-12-06), so release them per video.
-        mx.clear_cache()
-    segs = [{"start": round(s["start"], 2), "end": round(s["end"], 2), "text": s["text"].strip()}
-            for s in r["segments"] if s["text"].strip()]
-    return {"source": "whisper", "language": r.get("language"), "model": WHISPER_MODEL,
+    samples, step = load_audio(str(audio)), WHISPER_CHUNK_S * SAMPLE_RATE
+    segs, language, offset = [], None, 0
+    while offset < len(samples):
+        try:
+            # language: detected on the first piece, then held so later pieces can't drift
+            r = mlx_whisper.transcribe(samples[offset:offset + step], verbose=None,
+                                       path_or_hf_repo=WHISPER_MODEL, language=language)
+        finally:
+            # MLX keeps freed GPU buffers cached; across long videos that grew past 12 GB
+            # and the run was killed for memory pressure (2026-12-06), so release them.
+            mx.clear_cache()
+        language = language or r.get("language")
+        keep, advance = r["segments"], len(samples)
+        if offset + step < len(samples):
+            # A cut mid-sentence makes whisper invent words near the end of a piece: keep
+            # segments ending 30 s before the cut, and start the next piece where they end.
+            keep = [s for s in keep if s["end"] <= WHISPER_CHUNK_S - 30]
+            advance = int(max(keep[-1]["end"] if keep else 0, WHISPER_CHUNK_S / 2) * SAMPLE_RATE)
+        base = offset / SAMPLE_RATE
+        segs += [{"start": round(base + s["start"], 2), "end": round(base + s["end"], 2),
+                  "text": s["text"].strip()} for s in keep if s["text"].strip()]
+        offset += advance
+    return {"source": "whisper", "language": language, "model": WHISPER_MODEL,
             "peak_gb": round(mx.get_peak_memory() / 2**30, 1),
             "segments": segs}, time.monotonic() - t
 
@@ -780,7 +801,8 @@ def main() -> int:
             stats["whisper_realtime_x"] = round(stats["whisper_audio_s"] / stats["whisper_wall_s"], 1)
         stats = {k: round(v, 1) if isinstance(v, float) else v for k, v in stats.items()}
         log(f"transcript: {stats}")
-        pending += stats["no meta"] + stats["deferred"] + stats["failed"]
+        # "no meta" already counts this run's meta retries
+        pending = stats["no meta"] + stats["deferred"] + stats["failed"]
 
     failed = False
     for src, entries in per_file.items():
