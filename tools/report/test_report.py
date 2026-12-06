@@ -68,6 +68,25 @@ def test_429_whisper_falls_back_at_once(tmp: Path) -> None:
     assert (stats["deferred"], stats["failed"]) == (0, 3), stats
 
 
+def test_usage_limit_defers_remaining_reports(tmp: Path) -> None:
+    R.CACHE, R.UsageLimit.hit = tmp, False
+    calls = []
+
+    def fake_claude(prompt, cwd, schema=None):
+        calls.append(cwd.name)
+        return "claude exited 1: You've hit your limit · resets 3pm"
+
+    R.run_claude = fake_claude
+    for vid in ("a", "b"):
+        (tmp / vid).mkdir()
+        (tmp / vid / "meta.json").write_text(json.dumps({"id": vid, "title": "t", "duration": 60}))
+        (tmp / vid / "transcript.json").write_text(json.dumps(
+            {"source": "captions", "segments": [{"start": 0, "end": 5, "text": "hi"}]}))
+    assert [R.make_report(v, False) for v in ("a", "b")] == ["deferred", "deferred"]
+    assert calls == ["a"], calls  # no retry, no call for b
+    assert not (tmp / "a" / "report.json").exists()
+
+
 def test_stage_list() -> None:
     assert R.stage_list("meta,transcript") == ["meta", "transcript"]
     try:

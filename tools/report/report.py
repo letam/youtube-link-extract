@@ -373,7 +373,8 @@ def run_claude(prompt: str, cwd: Path, schema: Path | None = None) -> dict | str
         out = None
     if p.returncode != 0 or not out or out.get("is_error"):
         (cwd / "claude.log").write_text(p.stdout + "\n" + p.stderr)
-        return f"claude exited {p.returncode}" + (f": {out['result'][:200]}" if out else "")
+        detail = str(out.get("result") or "") if out else (p.stderr or p.stdout)
+        return f"claude exited {p.returncode}: {' '.join(detail.split())[:200]}"
     (cwd / "claude.log").unlink(missing_ok=True)
     return out
 
@@ -419,6 +420,15 @@ def metadata_block(meta: dict) -> str:
     return "\n".join(rows) + f"\n\nDescription:\n\n{desc or '(none)'}"
 
 
+# `claude -p` runs on the logged-in Claude plan; once its usage limit is reached every
+# call fails until the reset, so stop the stage and leave the rest for a later run.
+USAGE_LIMIT = re.compile(r"usage limit|hit your limit|limit reached|limit will reset", re.I)
+
+
+class UsageLimit:
+    hit = False
+
+
 def write_with_claude(prompt: str, d: Path) -> dict | str:
     """Returns the report, schema-checked by the CLI, or an error string."""
     out = run_claude(prompt, d, HERE / "report.schema.json")
@@ -459,7 +469,14 @@ def make_report(vid: str, force: bool) -> str:
               .replace("{transcript}", chunk_transcript(tr["segments"])))
     t = time.monotonic()
     for attempt in (1, 2):
+        if UsageLimit.hit:
+            return "deferred"
         r = write_with_claude(prompt, d)
+        if isinstance(r, str) and USAGE_LIMIT.search(r):
+            if not UsageLimit.hit:
+                log(f"  Claude usage limit reached ({r}); leaving the rest for a later run")
+            UsageLimit.hit = True
+            return "deferred"
         problems = [r] if isinstance(r, str) else check_report(r, meta.get("duration") or 0)
         if not problems:
             break
@@ -809,9 +826,11 @@ def main() -> int:
         if "report" in a.stage:
             if not shutil.which("claude"):
                 sys.exit("claude not found on PATH")
-            if run_reports(src, entries, a.force, a.report_workers).get("failed"):
-                failed = True
-                continue
+            counts = run_reports(src, entries, a.force, a.report_workers)
+            failed |= bool(counts.get("failed"))
+            pending += counts.get("deferred", 0)
+            if counts.get("failed") or counts.get("deferred"):
+                continue  # an index missing reports would mislead; a rerun completes it
         if {"report", "index"} & set(a.stage):
             render_all(src, entries, out_dir)
             if not a.only:  # an index of a subset would be misleading
@@ -822,7 +841,7 @@ def main() -> int:
                 publish(src, out_dir)
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
     if pending:
-        log(f"{pending} videos still need meta or a transcript; rerun the same command")
+        log(f"{pending} videos still need meta, a transcript or a report; rerun the same command")
     return 1 if failed or pending else 0
 
 
