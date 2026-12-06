@@ -406,7 +406,8 @@ def metadata_block(meta: dict) -> str:
         f"- Title: {meta.get('title')}",
         f"- Channel: {meta.get('channel')}",
         f"- Uploaded: {d[:4]}-{d[4:6]}-{d[6:]}" if d else "- Uploaded: unknown",
-        f"- Duration: {ts(meta.get('duration') or 0)}",
+        f"- Duration: {ts(meta.get('duration') or 0)} ({meta.get('duration') or 0} s; every "
+        f"timestamp in the report falls within 0–{meta.get('duration') or 0} s)",
         f"- Views / likes / comments: {meta.get('view_count')} / {meta.get('like_count')} / "
         f"{meta.get('comment_count')}",
         f"- Tags: {', '.join(meta.get('tags') or []) or 'none'}",
@@ -468,10 +469,11 @@ def make_report(vid: str, force: bool) -> str:
               .replace("{source}", tr["source"])
               .replace("{transcript}", chunk_transcript(tr["segments"])))
     t = time.monotonic()
+    retry_note = ""
     for attempt in (1, 2):
         if UsageLimit.hit:
             return "deferred"
-        r = write_with_claude(prompt, d)
+        r = write_with_claude(prompt + retry_note, d)
         if isinstance(r, str) and USAGE_LIMIT.search(r):
             if not UsageLimit.hit:
                 log(f"  Claude usage limit reached ({r}); leaving the rest for a later run")
@@ -481,6 +483,10 @@ def make_report(vid: str, force: bool) -> str:
         if not problems:
             break
         log(f"  {vid}: attempt {attempt} rejected: {'; '.join(problems[:3])}")
+        if not isinstance(r, str):  # tell the retry what was wrong with its first answer
+            retry_note = ("\n\n## Correction\n\nA previous answer was rejected: "
+                          + "; ".join(problems) + ". Recheck every timestamp against the "
+                          "transcript's markers.")
     else:
         return "failed"
     write_json(rp, {"id": vid, "transcript_source": tr["source"],
