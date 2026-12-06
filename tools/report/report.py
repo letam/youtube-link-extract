@@ -7,9 +7,9 @@
 Stages (each cached per video under cache/<videoId>/, skipped when present):
   meta        yt-dlp metadata, trimmed to the fields reports need -> meta.json
   transcript  captions if YouTube serves them, else audio + mlx-whisper -> transcript.json
-  report      Codex (gpt-6.1-sol) summary in report.schema.json's shape -> report.json,
+  report      Claude (opus, high effort) summary in report.schema.json's shape -> report.json,
               rendered to <out>/<data-file>/<videoId>.md
-  index       verdict-grouped index plus a cross-video overview from Claude (opus)
+  index       verdict-grouped index plus a cross-video overview from Claude
               -> <out>/<data-file>/index.md (skipped with --only)
 
 Reports go to <out>, by default the sibling repo ../youtube-video-reports. When <out> is
@@ -319,7 +319,34 @@ def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int,
 
 HERE = Path(__file__).resolve().parent
 REPORTS = ROOT.parent / "youtube-video-reports"  # separate repo; override with --out
-CODEX_MODEL, CODEX_EFFORT = "gpt-6.1-sol", "medium"
+MODEL, EFFORT = "opus", "high"
+# Replaces Claude Code's default system prompt; with no tools, MCP servers, settings or
+# CLAUDE.md, a call carries ~1K tokens of overhead instead of ~21K.
+SYSTEM_PROMPT = "You write careful, plain-spoken reports from material the user supplies."
+
+
+def run_claude(prompt: str, cwd: Path, schema: Path | None = None) -> dict | str:
+    """One isolated `claude -p` call. Returns its JSON result, or an error string
+    (details in cwd/claude.log)."""
+    cmd = ["claude", "-p", "--model", MODEL, "--effort", EFFORT, "--tools", "",
+           "--strict-mcp-config", "--setting-sources", "", "--no-session-persistence",
+           "--disable-slash-commands", "--system-prompt", SYSTEM_PROMPT, "--output-format", "json"]
+    if schema:
+        cmd += ["--json-schema", schema.read_text()]
+    try:
+        p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900,
+                           cwd=cwd)
+    except subprocess.TimeoutExpired:
+        return "claude timed out after 900s"
+    try:
+        out = json.loads(p.stdout)
+    except json.JSONDecodeError:
+        out = None
+    if p.returncode != 0 or not out or out.get("is_error"):
+        (cwd / "claude.log").write_text(p.stdout + "\n" + p.stderr)
+        return f"claude exited {p.returncode}" + (f": {out['result'][:200]}" if out else "")
+    (cwd / "claude.log").unlink(missing_ok=True)
+    return out
 
 
 def ts(s: float) -> str:
@@ -363,27 +390,15 @@ def metadata_block(meta: dict) -> str:
     return "\n".join(rows) + f"\n\nDescription:\n\n{desc or '(none)'}"
 
 
-def run_codex(prompt: str, d: Path) -> dict | str:
-    """Returns the parsed report, or an error string."""
-    out = d / "report.raw.json"
-    out.unlink(missing_ok=True)
-    try:
-        p = subprocess.run(
-            ["codex", "exec", "--ephemeral", "--skip-git-repo-check", "-s", "read-only",
-             "-C", str(d), "-m", CODEX_MODEL, "-c", f"model_reasoning_effort={CODEX_EFFORT}",
-             "--output-schema", str(HERE / "report.schema.json"), "-o", str(out), "-"],
-            input=prompt, capture_output=True, text=True, timeout=900)
-    except subprocess.TimeoutExpired:
-        return "codex timed out after 900s"
-    if p.returncode != 0 or not out.exists():
-        (d / "report.log").write_text(p.stdout + "\n" + p.stderr)
-        return f"codex exited {p.returncode}"
-    try:
-        return json.loads(out.read_text())
-    except json.JSONDecodeError as e:
-        return f"invalid JSON: {e}"
-    finally:
-        out.unlink(missing_ok=True)
+def write_with_claude(prompt: str, d: Path) -> dict | str:
+    """Returns the report, schema-checked by the CLI, or an error string."""
+    out = run_claude(prompt, d, HERE / "report.schema.json")
+    if isinstance(out, str):
+        return out
+    if not isinstance(r := out.get("structured_output"), dict):
+        return "no structured output"
+    return {"model": next(iter(out.get("modelUsage") or {}), MODEL), "effort": EFFORT,
+            "cost_usd": round(out.get("total_cost_usd") or 0, 4), **r}
 
 
 def check_report(r: dict, duration: int) -> list[str]:
@@ -415,17 +430,15 @@ def make_report(vid: str, force: bool) -> str:
               .replace("{transcript}", chunk_transcript(tr["segments"])))
     t = time.monotonic()
     for attempt in (1, 2):
-        r = run_codex(prompt, d)
+        r = write_with_claude(prompt, d)
         problems = [r] if isinstance(r, str) else check_report(r, meta.get("duration") or 0)
         if not problems:
             break
         log(f"  {vid}: attempt {attempt} rejected: {'; '.join(problems[:3])}")
     else:
         return "failed"
-    write_json(rp, {"id": vid, "model": CODEX_MODEL, "effort": CODEX_EFFORT,
-                    "transcript_source": tr["source"], "seconds": round(time.monotonic() - t),
-                    "created": now(), **r})
-    (d / "report.log").unlink(missing_ok=True)
+    write_json(rp, {"id": vid, "transcript_source": tr["source"],
+                    "seconds": round(time.monotonic() - t), "created": now(), **r})
     return "ok"
 
 
@@ -523,9 +536,6 @@ def render_all(src: Path, entries: list[dict], out_root: Path) -> None:
 
 # ---------- stage: index ----------
 
-OVERVIEW_MODEL = "opus"
-
-
 def load_reports(entries: list[dict]) -> list[tuple[dict, dict, dict | None]]:
     out = []
     for e in entries:
@@ -581,18 +591,10 @@ def write_overview(src: Path, rows: list, force: bool) -> str | None:
               .replace("{count}", str(len(compact)))
               .replace("{counts}", json.dumps(batch_counts(compact), ensure_ascii=False, indent=1))
               .replace("{reports}", json.dumps(compact, ensure_ascii=False, indent=1)))
-    try:
-        p = subprocess.run(["claude", "-p", "--model", OVERVIEW_MODEL, "--tools", "",
-                            "--no-session-persistence", "--disable-slash-commands"],
-                           input=prompt, capture_output=True, text=True, timeout=900, cwd=CACHE)
-    except subprocess.TimeoutExpired:
-        log("  overview: claude timed out after 900s")
+    out = run_claude(prompt, CACHE)
+    if isinstance(out, str) or not (text := (out.get("result") or "").strip()):
+        log(f"  overview: {out if isinstance(out, str) else 'empty reply'}")
         return None
-    if p.returncode != 0 or not p.stdout.strip():
-        (CACHE / f"{src.stem}.overview.log").write_text(p.stdout + "\n" + p.stderr)
-        log(f"  overview: claude exited {p.returncode}")
-        return None
-    text = p.stdout.strip()
     ids = {e["videoId"] for e, _, _ in rows}
     if bad := set(re.findall(r"\]\(([\w-]+)\.md\)", text)) - ids:
         log(f"  overview: links to unknown videos {sorted(bad)}; not saved")
@@ -719,7 +721,7 @@ def main() -> int:
     ap.add_argument("--workers", type=int, default=3, help="parallel audio downloads")
     ap.add_argument("--out", type=Path, default=REPORTS,
                     help=f"directory for rendered reports (default: {REPORTS})")
-    ap.add_argument("--report-workers", type=int, default=4, help="parallel Codex runs")
+    ap.add_argument("--report-workers", type=int, default=4, help="parallel Claude runs")
     ap.add_argument("--no-push", action="store_true",
                     help="don't commit and push <out> when it is a git repo")
     a = ap.parse_args()
@@ -775,8 +777,8 @@ def main() -> int:
     failed = False
     for src, entries in per_file.items():
         if "report" in a.stage:
-            if not shutil.which("codex"):
-                sys.exit("codex not found on PATH")
+            if not shutil.which("claude"):
+                sys.exit("claude not found on PATH")
             if run_reports(src, entries, a.force, a.report_workers).get("failed"):
                 failed = True
                 continue
