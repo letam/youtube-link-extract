@@ -219,12 +219,20 @@ def download_audio(vid: str, d: Path) -> tuple[Path | None, float]:
 
 
 def whisper(audio: Path) -> tuple[dict, float]:
+    import mlx.core as mx
     import mlx_whisper  # imported lazily: model load is slow and only needed on fallback
     t = time.monotonic()
-    r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER_MODEL, verbose=None)
+    mx.reset_peak_memory()
+    try:
+        r = mlx_whisper.transcribe(str(audio), path_or_hf_repo=WHISPER_MODEL, verbose=None)
+    finally:
+        # MLX keeps freed GPU buffers cached; across long videos that grew past 12 GB and
+        # the run was killed for memory pressure (2026-12-06), so release them per video.
+        mx.clear_cache()
     segs = [{"start": round(s["start"], 2), "end": round(s["end"], 2), "text": s["text"].strip()}
             for s in r["segments"] if s["text"].strip()]
     return {"source": "whisper", "language": r.get("language"), "model": WHISPER_MODEL,
+            "peak_gb": round(mx.get_peak_memory() / 2**30, 1),
             "segments": segs}, time.monotonic() - t
 
 
@@ -311,7 +319,7 @@ def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int,
             stats["whisper_audio_s"] += dur
             stats["whisper_wall_s"] += w_s
             log(f"  [{i}/{len(todo)}] {vid}: whisper {dur/60:.0f} min audio in {w_s:.0f}s "
-                f"({dur / max(w_s, 1e-9):.0f}x realtime)")
+                f"({dur / max(w_s, 1e-9):.0f}x realtime, peak {tr['peak_gb']} GB)")
     return stats
 
 
