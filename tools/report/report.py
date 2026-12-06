@@ -15,9 +15,13 @@ Stages (each cached per video under cache/<videoId>/, skipped when present):
 Reports go to <out>, by default the sibling repo ../youtube-video-reports. When <out> is
 a git repo, the run's folder and README are committed and pushed (--no-push to skip).
 
+Meta and transcript run once over the videos of every file given, deduplicated; report and
+index run per file.
+
 Usage:
   uv run tools/report/report.py --latest
   uv run tools/report/report.py data/<file>.json --only=<id>,<id> --force
+  uv run tools/report/report.py --latest 5 --stage meta,transcript --on-429 wait
 """
 
 from __future__ import annotations
@@ -46,6 +50,10 @@ META_FIELDS = [
 # yt-dlp errors that will not go away on retry; anything else (429, network) is retried next run.
 PERMANENT = re.compile(r"members-only|join this channel|private video|video unavailable|"
                        r"has been removed|age-restricted|sign in to confirm your age", re.I)
+RATE_LIMITED = re.compile(r"\b429\b|too many requests|rate.?limit", re.I)
+PACE_S = 1.5  # pause between yt-dlp calls; 429s come from bursts
+BACKOFF_S = [60, 120, 300, 600, 1200]  # waits on consecutive 429s before giving up for the run
+STAGES = ["meta", "transcript", "report", "index"]
 
 
 def now() -> str:
@@ -70,13 +78,18 @@ def run_key(p: Path):
     return (m.group(1), int(m.group(2) or 0), p.name) if m else ("", 0, p.name)
 
 
-def latest_data_file() -> Path:
-    return max(DATA.glob("*.json"), key=run_key)
+def latest_data_files(n: int) -> list[Path]:
+    return sorted(DATA.glob("*.json"), key=run_key, reverse=True)[:n]
+
+
+# Pasting the extractor's clipboard JSON into a terminal can append the kitty keyboard
+# protocol's key-release report for Cmd+V (ESC[118;1:3u); every data file up to
+# 2026-11-29 had one, and some broke parsing. Those are cleaned; strip any new ones.
+TERMINAL_ESCAPE = re.compile(r"\x1b\[[0-9;:?]*[A-Za-z~]")
 
 
 def load_videos(path: Path) -> list[dict]:
-    # strict=False: some extractor output contains raw control characters inside titles.
-    d = json.loads(path.read_text(), strict=False)
+    d = json.loads(TERMINAL_ESCAPE.sub("", path.read_text()), strict=False)  # tolerate raw control chars
     items = (d.get("videos") or []) + (d.get("shorts") or []) if isinstance(d, dict) else d
     seen, out = set(), []
     for it in items:
@@ -99,16 +112,38 @@ def url(vid: str) -> str:
     return f"https://www.youtube.com/watch?v={vid}"
 
 
+class RateLimit:
+    """Backoff on consecutive 429s, shared by the meta and caption stages (one IP, one limit)."""
+    strikes = 0
+
+    @classmethod
+    def ok(cls) -> None:
+        cls.strikes = 0
+
+    @classmethod
+    def wait(cls, what: str) -> bool:
+        """Sleep before a retry; False once the schedule is used up (give up for this run)."""
+        if cls.strikes >= len(BACKOFF_S):
+            return False
+        s = BACKOFF_S[cls.strikes]
+        cls.strikes += 1
+        log(f"  {what} rate-limited (429); waiting {s}s [{cls.strikes}/{len(BACKOFF_S)}]")
+        time.sleep(s)
+        return True
+
+
 # ---------- stage: meta ----------
 
 def fetch_meta(vid: str, d: Path) -> str:
-    """Returns 'ok', 'unavailable' (cached as permanent) or 'retry'."""
+    """Returns 'ok', 'unavailable' (cached as permanent), 'rate-limited' or 'retry'."""
     p = ytdlp(["-J", "--skip-download", url(vid)], d / "meta.log")
     if p.returncode != 0:
         err = p.stderr.strip().splitlines()[-1] if p.stderr.strip() else "yt-dlp failed"
         if PERMANENT.search(p.stderr):
             write_json(d / "meta.json", {"id": vid, "unavailable": err, "fetched": now()})
             return "unavailable"
+        if RATE_LIMITED.search(p.stderr):
+            return "rate-limited"
         log(f"  meta retry later: {err}")
         return "retry"
     info = json.loads(p.stdout)
@@ -124,7 +159,8 @@ def fetch_meta(vid: str, d: Path) -> str:
 # ---------- stage: transcript ----------
 
 class CaptionBreaker:
-    """After the first 429 from the caption endpoint, stop trying captions for this run."""
+    """Once captions stay rate-limited (at once with --on-429 whisper, after the backoff
+    schedule with wait), stop trying captions for this run."""
     tripped = False
 
 
@@ -152,21 +188,13 @@ def parse_json3(path: Path) -> list[dict]:
     return segs
 
 
-def try_captions(vid: str, d: Path, meta: dict) -> dict | None:
-    if CaptionBreaker.tripped:
-        return None
-    pick = caption_lang(meta)
-    if not pick:
-        return None
-    code, auto = pick
+def try_captions(vid: str, d: Path, code: str, auto: bool) -> dict | str | None:
+    """The transcript, 'rate-limited', or None if captions could not be had."""
     flag = "--write-auto-subs" if auto else "--write-subs"
     p = ytdlp(["--skip-download", flag, "--sub-langs", code, "--sub-format", "json3",
                "-o", str(d / "subs.%(ext)s"), url(vid)], d / "captions.log")
     if p.returncode != 0:
-        if "429" in p.stderr:
-            CaptionBreaker.tripped = True
-            log("  captions rate-limited (429); using whisper for the rest of this run")
-        return None
+        return "rate-limited" if RATE_LIMITED.search(p.stderr) else None
     files = list(d.glob("subs.*.json3"))
     if not files:
         return None
@@ -207,15 +235,33 @@ def finish_transcript(vid: str, d: Path, meta: dict, tr: dict, **timing) -> None
                                        "created": now()})
 
 
-def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int) -> dict:
-    stats = {"captions": 0, "auto-captions": 0, "whisper": 0, "none": 0, "failed": 0,
+def captions_for(vid: str, d: Path, code: str, auto: bool, on_429: str) -> dict | None:
+    """Captions with 429 handling: back off and retry (wait), or trip the breaker."""
+    while (tr := try_captions(vid, d, code, auto)) == "rate-limited":
+        if on_429 == "wait" and RateLimit.wait("captions"):
+            continue
+        CaptionBreaker.tripped = True
+        log("  captions rate-limited (429); " + (
+            "leaving captioned videos for the next run" if on_429 == "wait"
+            else "using whisper for the rest of this run"))
+        return None
+    time.sleep(PACE_S)
+    if tr:
+        RateLimit.ok()
+    return tr
+
+
+def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int,
+                    on_429: str) -> dict:
+    stats = {"captions": 0, "auto-captions": 0, "whisper": 0, "none": 0, "no meta": 0,
+             "deferred": 0, "failed": 0,
              "whisper_audio_s": 0.0, "whisper_wall_s": 0.0, "download_wall_s": 0.0}
     todo = []
     for vid in vids:
         d = CACHE / vid
         mp = d / "meta.json"
         if not mp.exists():
-            stats["failed"] += 1
+            stats["no meta"] += 1
             continue
         tp = d / "transcript.json"
         if tp.exists() and not force:
@@ -227,10 +273,14 @@ def run_transcripts(vids: list[str], force: bool, captions: bool, workers: int) 
                                              "segments": []})
             stats["none"] += 1
             continue
-        if captions and (tr := try_captions(vid, d, meta)):
+        pick = caption_lang(meta) if captions else None
+        if pick and not CaptionBreaker.tripped and (tr := captions_for(vid, d, *pick, on_429)):
             finish_transcript(vid, d, meta, tr)
             stats[tr["source"]] += 1
             log(f"  {vid}: {tr['source']} ({len(tr['segments'])} segments)")
+            continue
+        if pick and CaptionBreaker.tripped and on_429 == "wait":
+            stats["deferred"] += 1  # has captions; a later run fetches them
             continue
         todo.append((vid, d, meta))
 
@@ -644,16 +694,28 @@ def publish(src: Path, out_root: Path) -> None:
 
 # ---------- main ----------
 
+def stage_list(s: str) -> list[str]:
+    stages = s.split(",")
+    if bad := [x for x in stages if x not in STAGES]:
+        raise argparse.ArgumentTypeError(f"unknown stage {bad[0]!r}; choose from {STAGES}")
+    return stages
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("file", nargs="?", type=Path, help="data file (default: --latest)")
-    ap.add_argument("--latest", action="store_true", help="use the newest data file")
+    ap.add_argument("files", nargs="*", type=Path, help="data files (default: --latest)")
+    ap.add_argument("--latest", metavar="N", type=int, nargs="?", const=1,
+                    help="use the newest N data files (default 1)")
     ap.add_argument("--only", metavar="ID,ID", type=lambda s: s.split(","),
                     help="restrict to these video IDs (use --only=ID when an ID starts with -)")
-    ap.add_argument("--stage", choices=["meta", "transcript", "report", "index"],
-                    help="run only this stage")
+    ap.add_argument("--stage", metavar="STAGE,STAGE", type=stage_list, default=STAGES,
+                    help=f"run only these stages, of {','.join(STAGES)}")
     ap.add_argument("--force", action="store_true", help="redo stages even if cached")
     ap.add_argument("--no-captions", action="store_true", help="skip captions, always whisper")
+    ap.add_argument("--on-429", choices=["whisper", "wait"], default="whisper",
+                    help="when captions are rate-limited: whisper the rest of the run (default),\n"
+                         "or back off and retry, leaving captioned videos for the next run\n"
+                         "if the limit persists (for big batches: whisper runs ~25x realtime)")
     ap.add_argument("--workers", type=int, default=3, help="parallel audio downloads")
     ap.add_argument("--out", type=Path, default=REPORTS,
                     help=f"directory for rendered reports (default: {REPORTS})")
@@ -661,55 +723,75 @@ def main() -> int:
     ap.add_argument("--no-push", action="store_true",
                     help="don't commit and push <out> when it is a git repo")
     a = ap.parse_args()
+    if a.files and a.latest:
+        ap.error("give data files or --latest, not both")
 
     out_dir = a.out.expanduser().resolve()
     if not shutil.which("yt-dlp"):
         sys.exit("yt-dlp not found on PATH")
-    src = a.file or latest_data_file()
-    videos = load_videos(src)
-    entries = [v for v in videos if not a.only or v["videoId"] in a.only]
-    vids = [v["videoId"] for v in entries]
-    log(f"{src.name}: {len(vids)} videos")
+    srcs = a.files or latest_data_files(a.latest or 1)
+    per_file: dict[Path, list[dict]] = {}
+    vids: list[str] = []  # every selected video once, in file order
+    for src in srcs:
+        per_file[src] = [v for v in load_videos(src) if not a.only or v["videoId"] in a.only]
+        log(f"{src.name}: {len(per_file[src])} videos")
+        vids += [v["videoId"] for v in per_file[src]]
+    vids = list(dict.fromkeys(vids))
+    if len(srcs) > 1:
+        log(f"{len(vids)} unique videos across {len(srcs)} files")
 
     t0 = time.monotonic()
     meta_counts = {"ok": 0, "cached": 0, "unavailable": 0, "retry": 0}
-    if a.stage in (None, "meta"):
+    if "meta" in a.stage:
         for i, vid in enumerate(vids, 1):
             d = CACHE / vid
             d.mkdir(parents=True, exist_ok=True)
             if (d / "meta.json").exists() and not a.force:
                 meta_counts["cached"] += 1
                 continue
-            r = fetch_meta(vid, d)
+            while (r := fetch_meta(vid, d)) == "rate-limited" and RateLimit.wait("meta"):
+                pass
+            if r == "rate-limited":
+                left = sum(not (CACHE / v / "meta.json").exists() for v in vids[i - 1:])
+                meta_counts["retry"] += left
+                log(f"meta: still rate-limited; stopping with {left} left for the next run")
+                break
+            if r == "ok":
+                RateLimit.ok()
             meta_counts[r] += 1
             log(f"[meta {i}/{len(vids)}] {vid}: {r}")
-            time.sleep(1.5)  # be gentle; 429s come from bursts
+            time.sleep(PACE_S)
         log(f"meta: {meta_counts}")
 
-    if a.stage in (None, "transcript"):
-        stats = run_transcripts(vids, a.force, not a.no_captions, a.workers)
+    pending = meta_counts["retry"]
+    if "transcript" in a.stage:
+        stats = run_transcripts(vids, a.force, not a.no_captions, a.workers, a.on_429)
         if stats["whisper_wall_s"]:
             stats["whisper_realtime_x"] = round(stats["whisper_audio_s"] / stats["whisper_wall_s"], 1)
         stats = {k: round(v, 1) if isinstance(v, float) else v for k, v in stats.items()}
         log(f"transcript: {stats}")
+        pending += stats["no meta"] + stats["deferred"] + stats["failed"]
 
-    if a.stage in (None, "report"):
-        if not shutil.which("codex"):
-            sys.exit("codex not found on PATH")
-        counts = run_reports(src, entries, a.force, a.report_workers)
-        if counts.get("failed"):
-            return 1
-
-    if a.stage in (None, "report", "index"):
-        render_all(src, entries, out_dir)
-        if not a.only:  # an index of a subset would be misleading
-            if not shutil.which("claude"):
-                sys.exit("claude not found on PATH")
-            write_index(src, entries, a.force and a.stage == "index", out_dir)
-        if not a.no_push:
-            publish(src, out_dir)
+    failed = False
+    for src, entries in per_file.items():
+        if "report" in a.stage:
+            if not shutil.which("codex"):
+                sys.exit("codex not found on PATH")
+            if run_reports(src, entries, a.force, a.report_workers).get("failed"):
+                failed = True
+                continue
+        if {"report", "index"} & set(a.stage):
+            render_all(src, entries, out_dir)
+            if not a.only:  # an index of a subset would be misleading
+                if not shutil.which("claude"):
+                    sys.exit("claude not found on PATH")
+                write_index(src, entries, a.force and "index" in a.stage, out_dir)
+            if not a.no_push:
+                publish(src, out_dir)
     log(f"total wall time: {time.monotonic() - t0:.0f}s")
-    return 1 if meta_counts["retry"] else 0
+    if pending:
+        log(f"{pending} videos still need meta or a transcript; rerun the same command")
+    return 1 if failed or pending else 0
 
 
 if __name__ == "__main__":
