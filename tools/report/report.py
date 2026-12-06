@@ -423,7 +423,7 @@ def metadata_block(meta: dict) -> str:
 
 # `claude -p` runs on the logged-in Claude plan; once its usage limit is reached every
 # call fails until the reset, so stop the stage and leave the rest for a later run.
-USAGE_LIMIT = re.compile(r"usage limit|hit your limit|limit reached|limit will reset", re.I)
+USAGE_LIMIT = re.compile(r"usage limit|hit your [\w -]*limit|limit reached|out of usage|limit will reset", re.I)
 
 
 class UsageLimit:
