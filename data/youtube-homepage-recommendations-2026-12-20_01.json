@@ -1,0 +1,722 @@
+{
+  "videos": [
+    {
+      "videoId": "6qj4gGfxJww",
+      "videoUrl": "https://www.youtube.com/watch?v=6qj4gGfxJww",
+      "thumbnail": "https://i.ytimg.com/vi/6qj4gGfxJww/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLASSP--ZriLRENFGqE8URaSBptMKw",
+      "duration": "Sponsored",
+      "channel": null,
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "What Jordan Peterson Says About Sleep",
+      "videoId": "pCvjYOSDKnw",
+      "videoUrl": "https://www.youtube.com/watch?v=pCvjYOSDKnw",
+      "thumbnail": "https://i.ytimg.com/vi/pCvjYOSDKnw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDQs37nrmhJ7JtzoC-s38uvdx3B5g",
+      "duration": "0:45",
+      "channel": {
+        "name": "106k"
+      },
+      "views": "106k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-22",
+      "badges": []
+    },
+    {
+      "title": "Nora En Pure 4-Hour Set Purified Prague 2026",
+      "videoId": "3IBAsGy2-_M",
+      "videoUrl": "https://www.youtube.com/watch?v=3IBAsGy2-_M",
+      "thumbnail": "https://i.ytimg.com/vi/3IBAsGy2-_M/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBaD1vp8ewOZFRqU6Jb0yhzH9DguQ",
+      "duration": "4:01:51",
+      "channel": {
+        "name": "268k"
+      },
+      "views": "268k views",
+      "published": "7 days ago",
+      "publishedDateEstimate": "2026-12-14",
+      "badges": []
+    },
+    {
+      "title": "Dr. Jordan B  Peterson - Exercise for Authenticity and Integrity",
+      "videoId": "SRC2mVNNGhg",
+      "videoUrl": "https://www.youtube.com/watch?v=SRC2mVNNGhg",
+      "thumbnail": "https://i.ytimg.com/vi/SRC2mVNNGhg/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD8eYUKLoGiqX5hpSSzlMR-1M-6aw",
+      "duration": "2:00",
+      "channel": {
+        "name": "66k"
+      },
+      "views": "66k views",
+      "published": "10 yr ago",
+      "publishedDateEstimate": "2016-12-23",
+      "badges": []
+    },
+    {
+      "title": "I’m tired… so I’m going to do the unthinkable",
+      "videoId": "_LhcYjWQoAI",
+      "videoUrl": "https://www.youtube.com/watch?v=_LhcYjWQoAI&pp=ugUHEgVlbi1DQQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_LhcYjWQoAI/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA3wNt9LBvnmR1grXZgEoxJc92cSg",
+      "duration": "0:36",
+      "channel": {
+        "name": "1.1k"
+      },
+      "views": "1.1k views",
+      "published": "23 hr ago",
+      "publishedDateEstimate": "2026-12-20T06:00:00Z",
+      "badges": []
+    },
+    {
+      "title": "Satya Speaks",
+      "videoId": null,
+      "videoUrl": null,
+      "thumbnail": "https://yt3.googleusercontent.com/QIWtxPA900wEiA8XP2_SF7fa8xlcUL4VXqDEShOjQ4sEgLMGySTQVfLeolplsn-Ez95Tijko=w1656-h1440-c-nu",
+      "channel": {
+        "name": "CA$11.99"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "The Diary Of A CEO",
+      "videoId": null,
+      "videoUrl": null,
+      "thumbnail": "https://yt3.googleusercontent.com/0vkN_FcmfeOu_Qx_J5MTaGayJr5gA50CxXSCrG8qooHFHQk7jyiSVs0KNvvrfXK49aXX1C0aDg=w1656-h1440-c-nu",
+      "channel": {
+        "name": "CA$13.49"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "Essentia Foundation",
+      "videoId": null,
+      "videoUrl": null,
+      "thumbnail": "https://yt3.googleusercontent.com/FL5UF1YUDMes17MVJu6CIotVPWLnbUAHH7Et9sfFpkbUaC5xaQ4-tbpnnv87lIMKrB_uTtWpfQ=w1656-h1440-c-nu",
+      "channel": {
+        "name": "CA$13.49"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "HealthyGamerGG",
+      "videoId": null,
+      "videoUrl": null,
+      "thumbnail": "https://yt3.googleusercontent.com/gjI-t9Ux7kIJt3eeijP-7jbS8qGNz3-qe8Kpg8MOwJZNcjjhafaPS-Lz51TkDWAGeTwVk_Gn=w1656-h1440-c-nu",
+      "channel": {
+        "name": "CA$19.99"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "Mix – Ao no Kiseki OST Unfathomed Force [Original+Evolution] (Extended Ver.)",
+      "videoId": "6sE6iyAg_z0",
+      "videoUrl": "https://www.youtube.com/watch?v=6sE6iyAg_z0&list=RD6sE6iyAg_z0&start_radio=1",
+      "thumbnail": "https://i.ytimg.com/vi/6sE6iyAg_z0/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLDVBVp2rYpQY_nZUDqUi4_0k5cPNw",
+      "duration": "Mix",
+      "channel": {
+        "name": "Falcom Sound Team jdk and more"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "It's All Uphill for Software Engineers",
+      "videoId": "AF0fcgKsmNw",
+      "videoUrl": "https://www.youtube.com/watch?v=AF0fcgKsmNw",
+      "thumbnail": "https://i.ytimg.com/vi/AF0fcgKsmNw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCTLIUG8Vv3HpTQUuYXgbn1-nsiSg",
+      "duration": "2:26",
+      "channel": {
+        "name": "131k"
+      },
+      "views": "131k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-11",
+      "badges": []
+    },
+    {
+      "title": "Dopamine & the Modern Trap│Anna Lembke (Bestselling author of “Dopamine Nation”)",
+      "videoId": "j-NJQsyEOFc",
+      "videoUrl": "https://www.youtube.com/watch?v=j-NJQsyEOFc",
+      "thumbnail": "https://i.ytimg.com/vi/j-NJQsyEOFc/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDRjdFV5DE28JvywID-f7xDtRzLLA",
+      "duration": "48:36",
+      "channel": {
+        "name": "12k"
+      },
+      "views": "12k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-21",
+      "badges": []
+    },
+    {
+      "videoId": "Fuoh9yUxU20",
+      "videoUrl": "https://www.youtube.com/watch?v=Fuoh9yUxU20",
+      "thumbnail": "https://i.ytimg.com/vi/Fuoh9yUxU20/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLB7_nNPTxADY54qq0Gw30CZj9CUCA",
+      "duration": "Sponsored",
+      "channel": null,
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "Poteto's secret to quality AI Code",
+      "videoId": "oUxt3qG3QvE",
+      "videoUrl": "https://www.youtube.com/watch?v=oUxt3qG3QvE&pp=0gcJCeIIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/oUxt3qG3QvE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD6iCKC1laX8ZuOQeksSaQp36qtyg",
+      "duration": "28:47",
+      "channel": {
+        "name": "118k"
+      },
+      "views": "118k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-17",
+      "badges": []
+    },
+    {
+      "title": "Mix – Wonder Girls \"NOBODY (Eng. Ver)\" M/V",
+      "videoId": "BA7fdSkp8ds",
+      "videoUrl": "https://www.youtube.com/watch?v=BA7fdSkp8ds&list=RDBA7fdSkp8ds&start_radio=1",
+      "thumbnail": "https://i.ytimg.com/vi/BA7fdSkp8ds/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4FgALgA4oCDAgAEAEYciBQKEUwDw==&rs=AOn4CLCfhB4idqYzq-db8BOtlIHIYI-GIA",
+      "duration": "Mix",
+      "channel": {
+        "name": "Wonder Girls, Girls' Generation, ROSÉ and more"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "The Power of a Calm Mind",
+      "videoId": "KS-Ki-vApmM",
+      "videoUrl": "https://www.youtube.com/watch?v=KS-Ki-vApmM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/KS-Ki-vApmM/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCm0fheEecwQYAs3r5-Nx53AOkikA",
+      "duration": "1:57",
+      "channel": {
+        "name": "136k"
+      },
+      "views": "136k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-07",
+      "badges": []
+    },
+    {
+      "title": "How Kanye West unlocked all limitations by removing the ultimate limiter - FEAR",
+      "videoId": "4T9JGEcM2xw",
+      "videoUrl": "https://www.youtube.com/watch?v=4T9JGEcM2xw",
+      "thumbnail": "https://i.ytimg.com/vi/4T9JGEcM2xw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCTuFKwcdrtDHvwDAhlxCcEUHyjmQ",
+      "duration": "5:17",
+      "channel": {
+        "name": "109k"
+      },
+      "views": "109k views",
+      "published": "6 yr ago",
+      "publishedDateEstimate": "2020-12-22",
+      "badges": []
+    },
+    {
+      "title": "How I Built My Body: Thierry Henry | Men’s Health UK",
+      "videoId": "RIshaCrQ-nw",
+      "videoUrl": "https://www.youtube.com/watch?v=RIshaCrQ-nw&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://[118;1:3ui.ytimg.com/vi/RIshaCrQ-nw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBoP3OW3Nl8ZXHC9y5QBEHq4bu9bA",
+      "duration": "10:06",
+      "channel": {
+        "name": "902k"
+      },
+      "views": "902k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": []
+    },
+    {
+      "title": "Mix – Life Goes On｜機動戦士ガンダムSEED DESTINY（Cover）",
+      "videoId": "gkMyvktpC7M",
+      "videoUrl": "https://www.youtube.com/watch?v=gkMyvktpC7M&list=RDgkMyvktpC7M&start_radio=1",
+      "thumbnail": "https://i.ytimg.com/vi/gkMyvktpC7M/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4AfwJgALQBYoCDAgAEAEYEyAUKH8wDw==&rs=AOn4CLA8Gx5tprWZ2Vs6aK5Rln6lpiKsQg",
+      "duration": "Mix",
+      "channel": {
+        "name": "Personalised mix for you"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson |NEW| Having a sense of humor gives you higher status",
+      "videoId": "pyWwuv1UkRg",
+      "videoUrl": "https://www.youtube.com/watch?v=pyWwuv1UkRg&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/pyWwuv1UkRg/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLC4gm0tHR5k6rtM3U8uyk_zYzrdKQ",
+      "duration": "5:57",
+      "channel": {
+        "name": "577k"
+      },
+      "views": "577k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-23",
+      "badges": []
+    },
+    {
+      "title": "Why & how you’re different from your siblings (but I respect your time)",
+      "videoId": "KE4q1eMdP0k",
+      "videoUrl": "https://www.youtube.com/watch?v=KE4q1eMdP0k",
+      "thumbnail": "https://i.ytimg.com/vi/KE4q1eMdP0k/hq720_custom_1.jpg?sqp=CJzUotkG-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBmzjwh0-oripn9My_MHvaokhUrdw",
+      "duration": "1:49",
+      "channel": {
+        "name": "112k"
+      },
+      "views": "112k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": []
+    },
+    {
+      "title": "Mix – Zara Larsson - Lush Life (Official Video)",
+      "videoId": "tD4HCZe-tew",
+      "videoUrl": "https://www.youtube.com/watch?v=tD4HCZe-tew&list=RDtD4HCZe-tew&start_radio=1",
+      "thumbnail": "https://i.ytimg.com/vi/tD4HCZe-tew/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYfyATKHQwDw==&rs=AOn4CLCgAz6U6cI_pfiiU0Uaaxr0Ei1iKQ",
+      "duration": "Mix",
+      "channel": {
+        "name": "Zara Larsson, SPINALL, Taylor Swift and more"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "The Most Important Book on Meditation I've Read",
+      "videoId": "tBhBP3XLe5M",
+      "videoUrl": "https://www.youtube.com/watch?v=tBhBP3XLe5M&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tBhBP3XLe5M/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA_ZtH8zD28_tpKc0w4Sakxq6P1Yw",
+      "duration": "11:12",
+      "channel": {
+        "name": "242k"
+      },
+      "views": "242k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-07",
+      "badges": []
+    },
+    {
+      "title": "How One Laptop Changed my Life",
+      "videoId": "D0gLj3QtTbw",
+      "videoUrl": "https://www.youtube.com/watch?v=D0gLj3QtTbw",
+      "thumbnail": "https://i.ytimg.com/vi/D0gLj3QtTbw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLA4_IIc6D5dWSiGPn0CJFa-6fRMjg",
+      "duration": "3:39",
+      "channel": {
+        "name": "388k"
+      },
+      "views": "388k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-21",
+      "badges": []
+    },
+    {
+      "title": "Willpower Expert: The Secret To Effortless Discipline - Angela Duckworth",
+      "videoId": "sX1S_GIfXgs",
+      "videoUrl": "https://www.youtube.com/watch?v=sX1S_GIfXgs&pp=kggcc3ZpLWVuZy1wb2QtcG9kY2FzdC1nbG9iYWwwYQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/sX1S_GIfXgs/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDK3o9RsvrHQ7f2USnnhrpLNHjoUw",
+      "duration": "1:40:48",
+      "channel": {
+        "name": "339k"
+      },
+      "views": "339k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-22",
+      "badges": [
+        "YouTube featured"
+      ]
+    },
+    {
+      "title": "\"Tibet Is Going to Be Tibetan Again\" – Richard Gere at New York's Nobel Peace Prize Event",
+      "videoId": "MCq6toVHpLM",
+      "videoUrl": "https://www.youtube.com/watch?v=MCq6toVHpLM",
+      "thumbnail": "https://i.ytimg.com/vi/MCq6toVHpLM/hqdefault.jpg",
+      "duration": "14:16",
+      "channel": {
+        "name": "69k"
+      },
+      "views": "69k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-11",
+      "badges": []
+    },
+    {
+      "title": "Mix – ARCTURIAN MESSENGERS WARN ⚠️ What You Eat Changes Your Vibration",
+      "videoId": "sMX4LTwWWQU",
+      "videoUrl": "https://www.youtube.com/watch?v=sMX4LTwWWQU&list=RDsMX4LTwWWQU&start_radio=1&pp=0gcJCZUDOCosWNin",
+      "thumbnail": "https://i.ytimg.com/vi/sMX4LTwWWQU/hqdefault.jpg",
+      "duration": "Mix",
+      "channel": {
+        "name": "Ananda Frequencies and more"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "Dr. Jordan Peterson on Ruminating!",
+      "videoId": "lyn3mjkf1OA",
+      "videoUrl": "https://www.youtube.com/watch?v=lyn3mjkf1OA&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/lyn3mjkf1OA/hqdefault.jpg",
+      "duration": "2:18",
+      "channel": {
+        "name": "45k"
+      },
+      "views": "45k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-23",
+      "badges": []
+    },
+    {
+      "title": "You’re Going to Die. How Should You Live? | Zen Master Isobe Rōshi",
+      "videoId": "jOyVfx-Puz0",
+      "videoUrl": "https://www.youtube.com/watch?v=jOyVfx-Puz0",
+      "thumbnail": "https://i.ytimg.com/vi/jOyVfx-Puz0/hqdefault.jpg",
+      "duration": "5:20",
+      "channel": {
+        "name": "10k"
+      },
+      "views": "10k views",
+      "published": "14 hr ago",
+      "publishedDateEstimate": "2026-12-20T15:00:00Z",
+      "badges": []
+    },
+    {
+      "title": "Andrew Huberman Demonstrates Eye-Movement Sleep Trick, Shares Tips for Brain Health (Extended)",
+      "videoId": "29ArZHkx2Z0",
+      "videoUrl": "https://www.youtube.com/watch?v=29ArZHkx2Z0",
+      "thumbnail": "https://i.ytimg.com/vi/29ArZHkx2Z0/hqdefault.jpg",
+      "duration": "11:12",
+      "channel": {
+        "name": "1m"
+      },
+      "views": "1m views",
+      "published": "3 mo ago",
+      "publishedDateEstimate": "2026-09-22",
+      "badges": []
+    },
+    {
+      "title": "How My AI Coding Workflows Changed Over the Last Year",
+      "videoId": "Z2G0aEpTXsQ",
+      "videoUrl": "https://www.youtube.com/watch?v=Z2G0aEpTXsQ",
+      "thumbnail": "https://i.ytimg.com/vi/Z2G0aEpTXsQ/hqdefault.jpg",
+      "duration": "20:18",
+      "channel": {
+        "name": "11k"
+      },
+      "views": "11k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": []
+    },
+    {
+      "title": "The Greatest Programmer Who Ever Lived",
+      "videoId": "bfey_7qNuqA",
+      "videoUrl": "https://www.youtube.com/watch?v=bfey_7qNuqA&pp=ugUEEgJlbtIHCQniCAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/bfey_7qNuqA/hqdefault.jpg",
+      "duration": "7:35",
+      "channel": {
+        "name": "714"
+      },
+      "views": "714 views",
+      "published": "2 hr ago",
+      "publishedDateEstimate": "2026-12-21T03:00:00Z",
+      "badges": []
+    },
+    {
+      "title": "Chris Williamson explains \"The Lonely Chapter\" to Joe Rogan",
+      "videoId": "tY7fi8TNokg",
+      "videoUrl": "https://www.youtube.com/watch?v=tY7fi8TNokg",
+      "thumbnail": "https://i.ytimg.com/vi/tY7fi8TNokg/hqdefault.jpg",
+      "duration": "6:53",
+      "channel": {
+        "name": "1.6m"
+      },
+      "views": "1.6m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-21",
+      "badges": []
+    },
+    {
+      "title": "How Back Extensions Change the Human Body.",
+      "videoId": "_0uCIICl1XE",
+      "videoUrl": "https://www.youtube.com/watch?v=_0uCIICl1XE",
+      "thumbnail": "https://i.ytimg.com/vi/_0uCIICl1XE/hqdefault.jpg",
+      "duration": "5:31",
+      "channel": {
+        "name": "Strength Side"
+      },
+      "views": "8.1m views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-24",
+      "badges": []
+    },
+    {
+      "title": "Peterson fact-checks the New York Times on Harvard",
+      "videoId": "b1-XLMj9saM",
+      "videoUrl": "https://www.youtube.com/watch?v=b1-XLMj9saM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/b1-XLMj9saM/hqdefault.jpg",
+      "duration": "13:57",
+      "channel": {
+        "name": "47k"
+      },
+      "views": "47k views",
+      "published": "11 hr ago",
+      "publishedDateEstimate": "2026-12-20T18:00:00Z",
+      "badges": []
+    },
+    {
+      "title": "Alain de Botton: \"Work As Hard As You Can On One Thing\"",
+      "videoId": "fYFdLHrTRV0",
+      "videoUrl": "https://www.youtube.com/watch?v=fYFdLHrTRV0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/fYFdLHrTRV0/hqdefault.jpg",
+      "duration": "34:29",
+      "channel": {
+        "name": "52k"
+      },
+      "views": "52k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-07",
+      "badges": []
+    },
+    {
+      "title": "Google & AWS Veteran: What Top Tier Software Architects Do Differently",
+      "videoId": "F8X9_Dp3ZUk",
+      "videoUrl": "https://www.youtube.com/watch?v=F8X9_Dp3ZUk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/F8X9_Dp3ZUk/hqdefault.jpg",
+      "duration": "1:04:55",
+      "channel": {
+        "name": "951k"
+      },
+      "views": "951k views",
+      "published": "10 mo ago",
+      "publishedDateEstimate": "2026-02-24",
+      "badges": []
+    },
+    {
+      "title": "You MUST be confident (practical, non-weird tips to be productive via self-love)",
+      "videoId": "J2XVeX0Rsao",
+      "videoUrl": "https://www.youtube.com/watch?v=J2XVeX0Rsao&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/J2XVeX0Rsao/hqdefault.jpg",
+      "duration": "7:29",
+      "channel": {
+        "name": "12k"
+      },
+      "views": "12k views",
+      "published": "23 hr ago",
+      "publishedDateEstimate": "2026-12-20T06:00:00Z",
+      "badges": []
+    },
+    {
+      "title": "“There are many easy techniques to make money”- Sathya Sai Baba",
+      "videoId": "kP-lD_7Q_eo",
+      "videoUrl": "https://www.youtube.com/watch?v=kP-lD_7Q_eo",
+      "thumbnail": "https://i.ytimg.com/vi/kP-lD_7Q_eo/hqdefault.jpg",
+      "duration": "6:15",
+      "channel": {
+        "name": "40k"
+      },
+      "views": "40k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-22",
+      "badges": []
+    },
+    {
+      "title": "Thich Nhat Hanh is asked: \"How Are You?\"",
+      "videoId": "RsvFluBWZas",
+      "videoUrl": "https://www.youtube.com/watch?v=RsvFluBWZas",
+      "thumbnail": "https://i.ytimg.com/vi/RsvFluBWZas/hqdefault.jpg",
+      "duration": "0:57",
+      "channel": {
+        "name": "72k"
+      },
+      "views": "72k views",
+      "published": "13 yr ago",
+      "publishedDateEstimate": "2013-12-24",
+      "badges": []
+    },
+    {
+      "title": "Why You Marry the Person Who Triggers Your Childhood Pain",
+      "videoId": "noVANWDu3zc",
+      "videoUrl": "https://www.youtube.com/watch?v=noVANWDu3zc",
+      "thumbnail": "https://i.ytimg.com/vi/noVANWDu3zc/hqdefault.jpg",
+      "duration": "10:56",
+      "channel": {
+        "name": "197k"
+      },
+      "views": "197k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-11",
+      "badges": []
+    },
+    {
+      "title": "Rule 13: Do Not Bother Jordan Peterson when he's playing with a RC Car!",
+      "videoId": "ewA_tCQD7QA",
+      "videoUrl": "https://www.youtube.com/watch?v=ewA_tCQD7QA",
+      "thumbnail": "https://i.ytimg.com/vi/ewA_tCQD7QA/hqdefault.jpg",
+      "duration": "0:46",
+      "channel": {
+        "name": "26k"
+      },
+      "views": "26k views",
+      "published": "6 yr ago",
+      "publishedDateEstimate": "2020-12-22",
+      "badges": []
+    },
+    {
+      "title": "Why you should not drink Coffee/Tea | Yogic Science by Sadhguru",
+      "videoId": "s6nPies6kPw",
+      "videoUrl": "https://www.youtube.com/watch?v=s6nPies6kPw",
+      "thumbnail": "https://i.ytimg.com/vi/s6nPies6kPw/hqdefault.jpg",
+      "duration": "2:20",
+      "channel": {
+        "name": "168k"
+      },
+      "views": "168k views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-23",
+      "badges": []
+    },
+    {
+      "title": "HANA | Anjunadeep Open Air: The Gorge Amphitheatre 2026 at #ABGT700",
+      "videoId": "D2NSYnoUBJA",
+      "videoUrl": "https://www.youtube.com/watch?v=D2NSYnoUBJA",
+      "thumbnail": "https://i.ytimg.com/vi/D2NSYnoUBJA/hqdefault.jpg",
+      "duration": "1:08:12",
+      "channel": {
+        "name": "Anjunadeep"
+      },
+      "views": "172k views",
+      "published": "4 wk ago",
+      "publishedDateEstimate": "2026-11-23",
+      "badges": []
+    },
+    {
+      "title": "Did OpenAI solve computer use?",
+      "videoId": "8CIW5kdvAYw",
+      "videoUrl": "https://www.youtube.com/watch?v=8CIW5kdvAYw&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8CIW5kdvAYw/hqdefault.jpg",
+      "duration": "14:49",
+      "channel": {
+        "name": "528k"
+      },
+      "views": "528k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": []
+    },
+    {
+      "title": "Why Men Carry Heartbreak for Years",
+      "videoId": "nNMDRdBea_E",
+      "videoUrl": "https://www.youtube.com/watch?v=nNMDRdBea_E&pp=ugUHEgVlbi1HQtIHCQniCAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nNMDRdBea_E/hqdefault.jpg",
+      "duration": "10:11",
+      "channel": {
+        "name": "911k"
+      },
+      "views": "911k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-22",
+      "badges": []
+    },
+    {
+      "title": "You don't have to know everything - Steven Weinberg",
+      "videoId": "6UZROIXUUvo",
+      "videoUrl": "https://www.youtube.com/watch?v=6UZROIXUUvo&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6UZROIXUUvo/hqdefault.jpg",
+      "duration": "1:24",
+      "channel": {
+        "name": "43k"
+      },
+      "views": "43k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Anti-Seducer",
+      "videoId": "R3PXAg_U9pY",
+      "videoUrl": "https://www.youtube.com/watch?v=R3PXAg_U9pY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/R3PXAg_U9pY/hqdefault.jpg",
+      "duration": "6:38",
+      "channel": {
+        "name": "1.1m"
+      },
+      "views": "1.1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-21",
+      "badges": []
+    },
+    {
+      "title": "The Most Lethal Response When Someone Crosses Your Boundaries | Dr Chase Hughes Motivational Speech",
+      "videoId": "u1MVDsWDpS8",
+      "videoUrl": "https://www.youtube.com/watch?v=u1MVDsWDpS8&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/u1MVDsWDpS8/hqdefault.jpg",
+      "duration": "16:09",
+      "channel": {
+        "name": "3.2k"
+      },
+      "views": "3.2k views",
+      "published": "7 hr ago",
+      "publishedDateEstimate": "2026-12-20T22:00:00Z",
+      "badges": []
+    }
+  ],
+  "shorts": [
+    {
+      "title": "The Simplest Way to be Resilient",
+      "videoUrl": "https://www.youtube.com/shorts/jY-5TbN4Kp0",
+      "thumbnail": "https://i.ytimg.com/vi/jY-5TbN4Kp0/oardefault.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLAmmL25gsKy5ve1Do8t-iuDHAD0EA",
+      "views": "115k views"
+    },
+    {
+      "title": "\"If you don't destroy the old, new will not come out of you.\"",
+      "videoUrl": "https://www.youtube.com/shorts/liU5y76so0Y",
+      "thumbnail": "https://i.ytimg.com/vi/liU5y76so0Y/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLDWSyQfH7G3KnikGUDjzXhc9O6vcQ",
+      "views": "9.1k views"
+    },
+    {
+      "title": "Get some discipline—here's why it actually frees you",
+      "videoUrl": "https://www.youtube.com/shorts/dky9L8y9Ymg",
+      "thumbnail": "https://i.ytimg.com/vi/dky9L8y9Ymg/oar1.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLCm92sIEDPO6RygVsMb2gpbnfi2fA",
+      "views": "78k views"
+    },
+    {
+      "title": "The Buddha Within | Thich Nhat Hanh |…",
+      "videoUrl": "https://www.youtube.com/shorts/b5vRXgNmpwY",
+      "thumbnail": "https://i.ytimg.com/vi/b5vRXgNmpwY/oar1.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLBVS6lcrXr5SMFZrF928pR6_bgapw",
+      "views": "19k views"
+    },
+    {
+      "title": "The 4 habits of happy people",
+      "videoUrl": "https://www.youtube.com/shorts/FZSwmYBdQ9o",
+      "thumbnail": "https://i.ytimg.com/vi/FZSwmYBdQ9o/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLAXvejOLO1eFclf-JNgn1vpOIaQcg",
+      "views": "2.1m views"
+    },
+    {
+      "title": "THE PROCESS OF BRAIN CHANGE: NEUROPLASTICITY",
+      "videoUrl": "https://www.youtube.com/shorts/rmUBOdXRjSA",
+      "thumbnail": "https://i.ytimg.com/vi/rmUBOdXRjSA/sardefault.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLDgoEK26nr5fIcj85eTQlYjj91n-g",
+      "views": "96k views"
+    },
+    {
+      "title": "Be So Good They Can't Ignore You | Cal Newport on The Tim Ferriss Show",
+      "videoUrl": "https://www.youtube.com/shorts/rr2bsZ63w5U",
+      "thumbnail": "https://i.ytimg.com/vi/rr2bsZ63w5U/oar1.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLBDuaRj43ZGWiSqoutePc8TNAYtPA",
+      "views": "37k views"
+    },
+    {
+      "title": "Escaping the trap of rumination",
+      "videoUrl": "https://www.youtube.com/shorts/Gs2Xy9kMcpk",
+      "thumbnail": "https://i.ytimg.com/vi/Gs2Xy9kMcpk/oar1.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLBrd0ZK1Ycckb39uMkgANrKw5O9FQ",
+      "views": "183k views"
+    },
+    {
+      "title": "You Never Know How Bad Someone Is Suffering",
+      "videoUrl": "https://www.youtube.com/shorts/twTLdvy3_m4",
+      "thumbnail": "https://i.ytimg.com/vi/twTLdvy3_m4/oar2.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLDVp6Eb2A0AZ7y98Id-zS4ftBDCOg",
+      "views": "99k views"
+    },
+    {
+      "title": "Create Positive Prana, Not Positive Thinking",
+      "videoUrl": "https://www.youtube.com/shorts/9zkC40DU4H8",
+      "thumbnail": "https://i.ytimg.com/vi/9zkC40DU4H8/oar1.jpg?sqp=-oaymwErCJUDEOAESFqQAgHyq4qpAxoIARUAAAAAJQAAyEI9AICiQ3gByAEBuAL3GA==&rs=AOn4CLAfQQ-aKhLz_pNjCN6hZrHwickfUQ",
+      "views": "18k views"
+    }
+  ]
+}
