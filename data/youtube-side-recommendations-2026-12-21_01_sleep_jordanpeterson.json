@@ -1,0 +1,5473 @@
+{
+  "videos": [
+    {
+      "title": "Thich Nhat Hanh is asked: \"How Are You?\"",
+      "videoId": "RsvFluBWZas",
+      "videoUrl": "https://www.youtube.com/watch?v=RsvFluBWZas",
+      "thumbnail": "https://i.ytimg.com/vi/RsvFluBWZas/hqdefault.jpg",
+      "duration": "0:57",
+      "channel": {
+        "name": "Plum Village App"
+      },
+      "views": "72k views",
+      "published": "13 yr ago",
+      "publishedDateEstimate": "2013-12-25",
+      "badges": []
+    },
+    {
+      "title": "Did OpenAI solve computer use?",
+      "videoId": "8CIW5kdvAYw",
+      "videoUrl": "https://www.youtube.com/watch?v=8CIW5kdvAYw&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8CIW5kdvAYw/hqdefault.jpg",
+      "duration": "14:49",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "views": "528k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "What Jeff Bezos Says About Sleep",
+      "videoId": "zsPgNuuS8pA",
+      "videoUrl": "https://www.youtube.com/watch?v=zsPgNuuS8pA",
+      "thumbnail": "https://i.ytimg.com/vi/zsPgNuuS8pA/hqdefault.jpg",
+      "duration": "2:48",
+      "channel": {
+        "name": "Sleep Gods"
+      },
+      "views": "4.1m views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson on naps, efficiency, and the most important meal of the day",
+      "videoId": "GuQxOxVq3eY",
+      "videoUrl": "https://www.youtube.com/watch?v=GuQxOxVq3eY",
+      "thumbnail": "https://i.ytimg.com/vi/GuQxOxVq3eY/hqdefault.jpg",
+      "duration": "6:22",
+      "channel": {
+        "name": "The Jordan Peterson Experience"
+      },
+      "views": "67k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "A day in the life of Jordan Peterson",
+      "videoId": "Uff06FSkf2I",
+      "videoUrl": "https://www.youtube.com/watch?v=Uff06FSkf2I&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Uff06FSkf2I/hqdefault.jpg",
+      "duration": "36:20",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "42k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "\"I have a low IQ, what should I do?\" | Jordan Peterson",
+      "videoId": "pmE8trmw_zY",
+      "videoUrl": "https://www.youtube.com/watch?v=pmE8trmw_zY",
+      "thumbnail": "https://i.ytimg.com/vi/pmE8trmw_zY/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYciBFKC0wD7gC9xg=&rs=AOn4CLBMjDB36EqY-3ZKBhF3jAfgG_Fesw&usqp=CCc",
+      "duration": "3:52",
+      "channel": {
+        "name": "Pod Hub"
+      },
+      "views": "199k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "#1 Neuroscientist: THIS Habit is linked to 30% Lower Dementia Risk!",
+      "videoId": "pr4zHyMVqR0",
+      "videoUrl": "https://www.youtube.com/watch?v=pr4zHyMVqR0",
+      "thumbnail": "https://i.ytimg.com/vi/pr4zHyMVqR0/hqdefault.jpg",
+      "duration": "32:05",
+      "channel": {
+        "name": "informo"
+      },
+      "views": "90k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Advice for People Who Aren't Social",
+      "videoId": "6pm8_cohgVg",
+      "videoUrl": "https://www.youtube.com/watch?v=6pm8_cohgVg&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6pm8_cohgVg/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLBZ1oShdm0GOezMSr7ryXYNaWw-Nw&usqp=CCc",
+      "duration": "2:40",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "3.5m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Should You Get Married?",
+      "videoId": "2Rlvj0T2WpY",
+      "videoUrl": "https://www.youtube.com/watch?v=2Rlvj0T2WpY&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/2Rlvj0T2WpY/hqdefault.jpg",
+      "duration": "3:59",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "189k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson's dating advice",
+      "videoId": "rlpXGCr8gEs",
+      "videoUrl": "https://www.youtube.com/watch?v=rlpXGCr8gEs&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/rlpXGCr8gEs/hqdefault.jpg",
+      "duration": "6:01",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "1.2m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson: Why Are Intelligent People Socially Awkward?",
+      "videoId": "6ESnpSpgbdg",
+      "videoUrl": "https://www.youtube.com/watch?v=6ESnpSpgbdg",
+      "thumbnail": "https://i.ytimg.com/vi/6ESnpSpgbdg/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYciBDKC4wD7gC9xg=&rs=AOn4CLDPAmDuGlUEiCwjAVOrryaDBGfWpQ&usqp=CCc",
+      "duration": "20:46",
+      "channel": {
+        "name": "Pod Hub"
+      },
+      "views": "742k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "David Lynch on Consciousness and Undoing Negative Blocks",
+      "videoId": "6xRMqhDIreI",
+      "videoUrl": "https://www.youtube.com/watch?v=6xRMqhDIreI&pp=0gcJCeIIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/6xRMqhDIreI/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Ad4DgALoAooCDAgAEAEYZSBZKEgwD7gC9xg=&rs=AOn4CLAlcTuB8j4JCq452qe8iWpDp99yVA&usqp=CCc",
+      "duration": "8:43",
+      "channel": {
+        "name": "Transcendental Meditation UK Official"
+      },
+      "views": "109k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "Everything gets better when you just LET GO",
+      "videoId": "lSESc3M_EkU",
+      "videoUrl": "https://www.youtube.com/watch?v=lSESc3M_EkU&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/lSESc3M_EkU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLAC-twH75znB6-IgAXmDEVFQyjH5g&usqp=CCc",
+      "duration": "15:12",
+      "channel": {
+        "name": "Jett Franzen"
+      },
+      "views": "51k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - Th[118;1:3ue Story of Buddha",
+      "videoId": "ycIAW0M2-NQ",
+      "videoUrl": "https://www.youtube.com/watch?v=ycIAW0M2-NQ",
+      "thumbnail": "https://i.ytimg.com/vi/ycIAW0M2-NQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLDjkMJ_0tF4JQijYlAYohtOnfNjhg&usqp=CCc",
+      "duration": "9:48",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "1.6m views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "Peter Thiel REJECTS Sacrifice - Watch Him Debate Jordan Peterson",
+      "videoId": "urk9BJIxZ3U",
+      "videoUrl": "https://www.youtube.com/watch?v=urk9BJIxZ3U&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/urk9BJIxZ3U/hqdefault.jpg",
+      "duration": "26:37",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "853k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - People Who Overanalyse",
+      "videoId": "VzJXkJJj5nY",
+      "videoUrl": "https://www.youtube.com/watch?v=VzJXkJJj5nY&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/VzJXkJJj5nY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLCP26ly7Frf1xC4mYMhYfjsIcKTDg&usqp=CCc",
+      "duration": "4:10",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "1.7m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Guy Ritchie \"You Must Be The Master of Your Own Kingdom\" - The Joe Rogan Experience",
+      "videoId": "rd3yeX1-SaM",
+      "videoUrl": "https://www.youtube.com/watch?v=rd3yeX1-SaM",
+      "thumbnail": "https://i.ytimg.com/vi/rd3yeX1-SaM/hqdefault.jpg",
+      "duration": "14:20",
+      "channel": {
+        "name": "JRE Clips"
+      },
+      "views": "4.5m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "You've Found a Part of Yourself You Haven't Learned to Love",
+      "videoId": "hjpwtndJNz0",
+      "videoUrl": "https://www.youtube.com/watch?v=hjpwtndJNz0&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/hjpwtndJNz0/hqdefault.jpg",
+      "duration": "13:59",
+      "channel": {
+        "name": "Joe Hudson | Art of Accomplishment"
+      },
+      "views": "51k views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": []
+    },
+    {
+      "title": "How to Set & Achieve Long-Term Goals | Dr. Jordan Peterson & Dr. Andrew Huberman",
+      "videoId": "SbYmsIdP3NU",
+      "videoUrl": "https://www.youtube.com/watch?v=SbYmsIdP3NU&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/SbYmsIdP3NU/hqdefault.jpg",
+      "duration": "6:57",
+      "channel": {
+        "name": "Huberman Lab Clips"
+      },
+      "views": "46k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Are The Skeletons of Our Cells Conscious? | Stuart Hameroff On Microtubules",
+      "videoId": "njBk4n_UGJM",
+      "videoUrl": "https://www.youtube.com/watch?v=njBk4n_UGJM&pp=kggVc3ZpLWFjcS15Y20td2YtcHJpY2Vh&surlp=IAE%3D",
+      "thumbnail": "https://i.ytimg.com/vi/njBk4n_UGJM/hqdefault.jpg",
+      "duration": "1:20:11",
+      "channel": {
+        "name": "Essentia Foundation"
+      },
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New",
+        "YouTube featured",
+        "Try for CA$0"
+      ]
+    },
+    {
+      "title": "The hardest unsolved problems in human civilization | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "Jd7iHs_TWjA",
+      "videoUrl": "https://www.youtube.com/watch?v=Jd7iHs_TWjA&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/Jd7iHs_TWjA/hqdefault.jpg",
+      "duration": "7:02",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "2.8k views",
+      "published": "1 hr ago",
+      "publishedDateEstimate": "2026-12-22T02:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson's opinion on Antidepressants",
+      "videoId": "JuQgJxYriYI",
+      "videoUrl": "https://www.youtube.com/watch?v=JuQgJxYriYI",
+      "thumbnail": "https://i.ytimg.com/vi/JuQgJxYriYI/hqdefault.jpg",
+      "duration": "3:41",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "1.4m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "How to program with Claude Code | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "vNAoyxIgBmg",
+      "videoUrl": "https://www.youtube.com/watch?v=vNAoyxIgBmg",
+      "thumbnail": "https://i.ytimg.com/vi/vNAoyxIgBmg/hqdefault.jpg",
+      "duration": "6:41",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "8.8k views",
+      "published": "4 hr ago",
+      "publishedDateEstimate": "2026-12-21T23:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "JEON SOMI(전소미) - ‘CLOSER’ M/V",
+      "videoId": "5C5lcn1GYfM",
+      "videoUrl": "https://www.youtube.com/watch?v=5C5lcn1GYfM",
+      "thumbnail": "https://i.ytimg.com/vi/5C5lcn1GYfM/hqdefault.jpg",
+      "duration": "2:47",
+      "channel": {
+        "name": "THEBLACKLABEL"
+      },
+      "views": "24m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "How to overcome depression | Jordan Peterson and Lex Fridman",
+      "videoId": "KfO0dvqI9B4",
+      "videoUrl": "https://www.youtube.com/watch?v=KfO0dvqI9B4&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/KfO0dvqI9B4/hqdefault.jpg",
+      "duration": "8:27",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "409k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson on Speaking Out at Work With a Plan",
+      "videoId": "tBL5dEq-DPg",
+      "videoUrl": "https://www.youtube.com/watch?v=tBL5dEq-DPg&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tBL5dEq-DPg/hqdefault.jpg",
+      "duration": "1:40:47",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "33k views",
+      "published": "8 hr ago",
+      "publishedDateEstimate": "2026-12-21T19:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "I Wore The AI Glasses CEOs Are Secretly Using For 30 Days | Even G2",
+      "videoId": "ERjwxuIH8GM",
+      "videoUrl": "https://www.youtube.com/watch?v=ERjwxuIH8GM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ERjwxuIH8GM/hqdefault.jpg",
+      "duration": "9:18",
+      "channel": {
+        "name": "Jensen Tung"
+      },
+      "views": "3.7m views",
+      "published": "3 mo ago",
+      "publishedDateEstimate": "2026-09-23",
+      "badges": []
+    },
+    {
+      "title": "CHAERYEONG “Lovesick” M/V",
+      "videoId": "pe-rk1ekb4w",
+      "videoUrl": "https://www.youtube.com/watch?v=pe-rk1ekb4w",
+      "thumbnail": "https://i.ytimg.com/vi/pe-rk1ekb4w/hqdefault.jpg",
+      "duration": "3:33",
+      "channel": {
+        "name": "JYP Entertainment"
+      },
+      "views": "13m views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "CHAERYEONG \"Lovesick\" Performance Video (4K)",
+      "videoId": "XvISxn5u8jk",
+      "videoUrl": "https://www.youtube.com/watch?v=XvISxn5u8jk",
+      "thumbnail": "https://i.ytimg.com/vi/XvISxn5u8jk/hqdefault.jpg",
+      "duration": "3:11",
+      "channel": {
+        "name": "ITZY"
+      },
+      "views": "3.5m views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "Why Andrew Huberman Prays When He Can’t Sleep",
+      "videoId": "8sryu2GfbS8",
+      "videoUrl": "https://www.youtube.com/watch?v=8sryu2GfbS8&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8sryu2GfbS8/hqdefault.jpg",
+      "duration": "3:06",
+      "channel": {
+        "name": "Huberman Protocols"
+      },
+      "views": "8.9k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Marcus Aurelius' 12 Rules To Live A Better Life",
+      "videoId": "_HYYwg_sgCk",
+      "videoUrl": "https://www.youtube.com/watch?v=_HYYwg_sgCk",
+      "thumbnail": "https://i.ytimg.com/vi/_HYYwg_sgCk/hqdefault.jpg",
+      "duration": "16:54",
+      "channel": {
+        "name": "Daily Stoic"
+      },
+      "views": "54k views",
+      "published": "5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": []
+    },
+    {
+      "title": "What Everyone Gets Wrong About Self-Improvement - Jordan Peterson",
+      "videoId": "x9Zyj63KKEk",
+      "videoUrl": "https://www.youtube.com/watch?v=x9Zyj63KKEk&t=50s&pp=ugUHEgVlbi1HQtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/x9Zyj63KKEk/hqdefault.jpg",
+      "duration": "6:36",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "565k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "You're Underestimating How Much You Can Improve - Jordan Peterson",
+      "videoId": "cAUSWHQXtkI",
+      "videoUrl": "https://www.youtube.com/watch?v=cAUSWHQXtkI",
+      "thumbnail": "https://i.ytimg.com/vi/cAUSWHQXtkI/hqdefault.jpg",
+      "duration": "13:37",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "558k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Pain of Overthinking - Alain de Botton",
+      "videoId": "A2e6WTuEDj0",
+      "videoUrl": "https://www.youtube.com/watch?v=A2e6WTuEDj0&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/A2e6WTuEDj0/hqdefault.jpg",
+      "duration": "10:42",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "89k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "The One Pattern You Should Never Ignore In A Partner - Jordan Peterson",
+      "videoId": "orOw27RfBZs",
+      "videoUrl": "https://www.youtube.com/watch?v=orOw27RfBZs",
+      "thumbnail": "https://i.ytimg.com/vi/orOw27RfBZs/hqdefault.jpg",
+      "duration": "12:25",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "1.8m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "A short animation about what love is [ Love is in small things: Collection ]",
+      "videoId": "xdHx1YEsWwk",
+      "videoUrl": "https://www.youtube.com/watch?v=xdHx1YEsWwk",
+      "thumbnail": "https://i.ytimg.com/vi/xdHx1YEsWwk/hqdefault.jpg",
+      "duration": "16:25",
+      "channel": {
+        "name": "Puuung 퍼엉"
+      },
+      "views": "22m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Military Psychologist On How To Stop Negative Self-Talk",
+      "videoId": "2ncYQK31FRM",
+      "videoUrl": "https://www.youtube.com/watch?v=2ncYQK31FRM&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/2ncYQK31FRM/hqdefault.jpg",
+      "duration": "4:02",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "56k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 Creating VI on Commodore 64 🚨🚨",
+      "videoId": "sLaUs4tb0rA",
+      "videoUrl": "https://www.youtube.com/watch?v=sLaUs4tb0rA&pp=kggVc3ZpLWVuZy15Y20tcGdwLXduLXdh",
+      "thumbnail": "https://i.ytimg.com/vi/sLaUs4tb0rA/hqdefault.jpg",
+      "duration": "2:58:10",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": [
+        "YouTube featured",
+        "Members only"
+      ]
+    },
+    {
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
+      "videoId": "mdYvVIWqg_8",
+      "videoUrl": "https://www.youtube.com/watch?v=mdYvVIWqg_8&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/mdYvVIWqg_8/hqdefault.jpg",
+      "duration": "2:03:27",
+      "channel": {
+        "name": "The Diary Of A CEO"
+      },
+      "views": "1.8m views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Give me 16 minutes and I'll teach you how to read like a PRO",
+      "videoId": "VA6kJoUEqPY",
+      "videoUrl": "https://www.youtube.com/watch?v=VA6kJoUEqPY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/VA6kJoUEqPY/hqdefault.jpg",
+      "duration": "16:11",
+      "channel": {
+        "name": "Ryan Holiday"
+      },
+      "views": "2.2m views",
+      "published": "11 mo ago",
+      "publishedDateEstimate": "2026-01-26",
+      "badges": []
+    },
+    {
+      "title": "LeetCode | Python | HHKB Type-S | 40 min real time | no talking | EP-55",
+      "videoId": "Nq2l8tqNV7I",
+      "videoUrl": "https://www.youtube.com/watch?v=Nq2l8tqNV7I",
+      "thumbnail": "https://i.ytimg.com/vi/Nq2l8tqNV7I/hqdefault.jpg",
+      "duration": "41:53",
+      "channel": {
+        "name": "mameeewin"
+      },
+      "views": "2.8m views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": []
+    },
+    {
+      "title": "10 Stoic Lessons It Took Me 10 Years to Understand",
+      "videoId": "EF3R5tkxrwo",
+      "videoUrl": "https://www.youtube.com/watch?v=EF3R5tkxrwo&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/EF3R5tkxrwo/hqdefault.jpg",
+      "duration": "21:15",
+      "channel": {
+        "name": "Daily Stoic"
+      },
+      "views": "139k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "10 Books That Really Changed My Life",
+      "videoId": "tKd_tzYmdGQ",
+      "videoUrl": "https://www.youtube.com/watch?v=tKd_tzYmdGQ&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tKd_tzYmdGQ/hqdefault.jpg",
+      "duration": "13:12",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "480k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "Pop!_OS 26.04 Review: The Best Linux Desktop Right Now?",
+      "videoId": "8x9oUJ74ogQ",
+      "videoUrl": "https://www.youtube.com/watch?v=8x9oUJ74ogQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8x9oUJ74ogQ/hqdefault.jpg",
+      "duration": "13:15",
+      "channel": {
+        "name": "Learn Linux TV"
+      },
+      "views": "105k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "5 Minute Meditation for Focus & Clarity | Beat Procrastination & Distraction",
+      "videoId": "suGx3T1QtLc",
+      "videoUrl": "https://www.youtube.com/watch?v=suGx3T1QtLc",
+      "thumbnail": "https://i.ytimg.com/vi/suGx3T1QtLc/hqdefault.jpg",
+      "duration": "5:55",
+      "channel": {
+        "name": "Lavendaire"
+      },
+      "views": "1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "2017 Personality 22: Conclusion: Psychology and Belief",
+      "videoId": "J9j-bVDrGdI",
+      "videoUrl": "https://www.youtube.com/watch?v=J9j-bVDrGdI&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/J9j-bVDrGdI/hqdefault.jpg",
+      "duration": "1:08:29",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "773k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson & Sam Harris Try to Find Something They Agree On | EP 408",
+      "videoId": "2d3sk9gPfOA",
+      "videoUrl": "https://www.youtube.com/watch?v=2d3sk9gPfOA&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/2d3sk9gPfOA/hqdefault.jpg",
+      "duration": "2:08:33",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "978k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - How To Add Urgency & Purpose To Life",
+      "videoId": "TJg9wd8agQY",
+      "videoUrl": "https://www.youtube.com/watch?v=TJg9wd8agQY&t=204s&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/TJg9wd8agQY/hqdefault.jpg",
+      "duration": "1:30:09",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "1.1m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "How Jordan Peterson Prays",
+      "videoId": "vlEqJDqlb3A",
+      "videoUrl": "https://www.youtube.com/watch?v=vlEqJDqlb3A",
+      "thumbnail": "https://i.ytimg.com/vi/vlEqJDqlb3A/hqdefault.jpg",
+      "duration": "8:06",
+      "channel": {
+        "name": "The George Janko Show Clips"
+      },
+      "views": "4.3k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "2017 Personality 15: Biology/Traits: The Limbic System",
+      "videoId": "AqkFg1pvNDw",
+      "videoUrl": "https://www.youtube.com/watch?v=AqkFg1pvNDw&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/AqkFg1pvNDw/hqdefault.jpg",
+      "duration": "1:18:58",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "829k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Zen Neoplatonism and the Nature of Reality with John Vervaeke",
+      "videoId": "bQ2eI-oQlXg",
+      "videoUrl": "https://www.youtube.com/watch?v=bQ2eI-oQlXg",
+      "thumbnail": "https://i.ytimg.com/vi/bQ2eI-oQlXg/hqdefault.jpg",
+      "duration": "1:52:26",
+      "channel": {
+        "name": "Anagoge Podcast and John Vervaeke’s Lectern"
+      },
+      "views": "10k views",
+      "published": "Anagoge Podcast and John Vervaeke’s Lectern",
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "You don't have to know everything - Steven Weinberg",
+      "videoId": "6UZROIXUUvo",
+      "videoUrl": "https://www.youtube.com/watch?v=6UZROIXUUvo&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6UZROIXUUvo/hqdefault.jpg",
+      "duration": "1:24",
+      "channel": {
+        "name": "Witten"
+      },
+      "views": "72k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "My end-of-year book list",
+      "videoId": "mMQfLSM1SWs",
+      "videoUrl": "https://www.youtube.com/watch?v=mMQfLSM1SWs&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/mMQfLSM1SWs/hqdefault.jpg",
+      "duration": "2:04",
+      "channel": {
+        "name": "Bill Gates"
+      },
+      "views": "1m views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 WTF Happened This Week - Claude Has A Constitution? And More🚨🚨",
+      "videoId": "c5zlBoSp_9o",
+      "videoUrl": "https://www.youtube.com/watch?v=c5zlBoSp_9o&pp=kggVc3ZpLWVuZy15Y20tcGdwLXduLXdh",
+      "thumbnail": "https://i.ytimg.com/vi/c5zlBoSp_9o/hqdefault.jpg",
+      "duration": "3:40:01",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": [
+        "YouTube featured",
+        "Members only"
+      ]
+    },
+    {
+      "title": "Brandon Sanderson Solves the AI Problem",
+      "videoId": "c3p-DSKf3yo",
+      "videoUrl": "https://www.youtube.com/watch?v=c3p-DSKf3yo&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/c3p-DSKf3yo/hqdefault.jpg",
+      "duration": "6:23",
+      "channel": {
+        "name": "Brandon Sanderson"
+      },
+      "views": "952k views",
+      "published": "13 days ago",
+      "publishedDateEstimate": "2026-12-09",
+      "badges": []
+    },
+    {
+      "title": "5 Minute Meditation for Focus & Clarity | Beat Procrastination & Distraction",
+      "videoId": "suGx3T1QtLc",
+      "videoUrl": "https://www.youtube.com/watch?v=suGx3T1QtLc",
+      "thumbnail": "https://i.ytimg.com/vi/suGx3T1QtLc/hqdefault.jpg",
+      "duration": "5:55",
+      "channel": {
+        "name": "Lavendaire"
+      },
+      "views": "1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Pop!_OS 26.04 Review: The Best Linux Desktop Right Now?",
+      "videoId": "8x9oUJ74ogQ",
+      "videoUrl": "https://www.youtube.com/watch?v=8x9oUJ74ogQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8x9oUJ74ogQ/hqdefault.jpg",
+      "duration": "13:15",
+      "channel": {
+        "name": "Learn Linux TV"
+      },
+      "views": "105k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "I Hacked This Temu Router. What I Found Should Be Illegal.",
+      "videoId": "KsiuA5gOl1o",
+      "videoUrl": "https://www.youtube.com/watch?v=KsiuA5gOl1o",
+      "thumbnail": "https://i.ytimg.com/vi/KsiuA5gOl1o/hqdefault.jpg",
+      "duration": "15:45",
+      "channel": {
+        "name": "Low Level"
+      },
+      "views": "5.3m views",
+      "published": "9 mo ago",
+      "publishedDateEstimate": "2026-03-27",
+      "badges": []
+    },
+    {
+      "title": "ALLDAY PROJECT - ‘LOOK AT ME’ M/V",
+      "videoId": "9nOrPNxjvck",
+      "videoUrl": "https://www.youtube.com/watch?v=9nOrPNxjvck",
+      "thumbnail": "https://i.ytimg.com/vi/9nOrPNxjvck/hqdefault.jpg",
+      "duration": "2:48",
+      "channel": {
+        "name": "THEBLACKLABEL"
+      },
+      "views": "29m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "How to Find Meaning And Build a Happier Life | Dr. Arthur Brooks | Totally Booked with Zibby Owens",
+      "videoId": "jfkxqqJlVrs",
+      "videoUrl": "https://www.youtube.com/watch?v=jfkxqqJlVrs&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/jfkxqqJlVrs/hqdefault.jpg",
+      "duration": "22:22",
+      "channel": {
+        "name": "Zibby Media and Dr. Arthur Brooks"
+      },
+      "views": "3.1k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "Open Source AI In 17 Minutes",
+      "videoId": "1uCE0uoKXL8",
+      "videoUrl": "https://www.youtube.com/watch?v=1uCE0uoKXL8&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/1uCE0uoKXL8/hqdefault.jpg",
+      "duration": "17:38",
+      "channel": {
+        "name": "Tina Huang"
+      },
+      "views": "304k views",
+      "published": "10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": []
+    },
+    {
+      "title": "Give me 16 minutes and I'll teach you how to read like a PRO",
+      "videoId": "VA6kJoUEqPY",
+      "videoUrl": "https://www.youtube.com/watch?v=VA6kJoUEqPY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/VA6kJoUEqPY/hqdefault.jpg",
+      "duration": "16:11",
+      "channel": {
+        "name": "Ryan Holiday"
+      },
+      "views": "2.2m views",
+      "published": "11 mo ago",
+      "publishedDateEstimate": "2026-01-26",
+      "badges": []
+    },
+    {
+      "title": "Local AI Agents In 26 Minutes",
+      "videoId": "M-NTwkM3VwM",
+      "videoUrl": "https://www.youtube.com/watch?v=M-NTwkM3VwM&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/M-NTwkM3VwM/hqdefault.jpg",
+      "duration": "26:00",
+      "channel": {
+        "name": "Tina Huang"
+      },
+      "views": "941k views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "MEOVV(미야오) - ‘띠로리 (DDI RO RI)’ M/V",
+      "videoId": "aHM2RKeMaeM",
+      "videoUrl": "https://www.youtube.com/watch?v=aHM2RKeMaeM&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/aHM2RKeMaeM/hqdefault.jpg",
+      "duration": "3:19",
+      "channel": {
+        "name": "THEBLACKLABEL"
+      },
+      "views": "35m views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": []
+    },
+    {
+      "title": "LeetCode | Python | HHKB Type-S | 40 min real time | no talking | EP-55",
+      "videoId": "Nq2l8tqNV7I",
+      "videoUrl": "https://www.youtube.com/watch?v=Nq2l8tqNV7I&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/Nq2l8tqNV7I/hqdefault.jpg",
+      "duration": "41:53",
+      "channel": {
+        "name": "mameeewin"
+      },
+      "views": "2.8m views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": []
+    },
+    {
+      "title": "A short animation about what love is [ Love is in small things: Collection ]",
+      "videoId": "xdHx1YEsWwk",
+      "videoUrl": "https://www.youtube.com/watch?v=xdHx1YEsWwk",
+      "thumbnail": "https://i.ytimg.com/vi/xdHx1YEsWwk/hqdefault.jpg",
+      "duration": "16:25",
+      "channel": {
+        "name": "Puuung 퍼엉"
+      },
+      "views": "22m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Skip the Big Life Overhaul in 2027 & Do This Instead | Robert Greene",
+      "videoId": "eJKF7XcA3jY",
+      "videoUrl": "https://www.youtube.com/watch?v=eJKF7XcA3jY&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/eJKF7XcA3jY/hqdefault.jpg",
+      "duration": "1:20:23",
+      "channel": {
+        "name": "Lewis Howes"
+      },
+      "views": "500k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "Michael Pollan On The Mystery Of Consciousness.",
+      "videoId": "8QM5TvdYnb4",
+      "videoUrl": "https://www.youtube.com/watch?v=8QM5TvdYnb4&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/8QM5TvdYnb4/hqdefault.jpg",
+      "duration": "1:05:48",
+      "channel": {
+        "name": "Essentia Foundation"
+      },
+      "views": "1m views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "LG TV Debloat",
+      "videoId": "QX1ygEJi7Ds",
+      "videoUrl": "https://www.youtube.com/watch?v=QX1ygEJi7Ds&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/QX1ygEJi7Ds/hqdefault.jpg",
+      "duration": "13:51",
+      "channel": {
+        "name": "Chris Titus Tech"
+      },
+      "views": "152k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "Willpower won't work",
+      "videoId": "pyomlNBKNiE",
+      "videoUrl": "https://www.youtube.com/watch?v=pyomlNBKNiE",
+      "thumbnail": "https://i.ytimg.com/vi/pyomlNBKNiE/hqdefault.jpg",
+      "duration": "18:09",
+      "channel": {
+        "name": "Reading is a Skill"
+      },
+      "views": "56k views",
+      "published": "12 days ago",
+      "publishedDateEstimate": "2026-12-10",
+      "badges": []
+    },
+    {
+      "title": "How to ACTUALLY become an influencer in 2026 (step by step!)",
+      "videoId": "itEpFhEFF4I",
+      "videoUrl": "https://www.youtube.com/watch?v=itEpFhEFF4I",
+      "thumbnail": "https://i.ytimg.com/vi/itEpFhEFF4I/hqdefault.jpg",
+      "duration": "18:39",
+      "channel": {
+        "name": "Miki Rai"
+      },
+      "views": "592k views",
+      "published": "10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": []
+    },
+    {
+      "title": "The reason OpenAI just shut down its latest model | BBC News",
+      "videoId": "p6Dua-2c4XY",
+      "videoUrl": "https://www.youtube.com/watch?v=p6Dua-2c4XY&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/p6Dua-2c4XY/hqdefault.jpg",
+      "duration": "10:29",
+      "channel": {
+        "name": "BBC News"
+      },
+      "views": "495k views",
+      "published": "5 hr ago",
+      "publishedDateEstimate": "2026-12-21T22:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "If You Feel Like Your Life Sucks - Watch This | Sam Harris",
+      "videoId": "dnTuKxa3DEk",
+      "videoUrl": "https://www.youtube.com/watch?v=dnTuKxa3DEk&t=28s&pp=ugUHEgVlbi1HQtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/dnTuKxa3DEk/hqdefault.jpg",
+      "duration": "11:18",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "342k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson on the Purpose of Life",
+      "videoId": "nXc-zvHa-GA",
+      "videoUrl": "https://www.youtube.com/watch?v=nXc-zvHa-GA&t=6s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nXc-zvHa-GA/hqdefault.jpg",
+      "duration": "7:22",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "137k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "Military Psychologist On How To Stop Negative Self-Talk",
+      "videoId": "2ncYQK31FRM",
+      "videoUrl": "https://www.youtube.com/watch?v=2ncYQK31FRM&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/2ncYQK31FRM/hqdefault.jpg",
+      "duration": "4:02",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "56k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "15 (Stoic) Life Lessons I Wish I Knew At 20",
+      "videoId": "n2W1jeimTtg",
+      "videoUrl": "https://www.youtube.com/watch?v=n2W1jeimTtg&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/n2W1jeimTtg/hqdefault.jpg",
+      "duration": "23:25",
+      "channel": {
+        "name": "Daily Stoic"
+      },
+      "views": "153k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - How To Add Urgency & Purpose To Life",
+      "videoId": "TJg9wd8agQY",
+      "videoUrl": "https://www.youtube.com/watch?v=TJg9wd8agQY&t=204s&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/TJg9wd8agQY/hqdefault.jpg",
+      "duration": "1:30:09",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "1.1m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "The 4 Horsemen of Meaning | Bishop Barron, John Vervaeke, and Jonathan Pageau | EP 204",
+      "videoId": "FCvQsqSCWjA",
+      "videoUrl": "https://www.youtube.com/watch?v=FCvQsqSCWjA",
+      "thumbnail": "https://i.ytimg.com/vi/FCvQsqSCWjA/hqdefault.jpg",
+      "duration": "2:03:04",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "1m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "2017 Personality 22: Conclusion: Psychology and Belief",
+      "videoId": "J9j-bVDrGdI",
+      "videoUrl": "https://www.youtube.com/watch?v=J9j-bVDrGdI&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/J9j-bVDrGdI/hqdefault.jpg",
+      "duration": "1:08:29",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "773k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "How Jordan Peterson Prays",
+      "videoId": "vlEqJDqlb3A",
+      "videoUrl": "https://www.youtube.com/watch?v=vlEqJDqlb3A&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/vlEqJDqlb3A/hqdefault.jpg",
+      "duration": "8:06",
+      "channel": {
+        "name": "The George Janko Show Clips"
+      },
+      "views": "4.3k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "10 Stoic Lessons It Took Me 10 Years to Understand",
+      "videoId": "EF3R5tkxrwo",
+      "videoUrl": "https://www.youtube.com/watch?v=EF3R5tkxrwo&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/EF3R5tkxrwo/hqdefault.jpg",
+      "duration": "21:15",
+      "channel": {
+        "name": "Daily Stoic"
+      },
+      "views": "139k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson & Sam Harris Try to Find Something They Agree On | EP 408",
+      "videoId": "2d3sk9gPfOA",
+      "videoUrl": "https://www.youtube.com/watch?v=2d3sk9gPfOA",
+      "thumbnail": "https://i.ytimg.com/vi/2d3sk9gPfOA/hqdefault.jpg",
+      "duration": "2:08:33",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "978k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "What I Learned From an Attention Coach",
+      "videoId": "nWujCClesDU",
+      "videoUrl": "https://www.youtube.com/watch?v=nWujCClesDU&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nWujCClesDU/hqdefault.jpg",
+      "duration": "19:23",
+      "channel": {
+        "name": "Acquisitioncom"
+      },
+      "views": "32k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Why You Read Their Eyes First",
+      "videoId": "pgEtflUOAtY",
+      "videoUrl": "https://www.youtube.com/watch?v=pgEtflUOAtY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/pgEtflUOAtY/hqdefault.jpg",
+      "duration": "1:56:28",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "766k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Understanding Judas",
+      "videoId": "7GgX43qUCJk",
+      "videoUrl": "https://www.youtube.com/watch?v=7GgX43qUCJk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7GgX43qUCJk/hqdefault.jpg",
+      "duration": "29:47",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "283k views",
+      "published": "11 mo ago",
+      "publishedDateEstimate": "2026-01-26",
+      "badges": []
+    },
+    {
+      "title": "How to install Git on Windows 11 (Updated 2025)",
+      "videoId": "t2-l3WvWvqg",
+      "videoUrl": "https://www.youtube.com/watch?v=t2-l3WvWvqg",
+      "thumbnail": "https://i.ytimg.com/vi/t2-l3WvWvqg/hqdefault.jpg",
+      "duration": "4:46",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "613k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Why AI is making work harder",
+      "videoId": "zekJzwANUOQ",
+      "videoUrl": "https://www.youtube.com/watch?v=zekJzwANUOQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/zekJzwANUOQ/hqdefault.jpg",
+      "duration": "10:32",
+      "channel": {
+        "name": "Lenny's Most Replayed Moments"
+      },
+      "views": "45k views",
+      "published": "7 days ago",
+      "publishedDateEstimate": "2026-12-15",
+      "badges": []
+    },
+    {
+      "title": "Dario Sucks (even more)",
+      "videoId": "PIUMgaGJ-bc",
+      "videoUrl": "https://www.youtube.com/watch?v=PIUMgaGJ-bc&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/PIUMgaGJ-bc/hqdefault.jpg",
+      "duration": "10:31",
+      "channel": {
+        "name": "ThePrimeagenHighlights"
+      },
+      "views": "123k views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "\"Let's Talk About Bryan Johnson\" - Dr Andrew Huberman",
+      "videoId": "6BP6V6wIvqY",
+      "videoUrl": "https://www.youtube.com/watch?v=6BP6V6wIvqY&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6BP6V6wIvqY/hqdefault.jpg",
+      "duration": "7:34",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "741k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson | Taoist Philosophy",
+      "videoId": "AjmYH3s-pqw",
+      "videoUrl": "https://www.youtube.com/watch?v=AjmYH3s-pqw&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/AjmYH3s-pqw/hqdefault.jpg",
+      "duration": "5:07",
+      "channel": {
+        "name": "Bearsella"
+      },
+      "views": "53k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "The Anti-Seducer",
+      "videoId": "R3PXAg_U9pY",
+      "videoUrl": "https://www.youtube.com/watch?v=R3PXAg_U9pY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/R3PXAg_U9pY/hqdefault.jpg",
+      "duration": "6:38",
+      "channel": {
+        "name": "Robert Greene"
+      },
+      "views": "1.1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Cruelty | Charles Joseph | EP 223",
+      "videoId": "dAAGA9QFTEI",
+      "videoUrl": "https://www.youtube.com/watch?v=dAAGA9QFTEI&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/dAAGA9QFTEI/hqdefault.jpg",
+      "duration": "1:21:10",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "619k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "10 Books That Really Changed My Life",
+      "videoId": "tKd_tzYmdGQ",
+      "videoUrl": "https://www.youtube.com/watch?v=tKd_tzYmdGQ&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tKd_tzYmdGQ/hqdefault.jpg",
+      "duration": "13:12",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "480k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "\"How I Proposed to Tammy\" w/ Jordan Peterson",
+      "videoId": "hUGBCURSQ9Q",
+      "videoUrl": "https://www.youtube.com/watch?v=hUGBCURSQ9Q&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/hUGBCURSQ9Q/hqdefault.jpg",
+      "duration": "2:50",
+      "channel": {
+        "name": "Matt Fradd"
+      },
+      "views": "9.9k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Attract VISHNU’s Blessings In Your Life - Dushyant Sridhar On TRS",
+      "videoId": "MWxWitm-CWw",
+      "videoUrl": "https://www.youtube.com/watch?v=MWxWitm-CWw",
+      "thumbnail": "https://i.ytimg.com/vi/MWxWitm-CWw/hqdefault.jpg",
+      "duration": "1:56:50",
+      "channel": {
+        "name": "Ranveer Allahbadia"
+      },
+      "views": "991k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "What makes you fall in love but I respect your time",
+      "videoId": "C9yuTfI216U",
+      "videoUrl": "https://www.youtube.com/watch?v=C9yuTfI216U",
+      "thumbnail": "https://i.ytimg.com/vi/C9yuTfI216U/hqdefault.jpg",
+      "duration": "1:24",
+      "channel": {
+        "name": "Vitalina"
+      },
+      "views": "287k views",
+      "published": "6 days ago",
+      "publishedDateEstimate": "2026-12-16",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson discusses whether men and women can ever be equal",
+      "videoId": "Iy4vq8RdPGU",
+      "videoUrl": "https://www.youtube.com/watch?v=Iy4vq8RdPGU&pp=ugUHEgVlbi1HQtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Iy4vq8RdPGU/hqdefault.jpg",
+      "duration": "9:27",
+      "channel": {
+        "name": "Jeremy Vine & Daytime on 5"
+      },
+      "views": "16m views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "Man Who Didn't Sleep For 11 Days Explains Sleep Deprivation",
+      "videoId": "idW2OxRq2sI",
+      "videoUrl": "https://www.youtube.com/watch?v=idW2OxRq2sI",
+      "thumbnail": "https://i.ytimg.com/vi/idW2OxRq2sI/hqdefault.jpg",
+      "duration": "2:45",
+      "channel": {
+        "name": "Sleep Gods"
+      },
+      "views": "50k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "This Is What I Do When An Interviewer Becomes Hostile - Jordan Peterson",
+      "videoId": "bmSiKiFNYSY",
+      "videoUrl": "https://www.youtube.com/watch?v=bmSiKiFNYSY&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/bmSiKiFNYSY/hqdefault.jpg",
+      "duration": "10:04",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "171k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 Dario is saying nonsense AND MOAR XQC🚨🚨",
+      "videoId": "KuH0UlLyztU",
+      "videoUrl": "https://www.youtube.com/watch?v=KuH0UlLyztU&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/KuH0UlLyztU/hqdefault.jpg",
+      "duration": "1:40:17",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New",
+        "Members only"
+      ]
+    },
+    {
+      "title": "She's got to earn it: how to haze a woman",
+      "videoId": "SQDUVyDaXGM",
+      "videoUrl": "https://www.youtube.com/watch?v=SQDUVyDaXGM",
+      "thumbnail": "https://i.ytimg.com/vi/SQDUVyDaXGM/hqdefault.jpg",
+      "duration": "9:22",
+      "channel": {
+        "name": "Orion Taraban"
+      },
+      "views": "91k views",
+      "published": "10 hr ago",
+      "publishedDateEstimate": "2026-12-21T17:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Lex Fridman on Siddhartha by Hermann Hesse",
+      "videoId": "crh3UoG1m9o",
+      "videoUrl": "https://www.youtube.com/watch?v=crh3UoG1m9o&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/crh3UoG1m9o/hqdefault.jpg",
+      "duration": "7:50",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "196k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Find Your Natural Tone of Voice",
+      "videoId": "Yndwm4_2XOM",
+      "videoUrl": "https://www.youtube.com/watch?v=Yndwm4_2XOM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Yndwm4_2XOM/hqdefault.jpg",
+      "duration": "2:12",
+      "channel": {
+        "name": "Rule The Room"
+      },
+      "views": "1.7m views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "Kill Anxiety: Naval Ravikant's Way",
+      "videoId": "UNqGyoEMl6g",
+      "videoUrl": "https://www.youtube.com/watch?v=UNqGyoEMl6g&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/UNqGyoEMl6g/hqdefault.jpg",
+      "duration": "13:36",
+      "channel": {
+        "name": "Wisdom Quotes"
+      },
+      "views": "96k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Trader's Lofi Jazz - Calm & Rich Jazz Music for Trading Session, Work, Study, Focus, Coding, Sleep",
+      "videoId": "MWkIxYtB8Ag",
+      "videoUrl": "https://www.youtube.com/watch?v=MWkIxYtB8Ag",
+      "thumbnail": "https://i.ytimg.com/vi/MWkIxYtB8Ag/hqdefault.jpg",
+      "duration": "3:18:02",
+      "channel": {
+        "name": "Musictag"
+      },
+      "views": "5.1m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "The Worst Form of Immaturity",
+      "videoId": "r7GzbNp4qVk",
+      "videoUrl": "https://www.youtube.com/watch?v=r7GzbNp4qVk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/r7GzbNp4qVk/hqdefault.jpg",
+      "duration": "9:27",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Why You Need To Let Go Of Your Old Life | Naval Ravikant",
+      "videoId": "FLDzqZ5DNJY",
+      "videoUrl": "https://www.youtube.com/watch?v=FLDzqZ5DNJY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/FLDzqZ5DNJY/hqdefault.jpg",
+      "duration": "29:39",
+      "channel": {
+        "name": "The Shifted Archives"
+      },
+      "views": "28k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "Project Local AI: Running Qwen 4 locally as a total beginner",
+      "videoId": "E4OfA1fs22A",
+      "videoUrl": "https://www.youtube.com/watch?v=E4OfA1fs22A",
+      "thumbnail": "https://i.ytimg.com/vi/E4OfA1fs22A/hqdefault.jpg",
+      "duration": "13:46",
+      "channel": {
+        "name": "Klein Projects"
+      },
+      "views": "517k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Why smart people refuse to change their minds",
+      "videoId": "dQsem-O0IpY",
+      "videoUrl": "https://www.youtube.com/watch?v=dQsem-O0IpY&t=24s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/dQsem-O0IpY/hqdefault.jpg",
+      "duration": "15:10",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "18k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson | Speaking Truth in Love",
+      "videoId": "59a9NTzE2kw",
+      "videoUrl": "https://www.youtube.com/watch?v=59a9NTzE2kw&t=237s&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/59a9NTzE2kw/hqdefault.jpg",
+      "duration": "8:27",
+      "channel": {
+        "name": "Bearsella"
+      },
+      "views": "7.3k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "[1 HOUR] Best Relaxing Music Collection For Study (Concentration) ☆2",
+      "videoId": "IJ0kurZy1DE",
+      "videoUrl": "https://www.youtube.com/watch?v=IJ0kurZy1DE",
+      "thumbnail": "https://i.ytimg.com/vi/IJ0kurZy1DE/hqdefault.jpg",
+      "duration": "1:02:42",
+      "channel": {
+        "name": "Tido Kang"
+      },
+      "views": "13m views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "How Jubilee Accidentally EXPOSED Jordan Peterson’s 1 Trick",
+      "videoId": "lrdOamPIRGY",
+      "videoUrl": "https://www.youtube.com/watch?v=lrdOamPIRGY&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/lrdOamPIRGY/hqdefault.jpg",
+      "duration": "27:51",
+      "channel": {
+        "name": "Rationality Rules"
+      },
+      "views": "1.8m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Robert Greene on Peter Thiel, Christianity, and the Antichrist",
+      "videoId": "moWYGzEKX70",
+      "videoUrl": "https://www.youtube.com/watch?v=moWYGzEKX70&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/moWYGzEKX70/hqdefault.jpg",
+      "duration": "16:09",
+      "channel": {
+        "name": "Ryan Holiday"
+      },
+      "views": "452k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "TRANSCEND YOURSELF - Jordan Peterson Motivation",
+      "videoId": "oYJ7__zNko4",
+      "videoUrl": "https://www.youtube.com/watch?v=oYJ7__zNko4&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/oYJ7__zNko4/hqdefault.jpg",
+      "duration": "9:19",
+      "channel": {
+        "name": "Chispa Motivation"
+      },
+      "views": "1.6m views",
+      "published": "6 yr ago",
+      "publishedDateEstimate": "2020-12-23",
+      "badges": []
+    },
+    {
+      "title": "How to Install Ubuntu 24.04 LTS on VirtualBox in Windows 11 | AmitThinks",
+      "videoId": "nCZcTKFbD2Q",
+      "videoUrl": "https://www.youtube.com/watch?v=nCZcTKFbD2Q&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nCZcTKFbD2Q/hqdefault.jpg",
+      "duration": "9:04",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "358k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Most Important Book on Meditation I've Read",
+      "videoId": "tBhBP3XLe5M",
+      "videoUrl": "https://www.youtube.com/watch?v=tBhBP3XLe5M&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tBhBP3XLe5M/hqdefault.jpg",
+      "duration": "11:12",
+      "channel": {
+        "name": "peace pickle"
+      },
+      "views": "246k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Apple Can't Stand Nvidia and I Finally Get Why",
+      "videoId": "_wMcb-vl8wY",
+      "videoUrl": "https://www.youtube.com/watch?v=_wMcb-vl8wY",
+      "thumbnail": "https://i.ytimg.com/vi/_wMcb-vl8wY/hqdefault.jpg",
+      "duration": "10:02",
+      "channel": {
+        "name": "The Apple Worm"
+      },
+      "views": "66k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
+      "videoId": "9UfsMYCzwuQ",
+      "videoUrl": "https://www.youtube.com/watch?v=9UfsMYCzwuQ&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/9UfsMYCzwuQ/hqdefault.jpg",
+      "duration": "1:49:05",
+      "channel": {
+        "name": "The Diary Of A CEO"
+      },
+      "views": "3.6m views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Telling Jordan Peterson How He Changed My Life",
+      "videoId": "ZlKxF_1IGLg",
+      "videoUrl": "https://www.youtube.com/watch?v=ZlKxF_1IGLg&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ZlKxF_1IGLg/hqdefault.jpg",
+      "duration": "6:01",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "768k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "No way this actually works",
+      "videoId": "L29q2LRiMRc",
+      "videoUrl": "https://www.youtube.com/watch?v=L29q2LRiMRc&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/L29q2LRiMRc/hqdefault.jpg",
+      "duration": "6:59",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "views": "658k views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "Blue Destination",
+      "videoId": "GksfPmkdTAc",
+      "videoUrl": "https://www.youtube.com/watch?v=GksfPmkdTAc",
+      "thumbnail": "https://i.ytimg.com/vi/GksfPmkdTAc/hqdefault.jpg",
+      "duration": "4:34",
+      "channel": {
+        "name": "Falcom Sound Team jdk - Topic"
+      },
+      "views": "1.2m views",
+      "published": "6 yr ago",
+      "publishedDateEstimate": "2020-12-23",
+      "badges": []
+    },
+    {
+      "title": "Dawkins vs Peterson: Memes & Archetypes | Alex O’Connor Moderates | EP 491",
+      "videoId": "8wBtFNj_o5k",
+      "videoUrl": "https://www.youtube.com/watch?v=8wBtFNj_o5k&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/8wBtFNj_o5k/hqdefault.jpg",
+      "duration": "1:32:04",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "2.5m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Insane Psychology Of “Porn Hoarding”",
+      "videoId": "JDn3A8Sr5-c",
+      "videoUrl": "https://www.youtube.com/watch?v=JDn3A8Sr5-c&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/JDn3A8Sr5-c/hqdefault.jpg",
+      "duration": "10:11",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "161k views",
+      "published": "5 days ago",
+      "publishedDateEstimate": "2026-12-17",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "2017 Personality 15: Biology/Traits: The Limbic System",
+      "videoId": "AqkFg1pvNDw",
+      "videoUrl": "https://www.youtube.com/watch?v=AqkFg1pvNDw&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/AqkFg1pvNDw/hqdefault.jpg",
+      "duration": "1:18:58",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "829k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Arduino Isn't Enough: The Embedded Engineer Roadmap",
+      "videoId": "_6GsGA5NwNc",
+      "videoUrl": "https://www.youtube.com/watch?v=_6GsGA5NwNc&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_6GsGA5NwNc/hqdefault.jpg",
+      "duration": "17:15",
+      "channel": {
+        "name": "Inside Embedded | Polezero"
+      },
+      "views": "125k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Serial Communication Explained: UART, I2C & SPI",
+      "videoId": "Xik_uetzn2M",
+      "videoUrl": "https://www.youtube.com/watch?v=Xik_uetzn2M&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Xik_uetzn2M/hqdefault.jpg",
+      "duration": "27:36",
+      "channel": {
+        "name": "Inside Embedded | Polezero"
+      },
+      "views": "703k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "[한영자막] Cursor 핵심 개발자 Lauren Tan: AI 에이전트를 실전에서 제대로 신뢰하는 법 (xAI GrokBot 워크숍)",
+      "videoId": "jLKQp4SgGr0",
+      "videoUrl": "https://www.youtube.com/watch?v=jLKQp4SgGr0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/jLKQp4SgGr0/hqdefault.jpg",
+      "duration": "59:41",
+      "channel": {
+        "name": "Tech Bridge"
+      },
+      "views": "182k views",
+      "published": "3 mo ago",
+      "publishedDateEstimate": "2026-09-23",
+      "badges": []
+    },
+    {
+      "title": "I'm More Afraid of Hell Than Death",
+      "videoId": "qG6kzH8Td58",
+      "videoUrl": "https://www.youtube.com/watch?v=qG6kzH8Td58&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/qG6kzH8Td58/hqdefault.jpg",
+      "duration": "8:37",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "670k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Advice for People Who Can't Sleep",
+      "videoId": "bNVHhZDRfg0",
+      "videoUrl": "https://www.youtube.com/watch?v=bNVHhZDRfg0&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/bNVHhZDRfg0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLD2Lg_oJe2guPOoetCG-0Y9H45j2Q&usqp=CCc",
+      "duration": "2:27",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "72k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "“We’ll Probably Never Hit 9 Billion People” - Jordan Peterson",
+      "videoId": "GcA3rI19jYM",
+      "videoUrl": "https://www.youtube.com/watch?v=GcA3rI19jYM&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/GcA3rI19jYM/hqdefault.jpg",
+      "duration": "8:35",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "4.2m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "The Hidden Cost Of 'Keeping It Together' (High Functioning Depression)",
+      "videoId": "yaAFG1ooO0Y",
+      "videoUrl": "https://www.youtube.com/watch?v=yaAFG1ooO0Y&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/yaAFG1ooO0Y/hqdefault.jpg",
+      "duration": "16:06",
+      "channel": {
+        "name": "HealthyGamerGG"
+      },
+      "views": "1.4m views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "The Mitochondria Doctor: This Reverses Gray Hair, Makes You Feel Young Again & Fixes Disease!",
+      "videoId": "6xlmaorRY0w",
+      "videoUrl": "https://www.youtube.com/watch?v=6xlmaorRY0w&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6xlmaorRY0w/hqdefault.jpg",
+      "duration": "2:38:38",
+      "channel": {
+        "name": "The Diary Of A CEO"
+      },
+      "views": "8.2m views",
+      "published": "5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": []
+    },
+    {
+      "title": "When Victimhood Leads to Genocide - Prof. Jordan Peterson on Dekulakization",
+      "videoId": "DeYRK16PIlA",
+      "videoUrl": "https://www.youtube.com/watch?v=DeYRK16PIlA",
+      "thumbnail": "https://i.ytimg.com/vi/DeYRK16PIlA/hqdefault.jpg",
+      "duration": "7:11",
+      "channel": {
+        "name": "Jordan Peterson Fan Channel"
+      },
+      "views": "1.8m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Why Most People Never Break Through | Tony Robbins",
+      "videoId": "NvtkXFFQhCM",
+      "videoUrl": "https://www.youtube.com/watch?v=NvtkXFFQhCM",
+      "thumbnail": "https://i.ytimg.com/vi/NvtkXFFQhCM/hqdefault.jpg",
+      "duration": "3:53",
+      "channel": {
+        "name": "Leonardo Bruno"
+      },
+      "views": "41k views",
+      "published": "12 days ago",
+      "publishedDateEstimate": "2026-12-10",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 I AM PROGRAMMING 🚨🚨",
+      "videoId": "cd0DKDhavns",
+      "videoUrl": "https://www.youtube.com/watch?v=cd0DKDhavns",
+      "thumbnail": "https://i.ytimg.com/vi/cd0DKDhavns/hqdefault.jpg",
+      "duration": "5:07:31",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Does Evil Truly Exist?",
+      "videoId": "RD00BKtYC0k",
+      "videoUrl": "https://www.youtube.com/watch?v=RD00BKtYC0k",
+      "thumbnail": "https://i.ytimg.com/vi/RD00BKtYC0k/hqdefault.jpg",
+      "duration": "8:23",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "61k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Alain de Botton: \"Being Alone Builds What Others Never Develop\"",
+      "videoId": "saRSsbSvJEQ",
+      "videoUrl": "https://www.youtube.com/watch?v=saRSsbSvJEQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/saRSsbSvJEQ/hqdefault.jpg",
+      "duration": "32:08",
+      "channel": {
+        "name": "Dark Nature"
+      },
+      "views": "188k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Muse Glimmer 1.5 30B is Actually Better Than Qwen 4 35B",
+      "videoId": "38rFcKcgNPA",
+      "videoUrl": "https://www.youtube.com/watch?v=38rFcKcgNPA&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/38rFcKcgNPA/hqdefault.jpg",
+      "duration": "14:55",
+      "channel": {
+        "name": "RepoChad"
+      },
+      "views": "117k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "41 Harsh Truths Nobody Wants To Admit - Alex Hormozi (4K)",
+      "videoId": "ky1oHHJ5Ne8",
+      "videoUrl": "https://www.youtube.com/watch?v=ky1oHHJ5Ne8",
+      "thumbnail": "https://i.ytimg.com/vi/ky1oHHJ5Ne8/hqdefault.jpg",
+      "duration": "4:00:00",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "1.6m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "This Mistake is Killing Your Phone's Battery (and I respect your time)",
+      "videoId": "NAyDEBYiuZY",
+      "videoUrl": "https://www.youtube.com/watch?v=NAyDEBYiuZY",
+      "thumbnail": "https://i.ytimg.com/vi/NAyDEBYiuZY/hqdefault.jpg",
+      "duration": "0:56",
+      "channel": {
+        "name": "DKHD"
+      },
+      "views": "8.8m views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "These People Read More Than Humanly Possible",
+      "videoId": "rL9hR1il-w8",
+      "videoUrl": "https://www.youtube.com/watch?v=rL9hR1il-w8&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/rL9hR1il-w8/hqdefault.jpg",
+      "duration": "11:42",
+      "channel": {
+        "name": "Dr Danny Ash | Well-Read, Eventually."
+      },
+      "views": "597k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "Install Linux on ANY Android Phone - No Root, No VNC",
+      "videoId": "W-1aHwXOejM",
+      "videoUrl": "https://www.youtube.com/watch?v=W-1aHwXOejM&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/W-1aHwXOejM/hqdefault.jpg",
+      "duration": "5:37",
+      "channel": {
+        "name": "Tech Jarves"
+      },
+      "views": "161k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "you're using sticky notes wrong (12 things nobody tells you)",
+      "videoId": "t_2YqqK2G3Q",
+      "videoUrl": "https://www.youtube.com/watch?v=t_2YqqK2G3Q&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/t_2YqqK2G3Q/hqdefault.jpg",
+      "duration": "3:46",
+      "channel": {
+        "name": "Nik Sol"
+      },
+      "views": "628k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "\"How To Recognize If Your Thoughts Are Yours Or Influenced\" - Jordan Peterson",
+      "videoId": "mMJElX6FFaU",
+      "videoUrl": "https://www.youtube.com/watch?v=mMJElX6FFaU",
+      "thumbnail": "https://i.ytimg.com/vi/mMJElX6FFaU/hqdefault.jpg",
+      "duration": "4:17",
+      "channel": {
+        "name": "Logos University"
+      },
+      "views": "45k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "NEUROSCIENTIST:  Everyone Is Practising Gratitude Wrong! | Andrew Huberman",
+      "videoId": "ph1BuMRFJ88",
+      "videoUrl": "https://www.youtube.com/watch?v=ph1BuMRFJ88",
+      "thumbnail": "https://i.ytimg.com/vi/ph1BuMRFJ88/hqdefault.jpg",
+      "duration": "2:08",
+      "channel": {
+        "name": "Life Navigation"
+      },
+      "views": "133k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "Never React, Never Explain, Just Ignore | Alain de Botton",
+      "videoId": "F5B3TamAi8I",
+      "videoUrl": "https://www.youtube.com/watch?v=F5B3TamAi8I",
+      "thumbnail": "https://i.ytimg.com/vi/F5B3TamAi8I/hqdefault.jpg",
+      "duration": "35:32",
+      "channel": {
+        "name": "The Dark Wisdom"
+      },
+      "views": "1.3k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Discipline hurts today. Comfort hurts forever.",
+      "videoId": "nOLy6JiIAzU",
+      "videoUrl": "https://www.youtube.com/watch?v=nOLy6JiIAzU&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nOLy6JiIAzU/hqdefault.jpg",
+      "duration": "10:08",
+      "channel": {
+        "name": "Nolan Killeen"
+      },
+      "views": "642k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Successful People Aren’t Afraid of Disagreement",
+      "videoId": "0vcwiFA9ttQ",
+      "videoUrl": "https://www.youtube.com/watch?v=0vcwiFA9ttQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/0vcwiFA9ttQ/hqdefault.jpg",
+      "duration": "48:45",
+      "channel": {
+        "name": "Dr. Arthur Brooks"
+      },
+      "views": "35k views",
+      "published": "4 mo ago",
+      "publishedDateEstimate": "2026-08-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 Learning Zig 🚨🚨",
+      "videoId": "ZrIS9mZ2x7c",
+      "videoUrl": "https://www.youtube.com/watch?v=ZrIS9mZ2x7c&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ZrIS9mZ2x7c/hqdefault.jpg",
+      "duration": "34:40",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "6 Protocols to Find Meaning and Build a Happier Life",
+      "videoId": "rE41swuxkJU",
+      "videoUrl": "https://www.youtube.com/watch?v=rE41swuxkJU&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/rE41swuxkJU/hqdefault.jpg",
+      "duration": "40:04",
+      "channel": {
+        "name": "Dr. Arthur Brooks"
+      },
+      "views": "46k views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "Zara Larsson - Lush Life (Official Video)",
+      "videoId": "tD4HCZe-tew",
+      "videoUrl": "https://www.youtube.com/watch?v=tD4HCZe-tew",
+      "thumbnail": "https://i.ytimg.com/vi/tD4HCZe-tew/hqdefault.jpg",
+      "duration": "3:22",
+      "channel": {
+        "name": "Zara Larsson"
+      },
+      "views": "995m views",
+      "published": "11 yr ago",
+      "publishedDateEstimate": "2015-12-25",
+      "badges": []
+    },
+    {
+      "title": "She Lost 50lbs Eating Pizza!",
+      "videoId": "amjXdxaAz0I",
+      "videoUrl": "https://www.youtube.com/watch?v=amjXdxaAz0I&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/amjXdxaAz0I/hqdefault.jpg",
+      "duration": "5:53",
+      "channel": {
+        "name": "Low Carb Love"
+      },
+      "views": "117k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "5-HOUR Study with me at a cozy home in Korea 🛋️ (50/10)",
+      "videoId": "YJz_u5h2htE",
+      "videoUrl": "https://www.youtube.com/watch?v=YJz_u5h2htE",
+      "thumbnail": "https://i.ytimg.com/vi/YJz_u5h2htE/hqdefault.jpg",
+      "duration": "4:51:30",
+      "channel": {
+        "name": "Focus with Yoo"
+      },
+      "views": "1m views",
+      "published": "9 mo ago",
+      "publishedDateEstimate": "2026-03-27",
+      "badges": []
+    },
+    {
+      "title": "How to Run Python 3.14 in Visual Studio Code on Windows 11 | Run Sample Python Program",
+      "videoId": "Mk0A5IEAg-w",
+      "videoUrl": "https://www.youtube.com/watch?v=Mk0A5IEAg-w&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Mk0A5IEAg-w/hqdefault.jpg",
+      "duration": "6:49",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "377k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "5-HOUR Study with me at home 🛌 (50/10) real time, real sound",
+      "videoId": "6cZ3eD5rRbo",
+      "videoUrl": "https://www.youtube.com/watch?v=6cZ3eD5rRbo",
+      "thumbnail": "https://i.ytimg.com/vi/6cZ3eD5rRbo/hqdefault.jpg",
+      "duration": "5:00:50",
+      "channel": {
+        "name": "Focus with Yoo"
+      },
+      "views": "2m views",
+      "published": "9 mo ago",
+      "publishedDateEstimate": "2026-03-27",
+      "badges": []
+    },
+    {
+      "title": "Happiness Expert Dr. Arthur Brooks | This Past Weekend w/ Theo Von #695",
+      "videoId": "t9mjxFqGMSo",
+      "videoUrl": "https://www.youtube.com/watch?v=t9mjxFqGMSo&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/t9mjxFqGMSo/hqdefault.jpg",
+      "duration": "1:43:47",
+      "channel": {
+        "name": "Theo Von"
+      },
+      "views": "807k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 ANTHROPIC SABOTAGING??? 🚨🚨",
+      "videoId": "NRxXBhijw6U",
+      "videoUrl": "https://www.youtube.com/watch?v=NRxXBhijw6U&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/NRxXBhijw6U/hqdefault.jpg",
+      "duration": "1:30:55",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Run Local AI on a Mac mini: Models, Memory and Setup",
+      "videoId": "PAg0wgICSpw",
+      "videoUrl": "https://www.youtube.com/watch?v=PAg0wgICSpw&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/PAg0wgICSpw/hqdefault.jpg",
+      "duration": "20:31",
+      "channel": {
+        "name": "Cloud X Berry"
+      },
+      "views": "23k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "BENEFITS Of Wearing Isha Consecrated Copper SNAKE RING | Do's & Don'ts | Sadhguru",
+      "videoId": "tWjDKcqZJ6Q",
+      "videoUrl": "https://www.youtube.com/watch?v=tWjDKcqZJ6Q&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tWjDKcqZJ6Q/hqdefault.jpg",
+      "duration": "4:21",
+      "channel": {
+        "name": "The Mystic World"
+      },
+      "views": "134k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Everything About CAN Bus | CAN Protocol Explained: Arbitration, Frames, CAN FD, STM32 & DBC",
+      "videoId": "aAR7xyTaXIo",
+      "videoUrl": "https://www.youtube.com/watch?v=aAR7xyTaXIo&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/aAR7xyTaXIo/hqdefault.jpg",
+      "duration": "1:09:51",
+      "channel": {
+        "name": "Inside Embedded | Polezero"
+      },
+      "views": "330k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Deeper Yet Into The Weeds | Pageau & Vervaeke | EP 277",
+      "videoId": "pzndbpwJtX0",
+      "videoUrl": "https://www.youtube.com/watch?v=pzndbpwJtX0",
+      "thumbnail": "https://i.ytimg.com/vi/pzndbpwJtX0/hqdefault.jpg",
+      "duration": "2:31:49",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "383k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 CLOUDFLARE: Change RSA Now -- Laravel Rust AND GO? 🚨🚨",
+      "videoId": "DGG5ciC1j8I",
+      "videoUrl": "https://www.youtube.com/watch?v=DGG5ciC1j8I&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/DGG5ciC1j8I/hqdefault.jpg",
+      "duration": "1:02:51",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How Anthropic changed programming forever | Boris Cherny & Katelyn Lesse and Lex Fridman",
+      "videoId": "_OtRdljR4TY",
+      "videoUrl": "https://www.youtube.com/watch?v=_OtRdljR4TY",
+      "thumbnail": "https://i.ytimg.com/vi/_OtRdljR4TY/hqdefault.jpg",
+      "duration": "4:12",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "26k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Limits of AI in programming: What AI can't yet do | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "37hJ8Eb8fx4",
+      "videoUrl": "https://www.youtube.com/watch?v=37hJ8Eb8fx4",
+      "thumbnail": "https://i.ytimg.com/vi/37hJ8Eb8fx4/hqdefault.jpg",
+      "duration": "5:22",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "32k views",
+      "published": "21 hr ago",
+      "publishedDateEstimate": "2026-12-21T06:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "9 Books That Will Make You Smarter: Why Mosquitoes Ruled Human History",
+      "videoId": "xrAsBqeE8tk",
+      "videoUrl": "https://www.youtube.com/watch?v=xrAsBqeE8tk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/xrAsBqeE8tk/hqdefault.jpg",
+      "duration": "10:26",
+      "channel": {
+        "name": "Mark Manson"
+      },
+      "views": "1.2m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Why Our Reality Is Not What It Seems...",
+      "videoId": "wJG6yL4ncK8",
+      "videoUrl": "https://www.youtube.com/watch?v=wJG6yL4ncK8&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/wJG6yL4ncK8/hqdefault.jpg",
+      "duration": "3:15",
+      "channel": {
+        "name": "Essentia Foundation"
+      },
+      "views": "19k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "The Perfect Mode of Being | Jonathan Pageau | EP 156",
+      "videoId": "2rAqVmZwqZM",
+      "videoUrl": "https://www.youtube.com/watch?v=2rAqVmZwqZM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/2rAqVmZwqZM/hqdefault.jpg",
+      "duration": "1:44:20",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "1.8m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "Keep it up! 2-HOUR Study With Me (25/5 Pomodoro) ✍🏼 Cozy Home in Korea",
+      "videoId": "ER4QDzu_D_Y",
+      "videoUrl": "https://www.youtube.com/watch?v=ER4QDzu_D_Y",
+      "thumbnail": "https://i.ytimg.com/vi/ER4QDzu_D_Y/hqdefault.jpg",
+      "duration": "1:55:54",
+      "channel": {
+        "name": "Focus with Yoo"
+      },
+      "views": "714k views",
+      "published": "9 mo ago",
+      "publishedDateEstimate": "2026-03-27",
+      "badges": []
+    },
+    {
+      "title": "Elite Lies and Luxury Beliefs | Rob Henderson | EP 429",
+      "videoId": "DgnIb04y3WM",
+      "videoUrl": "https://www.youtube.com/watch?v=DgnIb04y3WM&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/DgnIb04y3WM/hqdefault.jpg",
+      "duration": "1:48:22",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "308k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Why They Hate Jordan Peterson - Konstantin Kisin",
+      "videoId": "DJW-O8vLvc4",
+      "videoUrl": "https://www.youtube.com/watch?v=DJW-O8vLvc4&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/DJW-O8vLvc4/hqdefault.jpg",
+      "duration": "2:46",
+      "channel": {
+        "name": "Triggernometry"
+      },
+      "views": "425k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "How to install C/ C++ in VS Code [Updated 2026] | Amit Thinks",
+      "videoId": "Pc1xhVDSzF0",
+      "videoUrl": "https://www.youtube.com/watch?v=Pc1xhVDSzF0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Pc1xhVDSzF0/hqdefault.jpg",
+      "duration": "6:56",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "39k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 xQc IS A DEV?? Dario Horse? THE FIRST AI NATIVE LANGUAGE 🚨🚨",
+      "videoId": "pRYaq0glYEg",
+      "videoUrl": "https://www.youtube.com/watch?v=pRYaq0glYEg",
+      "thumbnail": "https://i.ytimg.com/vi/pRYaq0glYEg/hqdefault.jpg",
+      "duration": "5:44:11",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 7 days ago",
+      "publishedDateEstimate": "2026-12-15",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Jordan Peterson: How To Become The Person You’ve Always Wanted To Be | E113",
+      "videoId": "3uLDin9A9pc",
+      "videoUrl": "https://www.youtube.com/watch?v=3uLDin9A9pc&t=278s&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/3uLDin9A9pc/hqdefault.jpg",
+      "duration": "1:04:11",
+      "channel": {
+        "name": "The Diary Of A CEO"
+      },
+      "views": "11m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "I Read the Same 3 Chapters Every Day for a Year… My Dream Life Became Reality",
+      "videoId": "N1evd3I0x8s",
+      "videoUrl": "https://www.youtube.com/watch?v=N1evd3I0x8s",
+      "thumbnail": "https://i.ytimg.com/vi/N1evd3I0x8s/hqdefault.jpg",
+      "duration": "28:58",
+      "channel": {
+        "name": "The Ben Azadi Show and Ben Azadi"
+      },
+      "views": "508k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "The Ideal Seducer",
+      "videoId": "7Sf_jfKokGk",
+      "videoUrl": "https://www.youtube.com/watch?v=7Sf_jfKokGk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7Sf_jfKokGk/hqdefault.jpg",
+      "duration": "19:10",
+      "channel": {
+        "name": "Robert Greene"
+      },
+      "views": "1.5m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson: What is My IQ?",
+      "videoId": "5rCiYs2pt6o",
+      "videoUrl": "https://www.youtube.com/watch?v=5rCiYs2pt6o&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/5rCiYs2pt6o/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLAgZ7AybdMwVPaCz_Q7nPQG4R40tw&usqp=CCc",
+      "duration": "2:40",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "63k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Who Gets Your Power When You Hide Who You Are?",
+      "videoId": "LtcFvg7zMT0",
+      "videoUrl": "https://www.youtube.com/watch?v=LtcFvg7zMT0&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/LtcFvg7zMT0/hqdefault.jpg",
+      "duration": "12:06",
+      "channel": {
+        "name": "Omni Cypher"
+      },
+      "views": "11k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 Curl Rewrite to Rust - All Joy Gone 🚨🚨",
+      "videoId": "T1txudgaaPw",
+      "videoUrl": "https://www.youtube.com/watch?v=T1txudgaaPw&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/T1txudgaaPw/hqdefault.jpg",
+      "duration": "1:08:06",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "5 SHORT Philosophy books to read on vacation",
+      "videoId": "UB5uNhdTDA8",
+      "videoUrl": "https://www.youtube.com/watch?v=UB5uNhdTDA8&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/UB5uNhdTDA8/hqdefault.jpg",
+      "duration": "15:39",
+      "channel": {
+        "name": "A Filosofia Explica"
+      },
+      "views": "11k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New",
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "How to install Antigravity on Windows 11 - AI Agentic IDE by Google | AI Code Editor | Curso Killer",
+      "videoId": "7pfX9NUiSNk",
+      "videoUrl": "https://www.youtube.com/watch?v=7pfX9NUiSNk&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7pfX9NUiSNk/hqdefault.jpg",
+      "duration": "4:07",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "171k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Nassim Taleb - Stop Chasing Salary (Best Career Advice)",
+      "videoId": "VuZW5H1JTA8",
+      "videoUrl": "https://www.youtube.com/watch?v=VuZW5H1JTA8&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/VuZW5H1JTA8/hqdefault.jpg",
+      "duration": "12:49",
+      "channel": {
+        "name": "Picking Nuggets"
+      },
+      "views": "12k views",
+      "published": "14 hr ago",
+      "publishedDateEstimate": "2026-12-21T13:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Modern Dating Rewards The Wrong People - Mercedes Coffman",
+      "videoId": "2GZvKnV72QE",
+      "videoUrl": "https://www.youtube.com/watch?v=2GZvKnV72QE",
+      "thumbnail": "https://i.ytimg.com/vi/2GZvKnV72QE/hqdefault.jpg",
+      "duration": "1:31:09",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "160k views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "Castlevania: Symphony of the Night OST — City Pop? | 15 Instrumental PS1 Covers",
+      "videoId": "r705sDzppBc",
+      "videoUrl": "https://www.youtube.com/watch?v=r705sDzppBc",
+      "thumbnail": "https://i.ytimg.com/vi/r705sDzppBc/hqdefault.jpg",
+      "duration": "51:17",
+      "channel": {
+        "name": "VGM Echoes"
+      },
+      "views": "82k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "you NEED an ego death.",
+      "videoId": "A3cllM_7IDA",
+      "videoUrl": "https://www.youtube.com/watch?v=A3cllM_7IDA",
+      "thumbnail": "https://i.ytimg.com/vi/A3cllM_7IDA/hqdefault.jpg",
+      "duration": "6:46",
+      "channel": {
+        "name": "Teddy Boone"
+      },
+      "views": "8.7k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 ADVENT OF CODE 🚨🚨",
+      "videoId": "ddnjbMyhgOM",
+      "videoUrl": "https://www.youtube.com/watch?v=ddnjbMyhgOM&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ddnjbMyhgOM/hqdefault.jpg",
+      "duration": "1:14:16",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "TWICE \"STRATEGY\" Album Sneak Peek",
+      "videoId": "GcVx90YiVKE",
+      "videoUrl": "https://www.youtube.com/watch?v=GcVx90YiVKE",
+      "thumbnail": "https://i.ytimg.com/vi/GcVx90YiVKE/hqdefault.jpg",
+      "duration": "2:50",
+      "channel": {
+        "name": "JYP Entertainment"
+      },
+      "views": "491k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "How to install Jupyter Notebook on Windows 11 (Updated 2026)",
+      "videoId": "pilcwoOBkK4",
+      "videoUrl": "https://www.youtube.com/watch?v=pilcwoOBkK4&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/pilcwoOBkK4/hqdefault.jpg",
+      "duration": "4:18",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "32k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "The Massive Cognitive Benefit of Dressing to Impress",
+      "videoId": "rOlfaXd70as",
+      "videoUrl": "https://www.youtube.com/watch?v=rOlfaXd70as&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/rOlfaXd70as/hqdefault.jpg",
+      "duration": "5:39",
+      "channel": {
+        "name": "Andrew Loura"
+      },
+      "views": "317k views",
+      "published": "7 days ago",
+      "publishedDateEstimate": "2026-12-15",
+      "badges": []
+    },
+    {
+      "title": "Three Essential Skills For Today’s World",
+      "videoId": "Z-zYu4patP8",
+      "videoUrl": "https://www.youtube.com/watch?v=Z-zYu4patP8&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Z-zYu4patP8/hqdefault.jpg",
+      "duration": "9:44",
+      "channel": {
+        "name": "Robert Greene"
+      },
+      "views": "2.8m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Train Your Brain For HARD Things | Best Motivational Speech | Andrew Huberman",
+      "videoId": "YrqKbTaOVB0",
+      "videoUrl": "https://www.youtube.com/watch?v=YrqKbTaOVB0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/YrqKbTaOVB0/hqdefault.jpg",
+      "duration": "29:10",
+      "channel": {
+        "name": "The Shifted Archives"
+      },
+      "views": "10k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "The Truth About People Who Don't Need Many Friends - Jordan Peterson",
+      "videoId": "Zl7h7fOSsPE",
+      "videoUrl": "https://www.youtube.com/watch?v=Zl7h7fOSsPE&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Zl7h7fOSsPE/hqdefault.jpg",
+      "duration": "7:10",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "8.5m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Bun v1.5",
+      "videoId": "pDpmOVHI0ls",
+      "videoUrl": "https://www.youtube.com/watch?v=pDpmOVHI0ls&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/pDpmOVHI0ls/hqdefault.jpg",
+      "duration": "7:38",
+      "channel": {
+        "name": "Bun"
+      },
+      "views": "115k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "This is BORING, but You'll OUTWORK Everyone...",
+      "videoId": "FCdFTStzmi8",
+      "videoUrl": "https://www.youtube.com/watch?v=FCdFTStzmi8&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/FCdFTStzmi8/hqdefault.jpg",
+      "duration": "10:35",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "views": "116k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson on taking responsibility for your life | 7.30",
+      "videoId": "1biDxaT0ED4",
+      "videoUrl": "https://www.youtube.com/watch?v=1biDxaT0ED4",
+      "thumbnail": "https://i.ytimg.com/vi/1biDxaT0ED4/hqdefault.jpg",
+      "duration": "6:25",
+      "channel": {
+        "name": "ABC News In-depth"
+      },
+      "views": "1.6m views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "So…Now What?",
+      "videoId": "g8nYeByOKoI",
+      "videoUrl": "https://www.youtube.com/watch?v=g8nYeByOKoI",
+      "thumbnail": "https://i.ytimg.com/vi/g8nYeByOKoI/hqdefault.jpg",
+      "duration": "5:18",
+      "channel": {
+        "name": "vlogbrothers"
+      },
+      "views": "2.2m views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "Dr. Gabor Maté — How to Process Your Anger and Rage",
+      "videoId": "Yh1-y3TzSO4",
+      "videoUrl": "https://www.youtube.com/watch?v=Yh1-y3TzSO4&t=303s",
+      "thumbnail": "https://i.ytimg.com/vi/Yh1-y3TzSO4/hqdefault.jpg",
+      "duration": "7:48",
+      "channel": {
+        "name": "Tim Ferriss"
+      },
+      "views": "1.6m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Why Meditation Feels So Hard (And What To Do About It) | Matthieu Ricard",
+      "videoId": "H5zdQdc1UUo",
+      "videoUrl": "https://www.youtube.com/watch?v=H5zdQdc1UUo&t=149s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/H5zdQdc1UUo/hqdefault.jpg",
+      "duration": "6:15",
+      "channel": {
+        "name": "Study Buddhism"
+      },
+      "views": "76k views",
+      "published": "8 mo ago",
+      "publishedDateEstimate": "2026-04-26",
+      "badges": []
+    },
+    {
+      "title": "Practical Steps for Finding Your Purpose | Dr. Jordan Peterson & Dr. Andrew Huberman",
+      "videoId": "SZwKcf4t_CI",
+      "videoUrl": "https://www.youtube.com/watch?v=SZwKcf4t_CI&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/SZwKcf4t_CI/hqdefault.jpg",
+      "duration": "8:55",
+      "channel": {
+        "name": "Huberman Lab Clips"
+      },
+      "views": "103k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Dr. K: Change How Your Mind Talks to You",
+      "videoId": "GlICa04BcBk",
+      "videoUrl": "https://www.youtube.com/watch?v=GlICa04BcBk",
+      "thumbnail": "https://i.ytimg.com/vi/GlICa04BcBk/hqdefault.jpg",
+      "duration": "15:34",
+      "channel": {
+        "name": "Greatness Clips - Lewis Howes"
+      },
+      "views": "34k views",
+      "published": "5 days ago",
+      "publishedDateEstimate": "2026-12-17",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "The Third Noble Truth: The End of Suffering | Ajahn Sumedho",
+      "videoId": "FPmY4uNsun8",
+      "videoUrl": "https://www.youtube.com/watch?v=FPmY4uNsun8",
+      "thumbnail": "https://i.ytimg.com/vi/FPmY4uNsun8/hqdefault.jpg",
+      "duration": "7:01",
+      "channel": {
+        "name": "Study Buddhism"
+      },
+      "views": "3.9k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson vs 20 Atheists | Surrounded",
+      "videoId": "Pwk5MPE_6zE",
+      "videoUrl": "https://www.youtube.com/watch?v=Pwk5MPE_6zE&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Pwk5MPE_6zE/hqdefault.jpg",
+      "duration": "1:28:44",
+      "channel": {
+        "name": "Jubilee"
+      },
+      "views": "11m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Arthur Brooks: Why Endless Learning Kills Your Purpose",
+      "videoId": "9Eq9I_cTP18",
+      "videoUrl": "https://www.youtube.com/watch?v=9Eq9I_cTP18&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/9Eq9I_cTP18/hqdefault.jpg",
+      "duration": "4:04",
+      "channel": {
+        "name": "Delphi"
+      },
+      "views": "117k views",
+      "published": "12 days ago",
+      "publishedDateEstimate": "2026-12-10",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Don't Use a Tragic Past as  an Excuse To Not Move Forward",
+      "videoId": "E7hw3bMzt1k",
+      "videoUrl": "https://www.youtube.com/watch?v=E7hw3bMzt1k",
+      "thumbnail": "https://i.ytimg.com/vi/E7hw3bMzt1k/hqdefault.jpg",
+      "duration": "3:51",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "111k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Why Fighting is Necessary in Relationships",
+      "videoId": "eKHIbX-5_E4",
+      "videoUrl": "https://www.youtube.com/watch?v=eKHIbX-5_E4",
+      "thumbnail": "https://i.ytimg.com/vi/eKHIbX-5_E4/hqdefault.jpg",
+      "duration": "3:28",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "362k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "The Self is an Illusion - Sam Harris",
+      "videoId": "CPnTy_wTxL4",
+      "videoUrl": "https://www.youtube.com/watch?v=CPnTy_wTxL4&t=22s",
+      "thumbnail": "https://i.ytimg.com/vi/CPnTy_wTxL4/hqdefault.jpg",
+      "duration": "23:46",
+      "channel": {
+        "name": "Alex O'Connor"
+      },
+      "views": "610k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson: How To Deal With Depression | Powerful Motivational Speech",
+      "videoId": "Xm_2zmX6Akc",
+      "videoUrl": "https://www.youtube.com/watch?v=Xm_2zmX6Akc&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Xm_2zmX6Akc/hqdefault.jpg",
+      "duration": "49:46",
+      "channel": {
+        "name": "Motivation Madness"
+      },
+      "views": "6.9m views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "How to Finally Stop Caring What Others Think",
+      "videoId": "P8Cx0UN0t9g",
+      "videoUrl": "https://www.youtube.com/watch?v=P8Cx0UN0t9g&t=35s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/P8Cx0UN0t9g/hqdefault.jpg",
+      "duration": "11:21",
+      "channel": {
+        "name": "Dr. Arthur Brooks"
+      },
+      "views": "72k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "some personal update",
+      "videoId": "VZLZCx-bZBo",
+      "videoUrl": "https://www.youtube.com/watch?v=VZLZCx-bZBo&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/VZLZCx-bZBo/hqdefault.jpg",
+      "duration": "5:01",
+      "channel": {
+        "name": "Joma Tech"
+      },
+      "views": "623k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Tragedy vs Evil",
+      "videoId": "MLp7vWB0TeY",
+      "videoUrl": "https://www.youtube.com/watch?v=MLp7vWB0TeY&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/MLp7vWB0TeY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLDnEwTbobrOEIIIhlCTKBkNqfRjBA&usqp=CCc",
+      "duration": "42:36",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "1.6m views",
+      "published": "13 yr ago",
+      "publishedDateEstimate": "2013-12-25",
+      "badges": []
+    },
+    {
+      "title": "Our 2027 tech predictions",
+      "videoId": "vdXiYcbouT0",
+      "videoUrl": "https://www.youtube.com/watch?v=vdXiYcbouT0",
+      "thumbnail": "https://i.ytimg.com/vi/vdXiYcbouT0/hqdefault.jpg",
+      "duration": "9:24",
+      "channel": {
+        "name": "The Verge"
+      },
+      "views": "258k views",
+      "published": "12 days ago",
+      "publishedDateEstimate": "2026-12-10",
+      "badges": []
+    },
+    {
+      "title": "Everyone Can Spot AI Writing, Here's How To Fix It",
+      "videoId": "-wreCvpBdso",
+      "videoUrl": "https://www.youtube.com/watch?v=-wreCvpBdso&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/-wreCvpBdso/hqdefault.jpg",
+      "duration": "21:23",
+      "channel": {
+        "name": "Sandeep Swadia"
+      },
+      "views": "618k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Dr. Rhonda Patrick — Lowering Alzheimer’s Risk with Food, Supplements, Fasting, Exercise, and Sleep",
+      "videoId": "0UyvAAqSKbY",
+      "videoUrl": "https://www.youtube.com/watch?v=0UyvAAqSKbY",
+      "thumbnail": "https://i.ytimg.com/vi/0UyvAAqSKbY/hqdefault.jpg",
+      "duration": "2:21:37",
+      "channel": {
+        "name": "Tim Ferriss"
+      },
+      "views": "30k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 I AM PROGRAMMING PHP 🚨🚨",
+      "videoId": "724Z2xdjRqA",
+      "videoUrl": "https://www.youtube.com/watch?v=724Z2xdjRqA",
+      "thumbnail": "https://i.ytimg.com/vi/724Z2xdjRqA/hqdefault.jpg",
+      "duration": "4:04:12",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How to debloat your Android TV with Claude Code",
+      "videoId": "YAaxqBvd1sY",
+      "videoUrl": "https://www.youtube.com/watch?v=YAaxqBvd1sY&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/YAaxqBvd1sY/hqdefault.jpg",
+      "duration": "7:27",
+      "channel": {
+        "name": "TechPP"
+      },
+      "views": "335k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Alone night onsen asmr | outdoor bath atmosphere | sound for a good night's sleep",
+      "videoId": "fz1f05GRSvA",
+      "videoUrl": "https://www.youtube.com/watch?v=fz1f05GRSvA",
+      "thumbnail": "https://i.ytimg.com/vi/fz1f05GRSvA/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYciBQKDwwD7gC9xg=&rs=AOn4CLCkbzk_jupfCOaHE_mYKOQyPqwlqQ&usqp=CCc",
+      "duration": "8:00:29",
+      "channel": {
+        "name": "Sweet Dreams"
+      },
+      "views": "5.1m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "Study Music & Relaxing Piano Music🎵 Music for deep concentration, music to listen to while reading",
+      "videoId": "DnHpC6oj4wE",
+      "videoUrl": "https://www.youtube.com/watch?v=DnHpC6oj4wE",
+      "thumbnail": "https://i.ytimg.com/vi/DnHpC6oj4wE/hqdefault.jpg",
+      "duration": "1:07:51",
+      "channel": {
+        "name": "Tido Kang"
+      },
+      "views": "1.2m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "How to Install LineageOS on your Android Phone - Official Method",
+      "videoId": "POVsPmidv60",
+      "videoUrl": "https://www.youtube.com/watch?v=POVsPmidv60&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/POVsPmidv60/hqdefault.jpg",
+      "duration": "12:25",
+      "channel": {
+        "name": "Techy Druid"
+      },
+      "views": "154k views",
+      "published": "5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 The Standup - Ep 4 -TECHNOBESITY AND Court Ruling Against AI ??? 🚨🚨",
+      "videoId": "rofas5w1N3s",
+      "videoUrl": "https://www.youtube.com/watch?v=rofas5w1N3s&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/rofas5w1N3s/hqdefault.jpg",
+      "duration": "1:10:51",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Chiikawa Morning Guitar Cafe | Hitorigotsu, Magical Syndrome +more | 3 Hours Work & Study BGM",
+      "videoId": "TTmWKe3YzbA",
+      "videoUrl": "https://www.youtube.com/watch?v=TTmWKe3YzbA&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/TTmWKe3YzbA/hqdefault.jpg",
+      "duration": "3:01:45",
+      "channel": {
+        "name": "ちいさな喫茶時間"
+      },
+      "views": "29k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "School Exam Room Ambience | Exam Room Background Noise for Study | 시험장 백색소음",
+      "videoId": "gnahH-iQLjQ",
+      "videoUrl": "https://www.youtube.com/watch?v=gnahH-iQLjQ&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/gnahH-iQLjQ/hqdefault.jpg",
+      "duration": "4:00:34",
+      "channel": {
+        "name": "Winter Whale"
+      },
+      "views": "1.4m views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson: Make Your Own Life Better",
+      "videoId": "bvsVDKecu4s",
+      "videoUrl": "https://www.youtube.com/watch?v=bvsVDKecu4s",
+      "thumbnail": "https://i.ytimg.com/vi/bvsVDKecu4s/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLC6oSSoPlAhwups3p8_BG-v6Xkbuw&usqp=CCc",
+      "duration": "3:33",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "70k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 TheStandup - Codeberg: Is NO AI SLOP Good Or Bad? 🚨🚨",
+      "videoId": "jUq-icAP5EA",
+      "videoUrl": "https://www.youtube.com/watch?v=jUq-icAP5EA&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/jUq-icAP5EA/hqdefault.jpg",
+      "duration": "1:40:55",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 4 mo ago",
+      "publishedDateEstimate": "2026-08-24",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Deeply understand strategy in 45 mins",
+      "videoId": "Fmy9c-uVmeU",
+      "videoUrl": "https://www.youtube.com/watch?v=Fmy9c-uVmeU&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Fmy9c-uVmeU/hqdefault.jpg",
+      "duration": "44:46",
+      "channel": {
+        "name": "Alex M H Smith"
+      },
+      "views": "80k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "STUDY WITH ME 90mins | 90분 집중 | 스터디윗미 | 집공 | No breaks | Alarm | fire crackling | 장작 타는 소리 ASMR🔥",
+      "videoId": "N4a5ADXjSwc",
+      "videoUrl": "https://www.youtube.com/watch?v=N4a5ADXjSwc",
+      "thumbnail": "https://i.ytimg.com/vi/N4a5ADXjSwc/hqdefault.jpg",
+      "duration": "1:30:19",
+      "channel": {
+        "name": "솔_Iamssori🌿"
+      },
+      "views": "3.3m views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "Read Books That Challenge Your Mind",
+      "videoId": "kIw0YJ6YM58",
+      "videoUrl": "https://www.youtube.com/watch?v=kIw0YJ6YM58&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/kIw0YJ6YM58/hqdefault.jpg",
+      "duration": "4:59",
+      "channel": {
+        "name": "Robert Greene"
+      },
+      "views": "1.5m views",
+      "published": "9 mo ago",
+      "publishedDateEstimate": "2026-03-27",
+      "badges": []
+    },
+    {
+      "title": "Why You Need to Read Hard Books",
+      "videoId": "Snw6H4eVjro",
+      "videoUrl": "https://www.youtube.com/watch?v=Snw6H4eVjro",
+      "thumbnail": "https://i.ytimg.com/vi/Snw6H4eVjro/hqdefault.jpg",
+      "duration": "18:26",
+      "channel": {
+        "name": "Dr. Ryan Topping and Gregory the Great Institute"
+      },
+      "views": "3.5m views",
+      "published": "3 mo ago",
+      "publishedDateEstimate": "2026-09-23",
+      "badges": []
+    },
+    {
+      "title": "How to install MySQL 8.0.46 Server and Workbench latest version on Windows 11",
+      "videoId": "f46RQ_Y6TQc",
+      "videoUrl": "https://www.youtube.com/watch?v=f46RQ_Y6TQc",
+      "thumbnail": "https://i.ytimg.com/vi/f46RQ_Y6TQc/hqdefault.jpg",
+      "duration": "6:42",
+      "channel": {
+        "name": "Amit Thinks"
+      },
+      "views": "275k views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Carelessly Disrespecting Your Culture",
+      "videoId": "CWlqQy4vEus",
+      "videoUrl": "https://www.youtube.com/watch?v=CWlqQy4vEus&t=2s",
+      "thumbnail": "https://i.ytimg.com/vi/CWlqQy4vEus/hqdefault.jpg",
+      "duration": "10:26",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "79k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "The Levels of Consciousness Psychiatry Denies | Brian Stafford",
+      "videoId": "_Mjx9iqQmXk",
+      "videoUrl": "https://www.youtube.com/watch?v=_Mjx9iqQmXk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_Mjx9iqQmXk/hqdefault.jpg",
+      "duration": "1:55:07",
+      "channel": {
+        "name": "Essentia Foundation"
+      },
+      "views": "480k views",
+      "published": "4 mo ago",
+      "publishedDateEstimate": "2026-08-24",
+      "badges": []
+    },
+    {
+      "title": "How to Run Android TV on Windows PC",
+      "videoId": "akgDgcQQBQA",
+      "videoUrl": "https://www.youtube.com/watch?v=akgDgcQQBQA&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/akgDgcQQBQA/hqdefault.jpg",
+      "duration": "7:59",
+      "channel": {
+        "name": "Techy Druid"
+      },
+      "views": "683k views",
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": []
+    },
+    {
+      "title": "Zen Neoplatonism and the Nature of Reality with John Vervaeke",
+      "videoId": "bQ2eI-oQlXg",
+      "videoUrl": "https://www.youtube.com/watch?v=bQ2eI-oQlXg",
+      "thumbnail": "https://i.ytimg.com/vi/bQ2eI-oQlXg/hqdefault.jpg",
+      "duration": "1:52:26",
+      "channel": {
+        "name": "Anagoge Podcast and John Vervaeke’s Lectern"
+      },
+      "views": "10k views",
+      "published": "Anagoge Podcast and John Vervaeke’s Lectern",
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 What Have I Done To Chess? 🚨🚨",
+      "videoId": "PX_KGTH_OW8",
+      "videoUrl": "https://www.youtube.com/watch?v=PX_KGTH_OW8",
+      "thumbnail": "https://i.ytimg.com/vi/PX_KGTH_OW8/hqdefault.jpg",
+      "duration": "3:38:43",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "I AM PROGRAMMING JAVASCRIPT -- GAME IS WORKING!!!!!",
+      "videoId": "uNAZIO-Lzes",
+      "videoUrl": "https://www.youtube.com/watch?v=uNAZIO-Lzes",
+      "thumbnail": "https://i.ytimg.com/vi/uNAZIO-Lzes/hqdefault.jpg",
+      "duration": "5:52:50",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 3000 People Play Minesweeper 🚨🚨",
+      "videoId": "AlXmYkaBHNY",
+      "videoUrl": "https://www.youtube.com/watch?v=AlXmYkaBHNY",
+      "thumbnail": "https://i.ytimg.com/vi/AlXmYkaBHNY/hqdefault.jpg",
+      "duration": "9:38:39",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Give me 2:09 and ill make you INSANELY CHARISMATIC",
+      "videoId": "Ok1V55cT7i0",
+      "videoUrl": "https://www.youtube.com/watch?v=Ok1V55cT7i0",
+      "thumbnail": "https://i.ytimg.com/vi/Ok1V55cT7i0/hqdefault.jpg",
+      "duration": "2:11",
+      "channel": {
+        "name": "Henry Grey Earls"
+      },
+      "views": "4.3m views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "The Main Sign of a Truly Creative Person",
+      "videoId": "P50xcOBUvAY",
+      "videoUrl": "https://www.youtube.com/watch?v=P50xcOBUvAY&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/P50xcOBUvAY/hqdefault.jpg",
+      "duration": "16:24",
+      "channel": {
+        "name": "cogitos"
+      },
+      "views": "17k views",
+      "published": "7 days ago",
+      "publishedDateEstimate": "2026-12-15",
+      "badges": [
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "Ex Millionaire Monk Sleeps 2 Hours a Day",
+      "videoId": "IvcmFjjR4LQ",
+      "videoUrl": "https://www.youtube.com/watch?v=IvcmFjjR4LQ",
+      "thumbnail": "https://i.ytimg.com/vi/IvcmFjjR4LQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLA6CCbea0Q1pODO8KeXNvohgTT5Fg&usqp=CCc",
+      "duration": "0:45",
+      "channel": {
+        "name": "Sleep Gods"
+      },
+      "views": "11k views",
+      "published": "5 yr ago",
+      "publishedDateEstimate": "2021-12-23",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 I PAID $500 / Month For DEVIN - HERE IT IS🚨🚨",
+      "videoId": "oGxkj_7OCeo",
+      "videoUrl": "https://www.youtube.com/watch?v=oGxkj_7OCeo",
+      "thumbnail": "https://i.ytimg.com/vi/oGxkj_7OCeo/hqdefault.jpg",
+      "duration": "5:22:01",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "I AM PROGRAMMING JAVASCRIPT",
+      "videoId": "TWDKNjMMvN4",
+      "videoUrl": "https://www.youtube.com/watch?v=TWDKNjMMvN4",
+      "thumbnail": "https://i.ytimg.com/vi/TWDKNjMMvN4/hqdefault.jpg",
+      "duration": "3:46:51",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Making a Video from a GPT6.3 Astra C++ Previz - Seedance 2.6",
+      "videoId": "SlE8oO2WQDU",
+      "videoUrl": "https://www.youtube.com/watch?v=SlE8oO2WQDU&pp=ugUEEgJ2aQ%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/SlE8oO2WQDU/hqdefault.jpg",
+      "duration": "11:38",
+      "channel": {
+        "name": "Deno"
+      },
+      "views": "18k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New",
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "🚨🚨 Quadtrees + Huffman Encoding 🚨🚨",
+      "videoId": "uvbDjSRS2LU",
+      "videoUrl": "https://www.youtube.com/watch?v=uvbDjSRS2LU",
+      "thumbnail": "https://i.ytimg.com/vi/uvbDjSRS2LU/hqdefault.jpg",
+      "duration": "6:29:21",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Best Student Kaise Bane? ✨💯 Study, Routine, Discipline & Glow Up",
+      "videoId": "zEmSWRhh7ZQ",
+      "videoUrl": "https://www.youtube.com/watch?v=zEmSWRhh7ZQ",
+      "thumbnail": "https://i.ytimg.com/vi/zEmSWRhh7ZQ/hqdefault.jpg",
+      "duration": "15:25",
+      "channel": {
+        "name": "AmbiJyo"
+      },
+      "views": "1.1m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 AI Coding Sucks 🚨🚨",
+      "videoId": "C3jPEmPzZJA",
+      "videoUrl": "https://www.youtube.com/watch?v=C3jPEmPzZJA",
+      "thumbnail": "https://i.ytimg.com/vi/C3jPEmPzZJA/hqdefault.jpg",
+      "duration": "3:59:33",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Wake Up to Life | Teachings by Thich Nhat Hanh",
+      "videoId": "D0pZAeNsuM0",
+      "videoUrl": "https://www.youtube.com/watch?v=D0pZAeNsuM0&t=4s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/D0pZAeNsuM0/hqdefault.jpg",
+      "duration": "4:47",
+      "channel": {
+        "name": "Plum Village App"
+      },
+      "views": "10k views",
+      "published": "13 days ago",
+      "publishedDateEstimate": "2026-12-09",
+      "badges": []
+    },
+    {
+      "title": "How to Talk to Someone Who Despises What You Do: Adrià Solà Pastor and Jesús G. Maestro",
+      "videoId": "hO0JFTroJKc",
+      "videoUrl": "https://www.youtube.com/watch?v=hO0JFTroJKc&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/hO0JFTroJKc/hqdefault.jpg",
+      "duration": "18:57",
+      "channel": {
+        "name": "Así Lo Hacen Ellos"
+      },
+      "views": "276k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": [
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "432Hz + 528Hz - Fall Into Deep Healing Sleep, Full Body Recovery, Remove All Negativity and Stress",
+      "videoId": "gn9fx6d9IMg",
+      "videoUrl": "https://www.youtube.com/watch?v=gn9fx6d9IMg",
+      "thumbnail": "https://i.ytimg.com/vi/gn9fx6d9IMg/hqdefault.jpg",
+      "duration": "3:58:01",
+      "channel": {
+        "name": "Healing Energy for Soul"
+      },
+      "views": "1.8m views",
+      "published": "Streamed 4 mo ago",
+      "publishedDateEstimate": "2026-08-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 I PROGRAM FASTER THAN YOU 🚨🚨",
+      "videoId": "yv09_F_5tL8",
+      "videoUrl": "https://www.youtube.com/watch?v=yv09_F_5tL8",
+      "thumbnail": "https://i.ytimg.com/vi/yv09_F_5tL8/hqdefault.jpg",
+      "duration": "3:27:21",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 GAME PROGRAMMING 🚨🚨",
+      "videoId": "wzm9LlrFQKA",
+      "videoUrl": "https://www.youtube.com/watch?v=wzm9LlrFQKA",
+      "thumbnail": "https://i.ytimg.com/vi/wzm9LlrFQKA/hqdefault.jpg",
+      "duration": "6:42:30",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Slavoj Zizek — Why Big Tech Won’t Stop the AI Race",
+      "videoId": "ydHaE7oVeM0",
+      "videoUrl": "https://www.youtube.com/watch?v=ydHaE7oVeM0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ydHaE7oVeM0/hqdefault.jpg",
+      "duration": "4:23",
+      "channel": {
+        "name": "I WOULD PREFER NOT TO"
+      },
+      "views": "30k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson: \"Find Meaning in the Struggle\"",
+      "videoId": "Ruoma_cmCR8",
+      "videoUrl": "https://www.youtube.com/watch?v=Ruoma_cmCR8",
+      "thumbnail": "https://i.ytimg.com/vi/Ruoma_cmCR8/hqdefault.jpg",
+      "duration": "26:56",
+      "channel": {
+        "name": "Jordan Peterson Rules for Life"
+      },
+      "views": "55k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 STREAM WONT END UNTIL I SOLVE LEETCODE MEDIUM IN ASSEMBLY 🚨🚨",
+      "videoId": "K26mAblvM8M",
+      "videoUrl": "https://www.youtube.com/watch?v=K26mAblvM8M",
+      "thumbnail": "https://i.ytimg.com/vi/K26mAblvM8M/hqdefault.jpg",
+      "duration": "8:59:25",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨FIRST TRY Ghostty!!!🚨🚨",
+      "videoId": "_nS_BDHqNng",
+      "videoUrl": "https://www.youtube.com/watch?v=_nS_BDHqNng",
+      "thumbnail": "https://i.ytimg.com/vi/_nS_BDHqNng/hqdefault.jpg",
+      "duration": "4:18:05",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "The Only 33 Minutes You Need To Build Unbreakable Self-Discipline | Andrew Huberman Motivation",
+      "videoId": "_z4ACnn1Gsk",
+      "videoUrl": "https://www.youtube.com/watch?v=_z4ACnn1Gsk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_z4ACnn1Gsk/hqdefault.jpg",
+      "duration": "32:52",
+      "channel": {
+        "name": "Aerondight"
+      },
+      "views": "444k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": []
+    },
+    {
+      "title": "The radicalisation of young women | Maeve Halligan | Battle of Ideas 2026",
+      "videoId": "tgdEtk9CwPg",
+      "videoUrl": "https://www.youtube.com/watch?v=tgdEtk9CwPg&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tgdEtk9CwPg/hqdefault.jpg",
+      "duration": "9:02",
+      "channel": {
+        "name": "Battle of Ideas"
+      },
+      "views": "85k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "적막하게 공부",
+      "videoId": "HdmZPr9iVPs",
+      "videoUrl": "https://www.youtube.com/watch?v=HdmZPr9iVPs",
+      "thumbnail": "https://i.ytimg.com/vi/HdmZPr9iVPs/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLCK8wuYn5u2YgwYd-1G2dLY1NUzqA&usqp=CCc",
+      "duration": "1:35:31",
+      "channel": {
+        "name": "적토마뒷자리"
+      },
+      "views": "27k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "The Assault on Faith, Family, & Science | Dr. Phil | EP 430",
+      "videoId": "nv-ap0Ax8Hs",
+      "videoUrl": "https://www.youtube.com/watch?v=nv-ap0Ax8Hs&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/nv-ap0Ax8Hs/hqdefault.jpg",
+      "duration": "1:52:58",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "1.6m views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "Who Has a Higher IQ? | Jordan Peterson",
+      "videoId": "7eKaljEczg4",
+      "videoUrl": "https://www.youtube.com/watch?v=7eKaljEczg4&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7eKaljEczg4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLDsMwkOXgfen9UVP4YebBgFf3TDAA&usqp=CCc",
+      "duration": "3:08",
+      "channel": {
+        "name": "ManOfAllCreation"
+      },
+      "views": "115k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨GAME SERVER TIME🚨🚨",
+      "videoId": "ZNpDxktMiB4",
+      "videoUrl": "https://www.youtube.com/watch?v=ZNpDxktMiB4",
+      "thumbnail": "https://i.ytimg.com/vi/ZNpDxktMiB4/hqdefault.jpg",
+      "duration": "4:51:08",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "MIT Professor: Leetcode, P vs NP, SAT Solvers | Ryan Williams",
+      "videoId": "AaK1SL2i_4Y",
+      "videoUrl": "https://www.youtube.com/watch?v=AaK1SL2i_4Y",
+      "thumbnail": "https://i.ytimg.com/vi/AaK1SL2i_4Y/hqdefault.jpg",
+      "duration": "1:12:53",
+      "channel": {
+        "name": "Ryan Peterman"
+      },
+      "views": "51k views",
+      "published": "5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": []
+    },
+    {
+      "title": "No one sees how bad this is about to get",
+      "videoId": "IH68Qi0nZb8",
+      "videoUrl": "https://www.youtube.com/watch?v=IH68Qi0nZb8&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/IH68Qi0nZb8/hqdefault.jpg",
+      "duration": "8:10",
+      "channel": {
+        "name": "Max Fisher"
+      },
+      "views": "4m views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Abandoned",
+      "videoId": "NHCtAgtUPz4",
+      "videoUrl": "https://www.youtube.com/watch?v=NHCtAgtUPz4&pp=sAQB",
+      "thumbnail": "https://lh3.googleusercontent.com/HURdq84DskKCWO8r3gworqfy_2kUr3lGErsQiZPXbdbYC8WXfb02gJu_A-bWO_GbjKsXipP3aSnrMg",
+      "duration": "1:28:03",
+      "channel": {
+        "name": "Action and adventure 2010"
+      },
+      "publishedDateEstimate": null,
+      "badges": [
+        "Free"
+      ]
+    },
+    {
+      "title": "What is enlightenment? | J. Krishnamurti",
+      "videoId": "WhVkmmlw6Nw",
+      "videoUrl": "https://www.youtube.com/watch?v=WhVkmmlw6Nw",
+      "thumbnail": "https://i.ytimg.com/vi/WhVkmmlw6Nw/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4EgALgA4oCDAgAEAEYYSBhKGEwD7gC9xg=&rs=AOn4CLA1yLex9KFkUW92RtPtWlCP8C_obg&usqp=CCc",
+      "duration": "14:19",
+      "channel": {
+        "name": "J. Krishnamurti - Official Channel"
+      },
+      "views": "813k views",
+      "published": "11 yr ago",
+      "publishedDateEstimate": "2015-12-25",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 DAY 1 - VIBE CODING A Game In 7 Days Using Cursor -- #ad🚨🚨",
+      "videoId": "J9WxWoDKOs8",
+      "videoUrl": "https://www.youtube.com/watch?v=J9WxWoDKOs8",
+      "thumbnail": "https://i.ytimg.com/vi/J9WxWoDKOs8/hqdefault.jpg",
+      "duration": "2:13:07",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 Go + JS --  FIRST Test On Interview Tool!! 🚨🚨",
+      "videoId": "dqdW5hZ8Wqk",
+      "videoUrl": "https://www.youtube.com/watch?v=dqdW5hZ8Wqk",
+      "thumbnail": "https://i.ytimg.com/vi/dqdW5hZ8Wqk/hqdefault.jpg",
+      "duration": "2:04:51",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "SpaceX Engineer Revealed Why 99% Still Lose With AI",
+      "videoId": "y03Ur-i1rS4",
+      "videoUrl": "https://www.youtube.com/watch?v=y03Ur-i1rS4",
+      "thumbnail": "https://i.ytimg.com/vi/y03Ur-i1rS4/hqdefault.jpg",
+      "duration": "13:04",
+      "channel": {
+        "name": "Gumirov Brothers"
+      },
+      "views": "131k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 ARM Sucks - Bad Code Good - TOO MUCH REACT - Later Game Programming -- 🚨🚨",
+      "videoId": "z8oulAdS37I",
+      "videoUrl": "https://www.youtube.com/watch?v=z8oulAdS37I",
+      "thumbnail": "https://i.ytimg.com/vi/z8oulAdS37I/hqdefault.jpg",
+      "duration": "6:40:48",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Navigating Education, Ideology, and Children | Answer the Call | EP 572",
+      "videoId": "r9ZCYC1nsvc",
+      "videoUrl": "https://www.youtube.com/watch?v=r9ZCYC1nsvc&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/r9ZCYC1nsvc/hqdefault.jpg",
+      "duration": "55:21",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "332k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Misery of Being Too Conscious - The Philosophy of Dostoevsky",
+      "videoId": "wjrfx9CKu6g",
+      "videoUrl": "https://www.youtube.com/watch?v=wjrfx9CKu6g&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/wjrfx9CKu6g/hqdefault.jpg",
+      "duration": "17:36",
+      "channel": {
+        "name": "Vinicius Lorenzetti"
+      },
+      "views": "271k views",
+      "published": "1 mo ago",
+      "publishedDateEstimate": "2026-11-22",
+      "badges": [
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "What Comes After Survival | A Conversation with Michael Miller",
+      "videoId": "h78BrYQJenk",
+      "videoUrl": "https://www.youtube.com/watch?v=h78BrYQJenk&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/h78BrYQJenk/hqdefault.jpg",
+      "duration": "15:13",
+      "channel": {
+        "name": "Community Newspapers"
+      },
+      "views": "58 views",
+      "published": "8 hr ago",
+      "publishedDateEstimate": "2026-12-21T19:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - The Dark Side Of Positive Motivations",
+      "videoId": "iWdDbuHNmpM",
+      "videoUrl": "https://www.youtube.com/watch?v=iWdDbuHNmpM&t=51s",
+      "thumbnail": "https://i.ytimg.com/vi/iWdDbuHNmpM/hqdefault.jpg",
+      "duration": "9:52",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "520k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "Relationship Advice for Couples in 2027 (From a Couples Therapist)",
+      "videoId": "co3pEpZEf5s",
+      "videoUrl": "https://www.youtube.com/watch?v=co3pEpZEf5s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/co3pEpZEf5s/hqdefault.jpg",
+      "duration": "12:40",
+      "channel": {
+        "name": "Joanna Kaminski Therapy"
+      },
+      "views": "5 views",
+      "published": "14 hr ago",
+      "publishedDateEstimate": "2026-12-21T13:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 BUILDING Vi ON C64 - MY FIRST COMMODORE 64🚨🚨",
+      "videoId": "m_BcaRe43uQ",
+      "videoUrl": "https://www.youtube.com/watch?v=m_BcaRe43uQ",
+      "thumbnail": "https://i.ytimg.com/vi/m_BcaRe43uQ/hqdefault.jpg",
+      "duration": "5:18:05",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "The Great Feminization - The Dangers of Society Becoming More Feminine",
+      "videoId": "IyKsaKicxHE",
+      "videoUrl": "https://www.youtube.com/watch?v=IyKsaKicxHE&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/IyKsaKicxHE/hqdefault.jpg",
+      "duration": "15:49",
+      "channel": {
+        "name": "JRE Clips"
+      },
+      "views": "1.2m views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Girls' Generation 소녀시대 'Gee' MV",
+      "videoId": "U7mPqycQ0tQ",
+      "videoUrl": "https://www.youtube.com/watch?v=U7mPqycQ0tQ",
+      "thumbnail": "https://i.ytimg.com/vi/U7mPqycQ0tQ/hqdefault.jpg",
+      "duration": "4:01",
+      "channel": {
+        "name": "SMTOWN"
+      },
+      "views": "368m views",
+      "published": "17 yr ago",
+      "publishedDateEstimate": "2009-12-26",
+      "badges": []
+    },
+    {
+      "title": "Sleep Chronotypes Explained in 3 Minutes",
+      "videoId": "pJz7pdl6V8M",
+      "videoUrl": "https://www.youtube.com/watch?v=pJz7pdl6V8M",
+      "thumbnail": "https://i.ytimg.com/vi/pJz7pdl6V8M/hqdefault.jpg",
+      "duration": "2:57",
+      "channel": {
+        "name": "Sleep Gods"
+      },
+      "views": "10k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 The Adam Elmore Situation🚨🚨",
+      "videoId": "SXOPNx8_kbs",
+      "videoUrl": "https://www.youtube.com/watch?v=SXOPNx8_kbs",
+      "thumbnail": "https://i.ytimg.com/vi/SXOPNx8_kbs/hqdefault.jpg",
+      "duration": "4:33:40",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "LEARNING ELIXIR!!!!!",
+      "videoId": "8HHT8dgUemo",
+      "videoUrl": "https://www.youtube.com/watch?v=8HHT8dgUemo",
+      "thumbnail": "https://i.ytimg.com/vi/8HHT8dgUemo/hqdefault.jpg",
+      "duration": "4:06:30",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 THE JENSEN TRIALS -- Geohots predicted RSA? 🚨🚨",
+      "videoId": "zUsmoJNBpws",
+      "videoUrl": "https://www.youtube.com/watch?v=zUsmoJNBpws&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/zUsmoJNBpws/hqdefault.jpg",
+      "duration": "1:06:11",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "LCI Christmas Special: Faith Seeking Freedom Animated Premiere + 2026 Year in Review",
+      "videoId": "ieYOXBeOZhY",
+      "videoUrl": "https://www.youtube.com/watch?v=ieYOXBeOZhY",
+      "thumbnail": "https://i.ytimg.com/vi/ieYOXBeOZhY/hqdefault.jpg",
+      "duration": "LIVE",
+      "channel": {
+        "name": "Libertarian Christian Institute"
+      },
+      "publishedDateEstimate": null,
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 PROGRAMMING CHALLENGE WITH CLAUDE SONNET 🚨🚨",
+      "videoId": "Vxndk_1pcfY",
+      "videoUrl": "https://www.youtube.com/watch?v=Vxndk_1pcfY",
+      "thumbnail": "https://i.ytimg.com/vi/Vxndk_1pcfY/hqdefault.jpg",
+      "duration": "7:15:01",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "NZXT IS SCAMMING PEOPLE",
+      "videoId": "NWQtr9VsfrM",
+      "videoUrl": "https://www.youtube.com/watch?v=NWQtr9VsfrM",
+      "thumbnail": "https://i.ytimg.com/vi/NWQtr9VsfrM/hqdefault.jpg",
+      "duration": "3:39:35",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 TECH - DRAMA - REACT🚨🚨",
+      "videoId": "PtbvKsuE5M4",
+      "videoUrl": "https://www.youtube.com/watch?v=PtbvKsuE5M4",
+      "thumbnail": "https://i.ytimg.com/vi/PtbvKsuE5M4/hqdefault.jpg",
+      "duration": "4:18:15",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Stop Comparing Your Chapter 1 to Someone Else's Chapter 20 | Motivational Monday",
+      "videoId": "IBoq_p21f80",
+      "videoUrl": "https://www.youtube.com/watch?v=IBoq_p21f80",
+      "thumbnail": "https://i.ytimg.com/vi/IBoq_p21f80/hqdefault.jpg",
+      "duration": "6:56",
+      "channel": {
+        "name": "Jaskiret Virdi"
+      },
+      "views": "7 views",
+      "published": "6 hr ago",
+      "publishedDateEstimate": "2026-12-21T21:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 Tech News - Ginger Bill - Creator Of Odin Joins Later 🚨🚨",
+      "videoId": "SOsyvjkM9f0",
+      "videoUrl": "https://www.youtube.com/watch?v=SOsyvjkM9f0",
+      "thumbnail": "https://i.ytimg.com/vi/SOsyvjkM9f0/hq720.jpg?sqp=-oaymwE1CNAFEJQDSFryq4qpAycIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBQKE0wD7gC9xg=&rs=AOn4CLBj83SBlyFTuffOu96Hpi8xLFKnUw&usqp=CCc",
+      "duration": "3:24:58",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "The Problem Isn't The Real Problem",
+      "videoId": "N8ad5-XQLwc",
+      "videoUrl": "https://www.youtube.com/watch?v=N8ad5-XQLwc",
+      "thumbnail": "https://i.ytimg.com/vi/N8ad5-XQLwc/hq720.jpg?sqp=-oaymwE1CNAFEJQDSFryq4qpAycIARUAAIhCGAHwAQH4Af4dgALwEIoCDAgAEAEYZSBGKD8wD7gC9xg=&rs=AOn4CLCc1Zi5Z0qbp1_ALscbWGs1rF79zA&usqp=CCc",
+      "duration": "5:43",
+      "channel": {
+        "name": "Buon Branding"
+      },
+      "views": "22 views",
+      "published": "8 hr ago",
+      "publishedDateEstimate": "2026-12-21T19:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 Cloudflare Keeps Getting Worse - Zig - Carson Gross HTMX🚨🚨",
+      "videoId": "HlE3PSqoY3U",
+      "videoUrl": "https://www.youtube.com/watch?v=HlE3PSqoY3U",
+      "thumbnail": "https://i.ytimg.com/vi/HlE3PSqoY3U/hq720.jpg?sqp=-oaymwE1CNAFEJQDSFryq4qpAycIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYWyBbKFswD7gC9xg=&rs=AOn4CLAjXFLnS3kJu7yeJMBkp62lEMgzbw&usqp=CCc",
+      "duration": "4:08:08",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Introducing Skydive",
+      "videoId": "OA4coY6IbQ4",
+      "videoUrl": "https://www.youtube.com/watch?v=OA4coY6IbQ4&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/OA4coY6IbQ4/hq720_custom_1.jpg?sqp=CKjBp9kG-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDABIzgALe2S4qL_7NABWY2p50dyw&usqp=CCc",
+      "duration": "2:53",
+      "channel": {
+        "name": "OpenAI"
+      },
+      "views": "429k views",
+      "published": "1 day ago",
+      "publishedDateEstimate": "2026-12-21",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Did Anthropic just kill Rust?",
+      "videoId": "04MpTEsSTHE",
+      "videoUrl": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+      "thumbnail": "https://i.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg",
+      "duration": "5:19",
+      "channel": {
+        "name": "Fireship"
+      },
+      "views": "682k views",
+      "published": "6 hr ago",
+      "publishedDateEstimate": "2026-12-21T21:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "[EXTENDED CONVERSATION] High School Dropout to Google Principal: Sundas Khalid",
+      "videoId": "0nciaSmIqzw",
+      "videoUrl": "https://www.youtube.com/watch?v=0nciaSmIqzw&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/0nciaSmIqzw/hqdefault.jpg",
+      "duration": "1:38:07",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "One Of The Deepest Conversations You Will Listen To About God | Dr. John Lennox | EP 394",
+      "videoId": "sfI2se3O80Q",
+      "videoUrl": "https://www.youtube.com/watch?v=sfI2se3O80Q&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/sfI2se3O80Q/hqdefault.jpg",
+      "duration": "1:28:58",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "3.4m views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 NO MORE DVORAK = LONG LIVE QWERTY!!!!! 🚨🚨",
+      "videoId": "7nqdwcfJeus",
+      "videoUrl": "https://www.youtube.com/watch?v=7nqdwcfJeus",
+      "thumbnail": "https://i.ytimg.com/vi/7nqdwcfJeus/hqdefault.jpg",
+      "duration": "5:07:34",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Going to the gym is for suckers",
+      "videoId": "kimP7vOqgoc",
+      "videoUrl": "https://www.youtube.com/watch?v=kimP7vOqgoc&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/kimP7vOqgoc/hqdefault.jpg",
+      "duration": "15:34",
+      "channel": {
+        "name": "Lit Nomad"
+      },
+      "views": "96k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "The Most Beautiful Chapter of Your Life Is About to Begin | Motivational Speech | Alain de Botton",
+      "videoId": "o_LwE-bkY88",
+      "videoUrl": "https://www.youtube.com/watch?v=o_LwE-bkY88",
+      "thumbnail": "https://i.ytimg.com/vi/o_LwE-bkY88/hqdefault.jpg",
+      "duration": "39:46",
+      "channel": {
+        "name": "The Mind Philosophy"
+      },
+      "views": "2.2k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 STOP. Using AI Right Now - REACTING TO PEWDS 🚨🚨",
+      "videoId": "hGVd6YTqAiM",
+      "videoUrl": "https://www.youtube.com/watch?v=hGVd6YTqAiM",
+      "thumbnail": "https://i.ytimg.com/vi/hGVd6YTqAiM/hqdefault.jpg",
+      "duration": "3:38:19",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How to Red Tint Your iPhone (Improve Sleep Quality)",
+      "videoId": "uqSbutp9kAc",
+      "videoUrl": "https://www.youtube.com/watch?v=uqSbutp9kAc",
+      "thumbnail": "https://i.ytimg.com/vi/uqSbutp9kAc/hqdefault.jpg",
+      "duration": "1:07",
+      "channel": {
+        "name": "Sleep Gods"
+      },
+      "views": "3.6k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "5 things that make you more attractive before you even open your mouth - actors do this.",
+      "videoId": "qa6pwJxatJY",
+      "videoUrl": "https://www.youtube.com/watch?v=qa6pwJxatJY&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/qa6pwJxatJY/hqdefault.jpg",
+      "duration": "8:53",
+      "channel": {
+        "name": "Vitória Stecca"
+      },
+      "views": "1.9k views",
+      "published": "7 hr ago",
+      "publishedDateEstimate": "2026-12-21T20:00:00Z",
+      "badges": [
+        "New",
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - Getting A Bad Grade Means More Than You Think",
+      "videoId": "7vBwcwYftzo",
+      "videoUrl": "https://www.youtube.com/watch?v=7vBwcwYftzo&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7vBwcwYftzo/hqdefault.jpg",
+      "duration": "9:44",
+      "channel": {
+        "name": "Choose Truth"
+      },
+      "views": "96k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "Why the west lost its story | Jordan Peterson",
+      "videoId": "Ubnv5buMUYE",
+      "videoUrl": "https://www.youtube.com/watch?v=Ubnv5buMUYE&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Ubnv5buMUYE/hqdefault.jpg",
+      "duration": "15:12",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "6k views",
+      "published": "9 hr ago",
+      "publishedDateEstimate": "2026-12-21T18:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson: why polyamory destabilizes families",
+      "videoId": "NkS8ZIW8V9U",
+      "videoUrl": "https://www.youtube.com/watch?v=NkS8ZIW8V9U&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/NkS8ZIW8V9U/hqdefault.jpg",
+      "duration": "12:22",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "38k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "🚨🚨 NEWS - TECH - DRAMA 🚨🚨",
+      "videoId": "6-3TjT-dFfM",
+      "videoUrl": "https://www.youtube.com/watch?v=6-3TjT-dFfM",
+      "thumbnail": "https://i.ytimg.com/vi/6-3TjT-dFfM/hqdefault.jpg",
+      "duration": "4:36:39",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How Jordan Peterson Is Doing, and Why Tammy Peterson Goes to Mass Every Morning",
+      "videoId": "uYaY2MJkYFU",
+      "videoUrl": "https://www.youtube.com/watch?v=uYaY2MJkYFU&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/uYaY2MJkYFU/hqdefault.jpg",
+      "duration": "10:37",
+      "channel": {
+        "name": "Shaun Newman Podcast"
+      },
+      "views": "644k views",
+      "published": "10 days ago",
+      "publishedDateEstimate": "2026-12-12",
+      "badges": []
+    },
+    {
+      "title": "Sam Harris's Quick Advice for Lost and Depressed People",
+      "videoId": "kboqgCi6hI0",
+      "videoUrl": "https://www.youtube.com/watch?v=kboqgCi6hI0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/kboqgCi6hI0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLA4Fdy6RStX0pqVeYkfhP2bE5vd-Q&usqp=CCc",
+      "duration": "4:28",
+      "channel": {
+        "name": "TimmyShutUp"
+      },
+      "views": "865k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "[EXTENDED CONVERSATION] Why Even Google Engineers Are Relearning Everything | Maddy Zhang",
+      "videoId": "5EuWmpU5oOk",
+      "videoUrl": "https://www.youtube.com/watch?v=5EuWmpU5oOk&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/5EuWmpU5oOk/hqdefault.jpg",
+      "duration": "47:17",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "I Coached a Front-End Engineer to Sound Senior (Live) [EXTENDED CONVERSATION]",
+      "videoId": "JbELUePabIs",
+      "videoUrl": "https://www.youtube.com/watch?v=JbELUePabIs&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/JbELUePabIs/hqdefault.jpg",
+      "duration": "1:27:01",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "published": "6 mo ago",
+      "publishedDateEstimate": "2026-06-25",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 CODEMIKO INTERVIEW TIME!!!🚨🚨",
+      "videoId": "WxQuLudVv2U",
+      "videoUrl": "https://www.youtube.com/watch?v=WxQuLudVv2U",
+      "thumbnail": "https://i.ytimg.com/vi/WxQuLudVv2U/hqdefault.jpg",
+      "duration": "6:30:25",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Naval Ravikant - How to Get Ahead of 99% of People (Genius Advice)",
+      "videoId": "xS92oPqDC68",
+      "videoUrl": "https://www.youtube.com/watch?v=xS92oPqDC68&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/xS92oPqDC68/hqdefault.jpg",
+      "duration": "11:21",
+      "channel": {
+        "name": "Picking Nuggets"
+      },
+      "views": "712k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨The Standup - Game Dev - Episode 3 🚨🚨",
+      "videoId": "oVMdUJW3Q2g",
+      "videoUrl": "https://www.youtube.com/watch?v=oVMdUJW3Q2g",
+      "thumbnail": "https://i.ytimg.com/vi/oVMdUJW3Q2g/hqdefault.jpg",
+      "duration": "3:28:15",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "11 Minutes That Will Change How You See Your Emotions | Shi Heng Yi",
+      "videoId": "lqRYvedJD2U",
+      "videoUrl": "https://www.youtube.com/watch?v=lqRYvedJD2U",
+      "thumbnail": "https://i.ytimg.com/vi/lqRYvedJD2U/hqdefault.jpg",
+      "duration": "10:53",
+      "channel": {
+        "name": "Motivated Life Clips"
+      },
+      "views": "3.3k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Playlist | May everything return to you, even if it's late, dark academia piano",
+      "videoId": "Ghe0qiP5lGk",
+      "videoUrl": "https://www.youtube.com/watch?v=Ghe0qiP5lGk",
+      "thumbnail": "https://i.ytimg.com/vi/Ghe0qiP5lGk/hqdefault.jpg",
+      "duration": "3:33:34",
+      "channel": {
+        "name": "everyday Hyo"
+      },
+      "views": "108k views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "Matt Mullenweg Attacks DHH???",
+      "videoId": "mcBcbGe3IKM",
+      "videoUrl": "https://www.youtube.com/watch?v=mcBcbGe3IKM",
+      "thumbnail": "https://i.ytimg.com/vi/mcBcbGe3IKM/hqdefault.jpg",
+      "duration": "6:04:19",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 Rust vs Linux Devs : How to Get Fired : M$ Fixes Prompt Injection Voln🚨🚨",
+      "videoId": "kVZjkZoFvs4",
+      "videoUrl": "https://www.youtube.com/watch?v=kVZjkZoFvs4",
+      "thumbnail": "https://i.ytimg.com/vi/kVZjkZoFvs4/hqdefault.jpg",
+      "duration": "3:25:59",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "TopShelf Featuring Yacine (X Engineer / crazy man)",
+      "videoId": "1YlEe9koAbc",
+      "videoUrl": "https://www.youtube.com/watch?v=1YlEe9koAbc",
+      "thumbnail": "https://i.ytimg.com/vi/1YlEe9koAbc/hqdefault.jpg",
+      "duration": "4:10:50",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How to Speak Articulately",
+      "videoId": "G39nsSltrt4",
+      "videoUrl": "https://www.youtube.com/watch?v=G39nsSltrt4",
+      "thumbnail": "https://i.ytimg.com/vi/G39nsSltrt4/hqdefault.jpg",
+      "duration": "10:26",
+      "channel": {
+        "name": "A cup of fi."
+      },
+      "views": "567k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "If You Are A Serious Person, Stop Drinking",
+      "videoId": "_gNkAgAvz38",
+      "videoUrl": "https://www.youtube.com/watch?v=_gNkAgAvz38&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_gNkAgAvz38/hqdefault.jpg",
+      "duration": "5:27",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "154k views",
+      "published": "11 mo ago",
+      "publishedDateEstimate": "2026-01-26",
+      "badges": []
+    },
+    {
+      "title": "The Only 30 Minutes You Need To Stay On The Right Path | Jordan Peterson Motivation",
+      "videoId": "ROiHJjCtC6g",
+      "videoUrl": "https://www.youtube.com/watch?v=ROiHJjCtC6g&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/ROiHJjCtC6g/hqdefault.jpg",
+      "duration": "30:10",
+      "channel": {
+        "name": "Aerondight"
+      },
+      "views": "55k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan B Peterson    I experienced tremendous abuse as a child and it has led to me being a doormat",
+      "videoId": "SYh0hkaPTTY",
+      "videoUrl": "https://www.youtube.com/watch?v=SYh0hkaPTTY",
+      "thumbnail": "https://i.ytimg.com/vi/SYh0hkaPTTY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLDHu3xSgIq2lwTo9EM6ChJB2cg6hw&usqp=CCc",
+      "duration": "2:50",
+      "channel": {
+        "name": "Best of Jordan B Peterson"
+      },
+      "views": "13k views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "[EXTENDED CONVERSATION] Gergely Orosz on Tech's Entry-Level Crisis and What Comes Next",
+      "videoId": "3DmB9gMU6y0",
+      "videoUrl": "https://www.youtube.com/watch?v=3DmB9gMU6y0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/3DmB9gMU6y0/hqdefault.jpg",
+      "duration": "1:18:04",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How Not to Hurt: The Science of Anti-Inflammatory Foods",
+      "videoId": "D7D6qktAkrQ",
+      "videoUrl": "https://www.youtube.com/watch?v=D7D6qktAkrQ&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/D7D6qktAkrQ/hqdefault.jpg",
+      "duration": "54:52",
+      "channel": {
+        "name": "Viva Longevity! and NutritionFacts.org"
+      },
+      "views": "78k views",
+      "published": "3 days ago",
+      "publishedDateEstimate": "2026-12-19",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "I have a good life, so why do I feel empty? Gratitude and ambition",
+      "videoId": "S7uRy6vVHYY",
+      "videoUrl": "https://www.youtube.com/watch?v=S7uRy6vVHYY",
+      "thumbnail": "https://i.ytimg.com/vi/S7uRy6vVHYY/hqdefault.jpg",
+      "duration": "21:44",
+      "channel": {
+        "name": "Francois Esterhuizen"
+      },
+      "views": "139 views",
+      "published": "18 hr ago",
+      "publishedDateEstimate": "2026-12-21T09:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "How Some Muslim Countries Navigate Extremism | Mark Siljander | EP 534",
+      "videoId": "NJY9W3-E0wk",
+      "videoUrl": "https://www.youtube.com/watch?v=NJY9W3-E0wk",
+      "thumbnail": "https://i.ytimg.com/vi/NJY9W3-E0wk/hqdefault.jpg",
+      "duration": "1:30:32",
+      "channel": {
+        "name": "Jordan B Peterson"
+      },
+      "views": "159k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Waba League Awards 2026 Global",
+      "videoId": "RR5lB0b1HTw",
+      "videoUrl": "https://www.youtube.com/watch?v=RR5lB0b1HTw",
+      "thumbnail": "https://i.ytimg.com/vi/RR5lB0b1HTw/hqdefault.jpg",
+      "duration": "18:50",
+      "channel": {
+        "name": "Tony Buzan"
+      },
+      "views": "75 views",
+      "published": "Streamed 9 hr ago",
+      "publishedDateEstimate": "2026-12-21T18:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "There's nothing wrong with you man, it's just hard.",
+      "videoId": "JN1X5YDLNI0",
+      "videoUrl": "https://www.youtube.com/watch?v=JN1X5YDLNI0&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/JN1X5YDLNI0/hqdefault.jpg",
+      "duration": "17:09",
+      "channel": {
+        "name": "Bigg Fella"
+      },
+      "views": "29k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Why Nice People Say \"Sorry\" for Everything",
+      "videoId": "S7NvF9w2VHA",
+      "videoUrl": "https://www.youtube.com/watch?v=S7NvF9w2VHA",
+      "thumbnail": "https://i.ytimg.com/vi/S7NvF9w2VHA/hqdefault.jpg",
+      "duration": "8:28",
+      "channel": {
+        "name": "Imagine If possible"
+      },
+      "views": "26 views",
+      "published": "7 hr ago",
+      "publishedDateEstimate": "2026-12-21T20:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "“The Left Does Not Have Room for Men” - Joshua Citarella",
+      "videoId": "tYpHNv1nRrM",
+      "videoUrl": "https://www.youtube.com/watch?v=tYpHNv1nRrM&pp=ugUHEgVlbi1HQtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/tYpHNv1nRrM/hqdefault.jpg",
+      "duration": "10:37",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "65k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson - Why Humans Aren't Designed To Be Happy",
+      "videoId": "Z8R5aewohoo",
+      "videoUrl": "https://www.youtube.com/watch?v=Z8R5aewohoo&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/Z8R5aewohoo/hqdefault.jpg",
+      "duration": "4:44",
+      "channel": {
+        "name": "Better Chapter"
+      },
+      "views": "80k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "\"People Will Be Surprised\" | Jordan Peterson",
+      "videoId": "q93upaN2e_Q",
+      "videoUrl": "https://www.youtube.com/watch?v=q93upaN2e_Q&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/q93upaN2e_Q/hqdefault.jpg",
+      "duration": "2:40",
+      "channel": {
+        "name": "Be Inspired"
+      },
+      "views": "1m views",
+      "published": "6 yr ago",
+      "publishedDateEstimate": "2020-12-23",
+      "badges": []
+    },
+    {
+      "title": "The Only 34 Minutes You Need To Reach Your True Potential | Jordan Peterson Motivation",
+      "videoId": "lEuYdPH8XTs",
+      "videoUrl": "https://www.youtube.com/watch?v=lEuYdPH8XTs&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/lEuYdPH8XTs/hqdefault.jpg",
+      "duration": "34:44",
+      "channel": {
+        "name": "Aerondight"
+      },
+      "views": "129k views",
+      "published": "2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson on what age you should have your life in order",
+      "videoId": "FyAFcLiV4_4",
+      "videoUrl": "https://www.youtube.com/watch?v=FyAFcLiV4_4&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/FyAFcLiV4_4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLCs5NpY9yhC-kGHSOBdJ-YRxjEsLw&usqp=CCc",
+      "duration": "10:24",
+      "channel": {
+        "name": "Actualized Reality"
+      },
+      "views": "42k views",
+      "published": "8 yr ago",
+      "publishedDateEstimate": "2018-12-24",
+      "badges": []
+    },
+    {
+      "title": "Sleep Apnea and ADHD",
+      "videoId": "hbiiiRnNmCQ",
+      "videoUrl": "https://www.youtube.com/watch?v=hbiiiRnNmCQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/hbiiiRnNmCQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLBb9mol0iK2IzZmXAicxT3X1rAW3g&usqp=CCc",
+      "duration": "15:58",
+      "channel": {
+        "name": "Russell Barkley, PhD - Dedicated to ADHD Science+"
+      },
+      "views": "13k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "RAYE - WHERE IS MY HUSBAND! (Official Music Video)",
+      "videoId": "rK5TyISxZ_M",
+      "videoUrl": "https://www.youtube.com/watch?v=rK5TyISxZ_M",
+      "thumbnail": "https://i.ytimg.com/vi/rK5TyISxZ_M/hqdefault.jpg",
+      "duration": "3:18",
+      "channel": {
+        "name": "RAYE"
+      },
+      "views": "188m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 Creating A LOOP & HAND CODING SAME TIME?? 🚨🚨",
+      "videoId": "H7fA_5d2k_4",
+      "videoUrl": "https://www.youtube.com/watch?v=H7fA_5d2k_4",
+      "thumbnail": "https://i.ytimg.com/vi/H7fA_5d2k_4/hqdefault.jpg",
+      "duration": "3:49:41",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 SECURITY, SQL, AND REGRET WITH USING RUST 🚨🚨",
+      "videoId": "_SEd-JSqfGY",
+      "videoUrl": "https://www.youtube.com/watch?v=_SEd-JSqfGY",
+      "thumbnail": "https://i.ytimg.com/vi/_SEd-JSqfGY/hqdefault.jpg",
+      "duration": "4:52:07",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 EMERGENCY STANDUP - Waiting For Yacine - Fired From X 🚨🚨",
+      "videoId": "EOPkoG7aXTM",
+      "videoUrl": "https://www.youtube.com/watch?v=EOPkoG7aXTM&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/EOPkoG7aXTM/hqdefault.jpg",
+      "duration": "49:17",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 TECH TECH TECH REACT REACT REACT NEWS NEWS NEWS 🚨🚨",
+      "videoId": "-PIZWi9B7Bg",
+      "videoUrl": "https://www.youtube.com/watch?v=-PIZWi9B7Bg",
+      "thumbnail": "https://i.ytimg.com/vi/-PIZWi9B7Bg/hqdefault.jpg",
+      "duration": "3:40:52",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - Maintaining Your Car",
+      "videoId": "3np31L13w3k",
+      "videoUrl": "https://www.youtube.com/watch?v=3np31L13w3k",
+      "thumbnail": "https://i.ytimg.com/vi/3np31L13w3k/hqdefault.jpg",
+      "duration": "4:25",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "192k views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 TESTING o3-mini out!!!🚨🚨",
+      "videoId": "qRsihiudVyQ",
+      "videoUrl": "https://www.youtube.com/watch?v=qRsihiudVyQ&pp=ugUHEgVlbi1VU9IHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/qRsihiudVyQ/hqdefault.jpg",
+      "duration": "1:32:50",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Why You Think of the Perfect Comeback in the Shower",
+      "videoId": "yN62ak6jpZA",
+      "videoUrl": "https://www.youtube.com/watch?v=yN62ak6jpZA&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/yN62ak6jpZA/hqdefault.jpg",
+      "duration": "7:49",
+      "channel": {
+        "name": "The Sleep-Deprived Sphinx"
+      },
+      "views": "6 views",
+      "published": "9 hr ago",
+      "publishedDateEstimate": "2026-12-21T18:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Life Gets Better when you stop thinking",
+      "videoId": "LknYrZd32MY",
+      "videoUrl": "https://www.youtube.com/watch?v=LknYrZd32MY",
+      "thumbnail": "https://i.ytimg.com/vi/LknYrZd32MY/hqdefault.jpg",
+      "duration": "16:24",
+      "channel": {
+        "name": "Emerson"
+      },
+      "views": "22k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "The Only 34 Minutes You Need To Turn Your Life Around | Jordan Peterson Motivation",
+      "videoId": "_8c0jke2a3s",
+      "videoUrl": "https://www.youtube.com/watch?v=_8c0jke2a3s&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_8c0jke2a3s/hqdefault.jpg",
+      "duration": "34:21",
+      "channel": {
+        "name": "Aerondight"
+      },
+      "views": "68k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "You Are Not Broken, You've Just Been Lied To",
+      "videoId": "pbQULrH_zZY",
+      "videoUrl": "https://www.youtube.com/watch?v=pbQULrH_zZY",
+      "thumbnail": "https://i.ytimg.com/vi/pbQULrH_zZY/hqdefault.jpg",
+      "duration": "7:10",
+      "channel": {
+        "name": "Clear Sight"
+      },
+      "views": "1.7k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "The Psychology of Becoming the Man You Pretend to Be! | Jordan Peterson",
+      "videoId": "SZRcyYx0Kj8",
+      "videoUrl": "https://www.youtube.com/watch?v=SZRcyYx0Kj8&t=11s&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/SZRcyYx0Kj8/hqdefault.jpg",
+      "duration": "15:55",
+      "channel": {
+        "name": "Aiyam"
+      },
+      "views": "434k views",
+      "published": "4 mo ago",
+      "publishedDateEstimate": "2026-08-24",
+      "badges": []
+    },
+    {
+      "title": "Should Abortion Be Prosecuted as Murder? | Bradley Pierce Addresses Law Students",
+      "videoId": "3ZjTHJ-6Fik",
+      "videoUrl": "https://www.youtube.com/watch?v=3ZjTHJ-6Fik&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/3ZjTHJ-6Fik/hqdefault.jpg",
+      "duration": "45:39",
+      "channel": {
+        "name": "Foundation to Abolish Abortion"
+      },
+      "views": "162 views",
+      "published": "7 hr ago",
+      "publishedDateEstimate": "2026-12-21T20:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - Rats and Psychopaths",
+      "videoId": "OkdFe-FWgGo",
+      "videoUrl": "https://www.youtube.com/watch?v=OkdFe-FWgGo",
+      "thumbnail": "https://i.ytimg.com/vi/OkdFe-FWgGo/hqdefault.jpg",
+      "duration": "2:16",
+      "channel": {
+        "name": "litlmike"
+      },
+      "views": "4.3k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "[EXTENDED CONVERSATION] $4 Billion Founder: Should You Leave Big Tech or Ride It Out?",
+      "videoId": "J5sIV4xxOgs",
+      "videoUrl": "https://www.youtube.com/watch?v=J5sIV4xxOgs&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/J5sIV4xxOgs/hqdefault.jpg",
+      "duration": "1:23:18",
+      "channel": {
+        "name": "A Life Engineered"
+      },
+      "published": "11 mo ago",
+      "publishedDateEstimate": "2026-01-26",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "How to learn programming | ThePrimeagen and Lex Fridman",
+      "videoId": "z-U1r4k5r2s",
+      "videoUrl": "https://www.youtube.com/watch?v=z-U1r4k5r2s&t=19s",
+      "thumbnail": "https://i.ytimg.com/vi/z-U1r4k5r2s/hqdefault.jpg",
+      "duration": "9:25",
+      "channel": {
+        "name": "Lex Clips"
+      },
+      "views": "261k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Podcast Crossover: AIE, AGI, frontier lab strategy with ​ ⁨@matthew_berman⁩  and @swyxtv",
+      "videoId": "bIOCKXcxloQ",
+      "videoUrl": "https://www.youtube.com/watch?v=bIOCKXcxloQ&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/bIOCKXcxloQ/hqdefault.jpg",
+      "duration": "28:03",
+      "channel": {
+        "name": "Latent Space and 2 more"
+      },
+      "views": "146k views",
+      "published": "5 mo ago",
+      "publishedDateEstimate": "2026-07-25",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 Can You Trust Jev???? (Or Kev, or Laya) -- Tricking Decision APIs...🚨🚨",
+      "videoId": "gmP9q6olT7k",
+      "videoUrl": "https://www.youtube.com/watch?v=gmP9q6olT7k",
+      "thumbnail": "https://i.ytimg.com/vi/gmP9q6olT7k/hqdefault.jpg",
+      "duration": "1:53:11",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 mo ago",
+      "publishedDateEstimate": "2026-10-23",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "Jordan Peterson - Side Effects of Telling Lies",
+      "videoId": "23gRI_j5InA",
+      "videoUrl": "https://www.youtube.com/watch?v=23gRI_j5InA",
+      "thumbnail": "https://i.ytimg.com/vi/23gRI_j5InA/hqdefault.jpg",
+      "duration": "7:21",
+      "channel": {
+        "name": "Bite-sized Philosophy"
+      },
+      "views": "1.9m views",
+      "published": "9 yr ago",
+      "publishedDateEstimate": "2017-12-24",
+      "badges": []
+    },
+    {
+      "title": "🚨🚨 BIG C REFACTOR TODAY 🚨🚨",
+      "videoId": "8bSBiKuJtuA",
+      "videoUrl": "https://www.youtube.com/watch?v=8bSBiKuJtuA",
+      "thumbnail": "https://i.ytimg.com/vi/8bSBiKuJtuA/hqdefault.jpg",
+      "duration": "5:16:48",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 Gemini 3: 1 Prompt vs 10 Prompts vs 100 Prompts 🚨🚨",
+      "videoId": "N24Dse3Swzk",
+      "videoUrl": "https://www.youtube.com/watch?v=N24Dse3Swzk",
+      "thumbnail": "https://i.ytimg.com/vi/N24Dse3Swzk/hqdefault.jpg",
+      "duration": "3:15:26",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "The Most Beautiful line Sylvia Plath ever wrote",
+      "videoId": "rq6qPf5pOlU",
+      "videoUrl": "https://www.youtube.com/watch?v=rq6qPf5pOlU&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/rq6qPf5pOlU/hqdefault.jpg",
+      "duration": "1:23",
+      "channel": {
+        "name": "Balbec"
+      },
+      "views": "755k views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "Hack And Stache -- xAI Making Games??",
+      "videoId": "ELEJqqhKb3s",
+      "videoUrl": "https://www.youtube.com/watch?v=ELEJqqhKb3s",
+      "thumbnail": "https://i.ytimg.com/vi/ELEJqqhKb3s/hqdefault.jpg",
+      "duration": "2:29:35",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "🚨🚨 The Standup - DHH And Should You Go To College 🚨🚨",
+      "videoId": "Tl87RwM3z3U",
+      "videoUrl": "https://www.youtube.com/watch?v=Tl87RwM3z3U",
+      "thumbnail": "https://i.ytimg.com/vi/Tl87RwM3z3U/hqdefault.jpg",
+      "duration": "4:07:14",
+      "channel": {
+        "name": "The PrimeTime"
+      },
+      "published": "Streamed 1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": [
+        "Members only"
+      ]
+    },
+    {
+      "title": "You are not your thoughts (How to Break Free) Dr.K",
+      "videoId": "o7VPRB57RR4",
+      "videoUrl": "https://www.youtube.com/watch?v=o7VPRB57RR4&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/o7VPRB57RR4/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLB_MK-g3xffxvdCC3OJ6CHBg749Tw&usqp=CCc",
+      "duration": "9:01",
+      "channel": {
+        "name": "Podcast Snippets"
+      },
+      "views": "20 views",
+      "published": "6 hr ago",
+      "publishedDateEstimate": "2026-12-21T21:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Remember Jordan Peterson? Everyone Hates Him Now..",
+      "videoId": "pPuoZ4xT6Uc",
+      "videoUrl": "https://www.youtube.com/watch?v=pPuoZ4xT6Uc",
+      "thumbnail": "https://i.ytimg.com/vi/pPuoZ4xT6Uc/hqdefault.jpg",
+      "duration": "38:40",
+      "channel": {
+        "name": "InternetYapitor and InternetJanitor"
+      },
+      "views": "1.7m views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "Dr. Jordan Peterson on Ruminating!",
+      "videoId": "lyn3mjkf1OA",
+      "videoUrl": "https://www.youtube.com/watch?v=lyn3mjkf1OA&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/lyn3mjkf1OA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLA7WCkPreiC5gE1uagvwRqi6DMf8A&usqp=CCc",
+      "duration": "2:18",
+      "channel": {
+        "name": "WiSe.InSiGhT"
+      },
+      "views": "46k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson Shares His Thoughts on Transgenderism",
+      "videoId": "l9nbya7eLjQ",
+      "videoUrl": "https://www.youtube.com/watch?v=l9nbya7eLjQ&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/l9nbya7eLjQ/hqdefault.jpg",
+      "duration": "12:13",
+      "channel": {
+        "name": "Jordan B Peterson Clips"
+      },
+      "views": "123k views",
+      "published": "10 mo ago",
+      "publishedDateEstimate": "2026-02-25",
+      "badges": []
+    },
+    {
+      "title": "Dare to Succeed: Jordan Peterson on The Fear of Taking Risks",
+      "videoId": "wDr_VBkCEdo",
+      "videoUrl": "https://www.youtube.com/watch?v=wDr_VBkCEdo&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/wDr_VBkCEdo/hqdefault.jpg",
+      "duration": "3:37",
+      "channel": {
+        "name": "RS Wisdom"
+      },
+      "views": "11k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "\"35-Year-Old Mess Living At Home...\" – Jordan Peterson and Andrew Huberman",
+      "videoId": "EYid3utUdzY",
+      "videoUrl": "https://www.youtube.com/watch?v=EYid3utUdzY&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/EYid3utUdzY/hqdefault.jpg",
+      "duration": "3:12",
+      "channel": {
+        "name": "Noteworthy Ideas"
+      },
+      "views": "57k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "How to Actually Achieve Your Goals in 2027 (Evidence-Based)",
+      "videoId": "GjAMvuopeD8",
+      "videoUrl": "https://www.youtube.com/watch?v=GjAMvuopeD8&pp=ugUHEgVlbi1HQtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/GjAMvuopeD8/hqdefault.jpg",
+      "duration": "11:23",
+      "channel": {
+        "name": "Ali Abdaal"
+      },
+      "views": "242k views",
+      "published": "4 days ago",
+      "publishedDateEstimate": "2026-12-18",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "I Megadosed Collagen Every Day - 7 Crazy Things Happened",
+      "videoId": "LIKJhPARTw0",
+      "videoUrl": "https://www.youtube.com/watch?v=LIKJhPARTw0&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/LIKJhPARTw0/hqdefault.jpg",
+      "duration": "14:17",
+      "channel": {
+        "name": "Thomas DeLauer"
+      },
+      "views": "152k views",
+      "published": "2 days ago",
+      "publishedDateEstimate": "2026-12-20",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "There Will Never Ever Be Another Engineer Like Andrej Karpathy",
+      "videoId": "2C0l8w3s0oE",
+      "videoUrl": "https://www.youtube.com/watch?v=2C0l8w3s0oE&t=233s&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/2C0l8w3s0oE/hqdefault.jpg",
+      "duration": "9:18",
+      "channel": {
+        "name": "The Coding Gopher"
+      },
+      "views": "267k views",
+      "published": "2 wk ago",
+      "publishedDateEstimate": "2026-12-08",
+      "badges": []
+    },
+    {
+      "title": "The mind is 99% silence - Fulgen Servir al Ser - Lucia Quesada - Letting go / Letting be",
+      "videoId": "7t3yVKC1PTc",
+      "videoUrl": "https://www.youtube.com/watch?v=7t3yVKC1PTc&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7t3yVKC1PTc/hqdefault.jpg",
+      "duration": "11:52",
+      "channel": {
+        "name": "Servir al Ser"
+      },
+      "views": "361 views",
+      "published": "10 hr ago",
+      "publishedDateEstimate": "2026-12-21T17:00:00Z",
+      "badges": [
+        "New",
+        "Auto-dubbed"
+      ]
+    },
+    {
+      "title": "Gabor Mate Criticism On Jordan Peterson PART 2",
+      "videoId": "taA1nPmT2P4",
+      "videoUrl": "https://www.youtube.com/watch?v=taA1nPmT2P4&pp=ugUEEgJlbg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/taA1nPmT2P4/hqdefault.jpg",
+      "duration": "4:52",
+      "channel": {
+        "name": "Magic Moisture"
+      },
+      "views": "22k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "Why are Jewish the most successful people  | Jordan Peterson",
+      "videoId": "BPRqaRS5zRY",
+      "videoUrl": "https://www.youtube.com/watch?v=BPRqaRS5zRY",
+      "thumbnail": "https://i.ytimg.com/vi/BPRqaRS5zRY/hqdefault.jpg",
+      "duration": "5:41",
+      "channel": {
+        "name": "Stoic Philosophy"
+      },
+      "views": "169k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "This Is How Jordan Peterson Has Mastered The Art Of Debate",
+      "videoId": "6j-qjrObOWo",
+      "videoUrl": "https://www.youtube.com/watch?v=6j-qjrObOWo&pp=ugUEEgJlbtIHCQn0CAGHKiGM7w%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/6j-qjrObOWo/hqdefault.jpg",
+      "duration": "22:30",
+      "channel": {
+        "name": "RattlesnakeTV"
+      },
+      "views": "185k views",
+      "published": "3 yr ago",
+      "publishedDateEstimate": "2023-12-23",
+      "badges": []
+    },
+    {
+      "title": "the most dangerous book that will make reality bend to you.",
+      "videoId": "_dmYwSU1578",
+      "videoUrl": "https://www.youtube.com/watch?v=_dmYwSU1578&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/_dmYwSU1578/hqdefault.jpg",
+      "duration": "30:00",
+      "channel": {
+        "name": "Shaun Hines"
+      },
+      "views": "330k views",
+      "published": "3 wk ago",
+      "publishedDateEstimate": "2026-12-01",
+      "badges": []
+    },
+    {
+      "title": "Jordan Peterson Health Update!",
+      "videoId": "JpCLHF_TZTs",
+      "videoUrl": "https://www.youtube.com/watch?v=JpCLHF_TZTs",
+      "thumbnail": "https://i.ytimg.com/vi/JpCLHF_TZTs/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4AdAGgALgA4oCDAgAEAEYZSBaKEkwD7gC9xg=&rs=AOn4CLBLlX7mDSrIDz9I3rRRhEuZvhyf8Q&usqp=CCc",
+      "duration": "1:52",
+      "channel": {
+        "name": "Joshua Downing"
+      },
+      "views": "21k views",
+      "published": "9 days ago",
+      "publishedDateEstimate": "2026-12-13",
+      "badges": []
+    },
+    {
+      "title": "I’m 40. I Wasted My Life. Don’t Make the Same Mistake.",
+      "videoId": "BfWaIWmEUxE",
+      "videoUrl": "https://www.youtube.com/watch?v=BfWaIWmEUxE",
+      "thumbnail": "https://i.ytimg.com/vi/BfWaIWmEUxE/hqdefault.jpg",
+      "duration": "10:00",
+      "channel": {
+        "name": "Dad Mode In Dark Mode"
+      },
+      "views": "1.2m views",
+      "published": "1 yr ago",
+      "publishedDateEstimate": "2025-12-22",
+      "badges": []
+    },
+    {
+      "title": "You're Living for Everyone Except Yourself | The Psychology of People-Pleasing",
+      "videoId": "OyP7YHwfoRU",
+      "videoUrl": "https://www.youtube.com/watch?v=OyP7YHwfoRU",
+      "thumbnail": "https://i.ytimg.com/vi/OyP7YHwfoRU/hqdefault.jpg",
+      "duration": "8:50",
+      "channel": {
+        "name": "Mind Matters"
+      },
+      "views": "7 views",
+      "published": "33 min ago",
+      "publishedDateEstimate": "2026-12-22T02:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "How to spot FAKE FRIENDS | Dr Jordan Peterson",
+      "videoId": "qjVCMJfX4T8",
+      "videoUrl": "https://www.youtube.com/watch?v=qjVCMJfX4T8",
+      "thumbnail": "https://i.ytimg.com/vi/qjVCMJfX4T8/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLBW4o55oMBJe0XYrzIElXy4Fq3dDg&usqp=CCc",
+      "duration": "3:03",
+      "channel": {
+        "name": "The Yung Jerks"
+      },
+      "views": "16k views",
+      "published": "7 yr ago",
+      "publishedDateEstimate": "2019-12-24",
+      "badges": []
+    },
+    {
+      "title": "\"The Damage Caused By Betrayal\"",
+      "videoId": "5f4lpvoZaiA",
+      "videoUrl": "https://www.youtube.com/watch?v=5f4lpvoZaiA",
+      "thumbnail": "https://i.ytimg.com/vi/5f4lpvoZaiA/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYZSBRKE0wD7gC9xg=&rs=AOn4CLCynT4rxx6g7X6fj7RapdqEgASxEw&usqp=CCc",
+      "duration": "3:05",
+      "channel": {
+        "name": "Matthew John Grabow"
+      },
+      "views": "113k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "Karma does not forgive anyone - What goes around comes around Jordan Peterson Speech",
+      "videoId": "HgPEYiStJAI",
+      "videoUrl": "https://www.youtube.com/watch?v=HgPEYiStJAI&pp=0gcJCfQIAYcqIYzv",
+      "thumbnail": "https://i.ytimg.com/vi/HgPEYiStJAI/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAAAAGAElAADIQj0AgKJDeAG4AvcY&rs=AOn4CLBiXTklsHqOv6H0kHvp8ntgEHV_rg&usqp=CCc",
+      "duration": "5:01",
+      "channel": {
+        "name": "Social Behaviour Sphere"
+      },
+      "views": "98k views",
+      "published": "4 yr ago",
+      "publishedDateEstimate": "2022-12-23",
+      "badges": []
+    },
+    {
+      "title": "It finally happened...",
+      "videoId": "4I3xRJ5xwtA",
+      "videoUrl": "https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=52s",
+      "thumbnail": "https://i.ytimg.com/vi/4I3xRJ5xwtA/hqdefault.jpg",
+      "duration": "24:46",
+      "channel": {
+        "name": "Theo - t3․gg"
+      },
+      "views": "136k views",
+      "published": "7 hr ago",
+      "publishedDateEstimate": "2026-12-21T20:00:00Z",
+      "badges": [
+        "New"
+      ]
+    },
+    {
+      "title": "Stop Being Trapped by Your Own Thoughts - Dr K HealthyGamer",
+      "videoId": "7ivEDhelEBg",
+      "videoUrl": "https://www.youtube.com/watch?v=7ivEDhelEBg&t=197s&pp=ugUHEgVlbi1HQg%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/7ivEDhelEBg/hqdefault.jpg",
+      "duration": "17:50",
+      "channel": {
+        "name": "Chris Williamson"
+      },
+      "views": "771k views",
+      "published": "2 yr ago",
+      "publishedDateEstimate": "2024-12-22",
+      "badges": []
+    },
+    {
+      "title": "\"Software Fundamentals Matter More Than Ever\" — Matt Pocock",
+      "videoId": "v4F1gFy-hqg",
+      "videoUrl": "https://www.youtube.com/watch?v=v4F1gFy-hqg&pp=ugUHEgVlbi1VUw%3D%3D",
+      "thumbnail": "https://i.ytimg.com/vi/v4F1gFy-hqg/hqdefault.jpg",
+      "duration": "18:26",
+      "channel": {
+        "name": "AI Engineer and Matt Pocock"
+      },
+      "views": "1.6m views",
+      "published": "7 mo ago",
+      "publishedDateEstimate": "2026-05-26",
+      "badges": []
+    },
+    {
+      "title": "Look at Me. I Am The ISP Now",
+      "videoId": "b-MVZQAdhwE",
+      "videoUrl": "https://www.youtube.com/watch?v=b-MVZQAdhwE",
+      "thumbnail": "https://i.ytimg.com/vi/b-MVZQAdhwE/hqdefault.jpg",
+      "duration": "30:07",
+      "channel": {
+        "name": "Linus Tech Tips"
+      },
+      "views": "2.6m views",
+      "published": "6 days ago",
+      "publishedDateEstimate": "2026-12-16",
+      "badges": [
+        "New"
+      ]
+    }
+  ],
+  "shorts": []
+}
